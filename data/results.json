@@ -3889,5 +3889,172 @@
    "ESPN"
   ],
   "note": ""
+ },
+ "pl-20261128-leed-cove": {
+  "kickoff": "2026-11-28T15:00:00+00:00",
+  "score": [
+   3,
+   0
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "pl-20261128-manc-bren": {
+  "kickoff": "2026-11-28T15:00:00+00:00",
+  "score": [
+   0,
+   4
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261128-birm-bolt": {
+  "kickoff": "2026-11-28T15:00:00+00:00",
+  "score": [
+   2,
+   4
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261128-derb-watf": {
+  "kickoff": "2026-11-28T15:00:00+00:00",
+  "score": [
+   0,
+   0
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261128-mill-burn": {
+  "kickoff": "2026-11-28T15:00:00+00:00",
+  "score": [
+   0,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261128-quee-shef": {
+  "kickoff": "2026-11-28T15:00:00+00:00",
+  "score": [
+   1,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261128-west-bris": {
+  "kickoff": "2026-11-28T15:00:00+00:00",
+  "score": [
+   1,
+   0
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261128-west-stok": {
+  "kickoff": "2026-11-28T15:00:00+00:00",
+  "score": [
+   1,
+   0
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261128-wrex-port": {
+  "kickoff": "2026-11-28T15:00:00+00:00",
+  "score": [
+   1,
+   0
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "sa-20261128-tori-lazi": {
+  "kickoff": "2026-11-28T17:00:00+00:00",
+  "score": [
+   1,
+   2
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "pl-20261128-ipsw-asto": {
+  "kickoff": "2026-11-28T17:30:00+00:00",
+  "score": [
+   2,
+   2
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "sa-20261128-inte-geno": {
+  "kickoff": "2026-11-28T19:45:00+00:00",
+  "score": [
+   4,
+   0
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures"
+  ],
+  "note": "single source"
+ },
+ "l1-20261128-lema-lill": {
+  "kickoff": "2026-11-28T19:45:00+00:00",
+  "score": [
+   2,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "l1-20261128-pari-lori": {
+  "kickoff": "2026-11-28T19:45:00+00:00",
+  "score": [
+   2,
+   0
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
  }
 }
