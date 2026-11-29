@@ -4056,5 +4056,29 @@
    "ESPN"
   ],
   "note": ""
+ },
+ "pl-20261129-ever-live": {
+  "kickoff": "2026-11-29T12:00:00+00:00",
+  "score": [
+   1,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261129-swan-card": {
+  "kickoff": "2026-11-29T12:00:00+00:00",
+  "score": [
+   3,
+   0
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
  }
 }
