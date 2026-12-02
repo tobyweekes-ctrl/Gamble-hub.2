@@ -4188,5 +4188,17 @@
    "ESPN"
   ],
   "note": ""
+ },
+ "pl-20261201-cove-ipsw": {
+  "kickoff": "2026-12-01T20:00:00+00:00",
+  "score": [
+   2,
+   0
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
  }
 }
