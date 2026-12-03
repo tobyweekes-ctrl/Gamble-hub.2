@@ -1,6 +1,6 @@
 {
  "seedVersion": "2026-11-27-weekly",
- "dataUpdated": "Wed 2 Dec 19:09",
+ "dataUpdated": "Thu 3 Dec 17:09",
  "notes": [
   "Fri 27 Nov 08:48 to Fri 4 Dec 08:48. Premier League, Championship and Champions League in full; Bundesliga, Serie A and Ligue 1 games with a top-4 side.",
   "Fixtures and tables: BBC Sport. Prices: Bet365 via kickoff.co.uk match pages. Predictions: our own model (tools/model/).",
@@ -12,7 +12,9 @@
   "Champions League",
   "Bundesliga",
   "Serie A",
-  "Ligue 1"
+  "Ligue 1",
+  "Europa League",
+  "Conference League"
  ],
  "leagueQuality": {
   "Premier League": "researched",
@@ -59186,22 +59188,22 @@
    "kickoff": "2026-12-03T20:00:00+00:00",
    "odds1x2": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
-     "h": 1.73,
-     "d": 3.6,
-     "a": 5
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
+     "h": 1.75,
+     "d": 3.75,
+     "a": 4.6
     }
    ],
    "oddsBtts": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
-     "yes": 1.75,
-     "no": 2
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
+     "yes": 1.8,
+     "no": 1.95
     }
    ],
    "oddsOu25": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "over": 1.91,
      "under": 1.91
     }
@@ -59210,7 +59212,7 @@
    "form": "Fixture and kick-off from BBC Sport, date matched on kickoff.co.uk. Prices are a single source (Bet365).",
    "props": {
     "source": "Unibet (Kambi feed)",
-    "at": "2026-12-02T19:10:18.097Z",
+    "at": "2026-12-03T17:09:55.985Z",
     "eventId": 1028072720,
     "homeName": "Tottenham",
     "awayName": "Fulham",
@@ -59219,25 +59221,25 @@
       "name": "Rodrigo Muniz",
       "mk": "sot",
       "k": 1,
-      "odds": 1.57
+      "odds": 1.66
      },
      {
       "name": "Destiny Udogie",
       "mk": "sot",
       "k": 1,
-      "odds": 4.3
+      "odds": 4.5
      },
      {
       "name": "Dominic Solanke",
       "mk": "sot",
       "k": 2,
-      "odds": 2.7
+      "odds": 2.8
      },
      {
       "name": "Dominic Solanke",
       "mk": "yc",
       "k": 1,
-      "odds": 5.1
+      "odds": 4.8
      },
      {
       "name": "Micky Van de Ven",
@@ -59246,40 +59248,46 @@
       "odds": 3.8
      },
      {
+      "name": "Ryan Sessegnon",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.6
+     },
+     {
       "name": "Marcos Senesi",
       "mk": "yc",
       "k": 1,
-      "odds": 3.9
+      "odds": 3.7
      },
      {
       "name": "Sandro Tonali",
       "mk": "yc",
       "k": 1,
-      "odds": 4
+      "odds": 3.7
      },
      {
       "name": "Shea Charles",
       "mk": "sot",
       "k": 1,
-      "odds": 3.2
+      "odds": 3.4
      },
      {
       "name": "Shea Charles",
       "mk": "yc",
       "k": 1,
-      "odds": 3.1
+      "odds": 3
      },
      {
       "name": "Gonzalo García",
       "mk": "sot",
       "k": 1,
-      "odds": 1.41
+      "odds": 1.49
      },
      {
       "name": "David Affengruber",
       "mk": "yc",
       "k": 1,
-      "odds": 3.1
+      "odds": 2.95
      },
      {
       "name": "Dominic Solanke",
@@ -59291,7 +59299,7 @@
       "name": "Micky Van de Ven",
       "mk": "yc",
       "k": 1,
-      "odds": 4.9
+      "odds": 4.5
      },
      {
       "name": "Mateus Fernandes",
@@ -59303,247 +59311,259 @@
       "name": "Kenny Tete",
       "mk": "yc",
       "k": 1,
-      "odds": 3
+      "odds": 2.9
      },
      {
       "name": "Andy Robertson",
-      "mk": "yc",
-      "k": 1,
-      "odds": 4.5
-     },
-     {
-      "name": "Pedro Porro",
       "mk": "yc",
       "k": 1,
       "odds": 4.1
      },
      {
+      "name": "Pedro Porro",
+      "mk": "yc",
+      "k": 1,
+      "odds": 3.8
+     },
+     {
       "name": "Sandro Tonali",
       "mk": "sot",
       "k": 1,
-      "odds": 2.85
+      "odds": 2.9
      },
      {
       "name": "Calvin Bassey",
       "mk": "yc",
       "k": 1,
-      "odds": 3.1
+      "odds": 3
      },
      {
       "name": "Omar Marmoush",
       "mk": "yc",
       "k": 1,
-      "odds": 4.5
+      "odds": 4.2
      },
      {
       "name": "Alex Iwobi",
       "mk": "yc",
       "k": 1,
-      "odds": 4
+      "odds": 3.8
      },
      {
       "name": "Antonee Robinson",
       "mk": "yc",
       "k": 1,
-      "odds": 3.5
+      "odds": 3.3
      },
      {
       "name": "James Maddison",
       "mk": "yc",
       "k": 1,
-      "odds": 4.2
+      "odds": 3.8
      },
      {
       "name": "Joshua King",
       "mk": "sot",
       "k": 2,
-      "odds": 4.7
+      "odds": 5.5
      },
      {
       "name": "Joshua King",
       "mk": "yc",
       "k": 1,
-      "odds": 3.4
+      "odds": 3.3
      },
      {
       "name": "Sander Berge",
+      "mk": "yc",
+      "k": 1,
+      "odds": 3.5
+     },
+     {
+      "name": "James Maddison",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.72
+     },
+     {
+      "name": "Sander Berge",
+      "mk": "sot",
+      "k": 1,
+      "odds": 5.5
+     },
+     {
+      "name": "Rodrigo Muniz",
       "mk": "yc",
       "k": 1,
       "odds": 3.6
      },
      {
-      "name": "James Maddison",
-      "mk": "sot",
-      "k": 1,
-      "odds": 1.67
-     },
-     {
-      "name": "Sander Berge",
-      "mk": "sot",
-      "k": 1,
-      "odds": 5
-     },
-     {
-      "name": "Rodrigo Muniz",
-      "mk": "yc",
-      "k": 1,
-      "odds": 3.9
-     },
-     {
       "name": "Omar Marmoush",
       "mk": "sot",
       "k": 1,
-      "odds": 1.19
+      "odds": 1.22
      },
      {
       "name": "Omar Marmoush",
       "mk": "sot",
       "k": 2,
-      "odds": 2.23
+      "odds": 2.3
      },
      {
       "name": "Marcos Senesi",
       "mk": "sot",
       "k": 1,
-      "odds": 4.2
+      "odds": 4.3
      },
      {
       "name": "Conor Gallagher",
       "mk": "yc",
       "k": 1,
-      "odds": 3.7
+      "odds": 3.4
      },
      {
       "name": "Alex Iwobi",
       "mk": "sot",
       "k": 1,
-      "odds": 2.55
+      "odds": 2.65
      },
      {
       "name": "Timothy Castagne",
       "mk": "yc",
       "k": 1,
-      "odds": 3.5
+      "odds": 3.3
      },
      {
       "name": "Mohammed Kudus",
       "mk": "sot",
       "k": 1,
-      "odds": 1.71
+      "odds": 1.75
      },
      {
       "name": "Jan Paul van Hecke",
       "mk": "yc",
       "k": 1,
-      "odds": 4.4
+      "odds": 4
      },
      {
       "name": "Archie Gray",
       "mk": "yc",
       "k": 1,
-      "odds": 4
+      "odds": 3.8
      },
      {
       "name": "Luca Williams-Barnett",
       "mk": "sot",
       "k": 1,
-      "odds": 1.9
+      "odds": 1.68
      },
      {
       "name": "Rodrigo Muniz",
       "mk": "sot",
       "k": 2,
-      "odds": 3.7
+      "odds": 4.1
      },
      {
       "name": "Gonzalo García",
-      "mk": "yc",
-      "k": 1,
-      "odds": 4.4
-     },
-     {
-      "name": "Conor Gallagher",
-      "mk": "sot",
-      "k": 1,
-      "odds": 2.25
-     },
-     {
-      "name": "Omar Marmoush",
-      "mk": "sot",
-      "k": 3,
-      "odds": 4.4
-     },
-     {
-      "name": "Gonzalo García",
-      "mk": "sot",
-      "k": 2,
-      "odds": 3.05
-     },
-     {
-      "name": "Andy Robertson",
-      "mk": "sot",
-      "k": 1,
-      "odds": 4.5
-     },
-     {
-      "name": "Mateus Fernandes",
-      "mk": "yc",
-      "k": 1,
-      "odds": 3.5
-     },
-     {
-      "name": "Mohammed Kudus",
-      "mk": "yc",
-      "k": 1,
-      "odds": 4.7
-     },
-     {
-      "name": "Joshua King",
-      "mk": "sot",
-      "k": 1,
-      "odds": 1.83
-     },
-     {
-      "name": "Jan Paul van Hecke",
-      "mk": "sot",
-      "k": 1,
-      "odds": 4
-     },
-     {
-      "name": "Luca Williams-Barnett",
-      "mk": "yc",
-      "k": 1,
-      "odds": 5
-     },
-     {
-      "name": "Pedro Porro",
-      "mk": "sot",
-      "k": 1,
-      "odds": 2.8
-     },
-     {
-      "name": "Destiny Udogie",
       "mk": "yc",
       "k": 1,
       "odds": 4.3
      },
      {
+      "name": "Conor Gallagher",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.35
+     },
+     {
+      "name": "Ryan Sessegnon",
+      "mk": "yc",
+      "k": 1,
+      "odds": 3
+     },
+     {
+      "name": "Omar Marmoush",
+      "mk": "sot",
+      "k": 3,
+      "odds": 4.6
+     },
+     {
+      "name": "Gonzalo García",
+      "mk": "sot",
+      "k": 2,
+      "odds": 3.4
+     },
+     {
+      "name": "Andy Robertson",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.6
+     },
+     {
+      "name": "Mateus Fernandes",
+      "mk": "yc",
+      "k": 1,
+      "odds": 3.4
+     },
+     {
+      "name": "Mohammed Kudus",
+      "mk": "yc",
+      "k": 1,
+      "odds": 4.3
+     },
+     {
+      "name": "Joshua King",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.93
+     },
+     {
+      "name": "Jan Paul van Hecke",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.1
+     },
+     {
+      "name": "Luca Williams-Barnett",
+      "mk": "yc",
+      "k": 1,
+      "odds": 4.8
+     },
+     {
+      "name": "Pedro Porro",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.9
+     },
+     {
+      "name": "Destiny Udogie",
+      "mk": "yc",
+      "k": 1,
+      "odds": 4
+     },
+     {
       "name": "Dominic Solanke",
       "mk": "sot",
       "k": 3,
-      "odds": 5.8
+      "odds": 6
      },
      {
       "name": "Archie Gray",
       "mk": "sot",
       "k": 1,
-      "odds": 3.15
+      "odds": 3.3
      },
      {
       "name": "Joshua King",
       "mk": "sh",
       "k": 3,
-      "odds": 2.3
+      "odds": 2.45
+     },
+     {
+      "name": "Ryan Sessegnon",
+      "mk": "sh",
+      "k": 2,
+      "odds": 3.5
      },
      {
       "name": "Micky Van de Ven",
@@ -59555,67 +59575,67 @@
       "name": "Joshua King",
       "mk": "sh",
       "k": 4,
-      "odds": 3.8
+      "odds": 4.2
      },
      {
       "name": "Joshua King",
       "mk": "sh",
       "k": 2,
-      "odds": 1.44
+      "odds": 1.52
      },
      {
       "name": "Archie Gray",
       "mk": "sh",
       "k": 1,
-      "odds": 1.52
+      "odds": 1.57
      },
      {
       "name": "Shea Charles",
       "mk": "sh",
       "k": 2,
-      "odds": 3.1
+      "odds": 3.3
      },
      {
       "name": "Jan Paul van Hecke",
       "mk": "sh",
       "k": 2,
-      "odds": 4.3
+      "odds": 3.7
      },
      {
       "name": "Andy Robertson",
       "mk": "sh",
       "k": 1,
-      "odds": 2.02
+      "odds": 2.05
      },
      {
       "name": "Calvin Bassey",
       "mk": "sot",
       "k": 1,
-      "odds": 5.5
+      "odds": 5.6
      },
      {
       "name": "Alex Iwobi",
       "mk": "sh",
       "k": 2,
-      "odds": 2.15
+      "odds": 2.2
      },
      {
       "name": "Pedro Porro",
       "mk": "sh",
       "k": 2,
-      "odds": 2.05
+      "odds": 2.1
      },
      {
       "name": "Mateus Fernandes",
       "mk": "sh",
       "k": 1,
-      "odds": 1.15
+      "odds": 1.16
      },
      {
       "name": "Gonzalo García",
       "mk": "sh",
       "k": 4,
-      "odds": 2.3
+      "odds": 2.5
      },
      {
       "name": "Mateus Fernandes",
@@ -59627,7 +59647,7 @@
       "name": "Omar Marmoush",
       "mk": "sh",
       "k": 3,
-      "odds": 1.27
+      "odds": 1.28
      },
      {
       "name": "Omar Marmoush",
@@ -59639,7 +59659,7 @@
       "name": "Alex Iwobi",
       "mk": "sot",
       "k": 2,
-      "odds": 8.5
+      "odds": 9
      },
      {
       "name": "Omar Marmoush",
@@ -59660,10 +59680,16 @@
       "odds": 2.15
      },
      {
+      "name": "James Maddison",
+      "mk": "sh",
+      "k": 3,
+      "odds": 2.25
+     },
+     {
       "name": "Rodrigo Muniz",
       "mk": "sh",
       "k": 3,
-      "odds": 2
+      "odds": 2.1
      },
      {
       "name": "Marcos Senesi",
@@ -59675,25 +59701,31 @@
       "name": "Sandro Tonali",
       "mk": "sh",
       "k": 1,
-      "odds": 1.21
+      "odds": 1.22
      },
      {
       "name": "Conor Gallagher",
       "mk": "sh",
       "k": 2,
-      "odds": 1.95
+      "odds": 2
      },
      {
       "name": "Dominic Solanke",
       "mk": "sh",
       "k": 2,
-      "odds": 1.1
+      "odds": 1.11
+     },
+     {
+      "name": "Andy Robertson",
+      "mk": "sh",
+      "k": 2,
+      "odds": 5.8
      },
      {
       "name": "Kenny Tete",
       "mk": "sot",
       "k": 1,
-      "odds": 5.3
+      "odds": 5.5
      },
      {
       "name": "Omar Marmoush",
@@ -59711,7 +59743,7 @@
       "name": "Kenny Tete",
       "mk": "rc",
       "k": 1,
-      "odds": 23
+      "odds": 20
      },
      {
       "name": "Alex Iwobi",
@@ -59723,7 +59755,7 @@
       "name": "Micky Van de Ven",
       "mk": "rc",
       "k": 1,
-      "odds": 35
+      "odds": 36
      },
      {
       "name": "David Affengruber",
@@ -59735,25 +59767,25 @@
       "name": "Rodrigo Muniz",
       "mk": "rc",
       "k": 1,
-      "odds": 34
+      "odds": 30
      },
      {
       "name": "Antonee Robinson",
       "mk": "rc",
       "k": 1,
-      "odds": 34
+      "odds": 30
      },
      {
       "name": "Sandro Tonali",
       "mk": "rc",
       "k": 1,
-      "odds": 34
+      "odds": 29
      },
      {
       "name": "James Maddison",
       "mk": "rc",
       "k": 1,
-      "odds": 35
+      "odds": 31
      },
      {
       "name": "Dominic Solanke",
@@ -59777,13 +59809,13 @@
       "name": "Marcos Senesi",
       "mk": "rc",
       "k": 1,
-      "odds": 31
+      "odds": 29
      },
      {
       "name": "Conor Gallagher",
       "mk": "rc",
       "k": 1,
-      "odds": 34
+      "odds": 30
      },
      {
       "name": "Mohammed Kudus",
@@ -59795,31 +59827,31 @@
       "name": "Jan Paul van Hecke",
       "mk": "rc",
       "k": 1,
-      "odds": 35
+      "odds": 31
      },
      {
       "name": "Mateus Fernandes",
       "mk": "rc",
       "k": 1,
-      "odds": 29
+      "odds": 26
      },
      {
       "name": "Gonzalo García",
       "mk": "fc",
       "k": 1,
-      "odds": 1.37
+      "odds": 1.38
      },
      {
       "name": "Alex Iwobi",
       "mk": "fc",
       "k": 2,
-      "odds": 2.25
+      "odds": 2.3
      },
      {
       "name": "Pedro Porro",
       "mk": "fc",
       "k": 1,
-      "odds": 1.26
+      "odds": 1.24
      },
      {
       "name": "Archie Gray",
@@ -59831,7 +59863,7 @@
       "name": "Omar Marmoush",
       "mk": "fc",
       "k": 1,
-      "odds": 1.23
+      "odds": 1.22
      },
      {
       "name": "Dominic Solanke",
@@ -59855,43 +59887,43 @@
       "name": "Alex Iwobi",
       "mk": "fc",
       "k": 1,
-      "odds": 1.28
+      "odds": 1.3
      },
      {
       "name": "David Affengruber",
       "mk": "fc",
       "k": 3,
-      "odds": 2.7
+      "odds": 2.8
      },
      {
       "name": "Gonzalo García",
       "mk": "fc",
       "k": 2,
-      "odds": 2.55
+      "odds": 2.6
      },
      {
       "name": "Joshua King",
       "mk": "fc",
       "k": 2,
-      "odds": 1.9
+      "odds": 1.95
      },
      {
       "name": "Omar Marmoush",
       "mk": "fc",
       "k": 2,
-      "odds": 1.98
+      "odds": 1.97
      },
      {
       "name": "Destiny Udogie",
       "mk": "fc",
       "k": 2,
-      "odds": 1.77
+      "odds": 1.75
      },
      {
       "name": "Calvin Bassey",
       "mk": "fc",
       "k": 2,
-      "odds": 1.77
+      "odds": 1.8
      },
      {
       "name": "Mateus Fernandes",
@@ -59903,19 +59935,25 @@
       "name": "Destiny Udogie",
       "mk": "fc",
       "k": 1,
-      "odds": 1.11
+      "odds": 1.16
      },
      {
       "name": "Marcos Senesi",
       "mk": "fc",
       "k": 2,
-      "odds": 2.1
+      "odds": 2.05
      },
      {
       "name": "Conor Gallagher",
       "mk": "fc",
       "k": 1,
-      "odds": 1.1
+      "odds": 1.15
+     },
+     {
+      "name": "Ryan Sessegnon",
+      "mk": "fc",
+      "k": 2,
+      "odds": 1.8
      },
      {
       "name": "Jan Paul van Hecke",
@@ -59927,19 +59965,19 @@
       "name": "Micky Van de Ven",
       "mk": "fc",
       "k": 1,
-      "odds": 1.42
+      "odds": 1.4
      },
      {
       "name": "Timothy Castagne",
       "mk": "fc",
       "k": 1,
-      "odds": 1.11
+      "odds": 1.12
      },
      {
       "name": "Timothy Castagne",
       "mk": "fc",
       "k": 3,
-      "odds": 3
+      "odds": 3.1
      },
      {
       "name": "Sander Berge",
@@ -59951,13 +59989,13 @@
       "name": "Antonee Robinson",
       "mk": "fc",
       "k": 2,
-      "odds": 2.1
+      "odds": 2.15
      },
      {
       "name": "Timothy Castagne",
       "mk": "fc",
       "k": 2,
-      "odds": 1.78
+      "odds": 1.82
      },
      {
       "name": "Calvin Bassey",
@@ -59969,49 +60007,61 @@
       "name": "Micky Van de Ven",
       "mk": "fc",
       "k": 2,
-      "odds": 2.7
+      "odds": 2.65
      },
      {
       "name": "Mateus Fernandes",
       "mk": "fc",
       "k": 2,
-      "odds": 1.67
+      "odds": 1.65
      },
      {
       "name": "Antonee Robinson",
       "mk": "fc",
       "k": 1,
-      "odds": 1.25
+      "odds": 1.26
+     },
+     {
+      "name": "Ryan Sessegnon",
+      "mk": "fc",
+      "k": 3,
+      "odds": 3.1
      },
      {
       "name": "Mohammed Kudus",
       "mk": "fc",
       "k": 1,
-      "odds": 1.27
+      "odds": 1.25
      },
      {
       "name": "Mateus Fernandes",
       "mk": "fc",
       "k": 3,
-      "odds": 2.75
+      "odds": 2.7
      },
      {
       "name": "Rodrigo Muniz",
       "mk": "fc",
       "k": 2,
-      "odds": 2.1
+      "odds": 2.12
      },
      {
       "name": "Sander Berge",
       "mk": "fc",
       "k": 2,
-      "odds": 1.92
+      "odds": 1.95
+     },
+     {
+      "name": "Ryan Sessegnon",
+      "mk": "sh",
+      "k": 1,
+      "odds": 1.6
      },
      {
       "name": "Shea Charles",
       "mk": "sh",
       "k": 1,
-      "odds": 1.48
+      "odds": 1.53
      },
      {
       "name": "Micky Van de Ven",
@@ -60023,19 +60073,19 @@
       "name": "Joshua King",
       "mk": "sh",
       "k": 1,
-      "odds": 1.02
+      "odds": 1.03
      },
      {
       "name": "Conor Gallagher",
       "mk": "sh",
       "k": 1,
-      "odds": 1.14
+      "odds": 1.16
      },
      {
       "name": "Mohammed Kudus",
       "mk": "sot",
       "k": 2,
-      "odds": 4.3
+      "odds": 4.5
      },
      {
       "name": "James Maddison",
@@ -60047,7 +60097,7 @@
       "name": "Alex Iwobi",
       "mk": "sh",
       "k": 3,
-      "odds": 4
+      "odds": 4.2
      },
      {
       "name": "Mohammed Kudus",
@@ -60059,43 +60109,43 @@
       "name": "James Maddison",
       "mk": "sh",
       "k": 2,
-      "odds": 1.42
+      "odds": 1.43
      },
      {
       "name": "David Affengruber",
       "mk": "sot",
       "k": 1,
-      "odds": 5.5
+      "odds": 5.75
      },
      {
       "name": "Gonzalo García",
       "mk": "sh",
       "k": 5,
-      "odds": 3.5
+      "odds": 3.9
      },
      {
       "name": "Gonzalo García",
       "mk": "sh",
       "k": 3,
-      "odds": 1.58
+      "odds": 1.68
      },
      {
       "name": "Jan Paul van Hecke",
       "mk": "sh",
       "k": 1,
-      "odds": 1.79
+      "odds": 1.64
      },
      {
       "name": "Pedro Porro",
       "mk": "sh",
       "k": 1,
-      "odds": 1.16
+      "odds": 1.19
      },
      {
       "name": "Mohammed Kudus",
       "mk": "sh",
       "k": 2,
-      "odds": 1.3
+      "odds": 1.32
      },
      {
       "name": "Dominic Solanke",
@@ -60104,16 +60154,10 @@
       "odds": 2.2
      },
      {
-      "name": "Mateus Fernandes",
-      "mk": "sot",
-      "k": 2,
-      "odds": 7.5
-     },
-     {
       "name": "Dominic Solanke",
       "mk": "sh",
       "k": 3,
-      "odds": 1.5
+      "odds": 1.52
      },
      {
       "name": "Marcos Senesi",
@@ -60125,25 +60169,25 @@
       "name": "Rodrigo Muniz",
       "mk": "sh",
       "k": 4,
-      "odds": 3.1
+      "odds": 3.4
      },
      {
       "name": "Gonzalo García",
       "mk": "sot",
       "k": 3,
-      "odds": 7
+      "odds": 8.5
      },
      {
       "name": "Gonzalo García",
       "mk": "sh",
       "k": 2,
-      "odds": 1.14
+      "odds": 1.18
      },
      {
       "name": "Antonee Robinson",
       "mk": "sot",
       "k": 1,
-      "odds": 5.5
+      "odds": 5.8
      },
      {
       "name": "Dominic Solanke",
@@ -60155,19 +60199,19 @@
       "name": "Alex Iwobi",
       "mk": "sh",
       "k": 1,
-      "odds": 1.2
+      "odds": 1.23
      },
      {
       "name": "Rodrigo Muniz",
       "mk": "sh",
       "k": 2,
-      "odds": 1.3
+      "odds": 1.36
      },
      {
       "name": "Omar Marmoush",
       "mk": "sh",
       "k": 6,
-      "odds": 3.5
+      "odds": 3.6
      },
      {
       "name": "Dominic Solanke",
@@ -60179,109 +60223,115 @@
       "name": "Calvin Bassey",
       "mk": "rc",
       "k": 1,
-      "odds": 25
+      "odds": 23
      },
      {
       "name": "Archie Gray",
       "mk": "rc",
       "k": 1,
-      "odds": 41
+      "odds": 36
      },
      {
       "name": "Andy Robertson",
-      "mk": "rc",
-      "k": 1,
-      "odds": 34
-     },
-     {
-      "name": "Timothy Castagne",
-      "mk": "sot",
-      "k": 1,
-      "odds": 5.5
-     },
-     {
-      "name": "Joshua King",
       "mk": "rc",
       "k": 1,
       "odds": 30
      },
      {
+      "name": "Ryan Sessegnon",
+      "mk": "rc",
+      "k": 1,
+      "odds": 21
+     },
+     {
+      "name": "Timothy Castagne",
+      "mk": "sot",
+      "k": 1,
+      "odds": 5.8
+     },
+     {
+      "name": "Joshua King",
+      "mk": "rc",
+      "k": 1,
+      "odds": 29
+     },
+     {
       "name": "Gonzalo García",
       "mk": "rc",
       "k": 1,
-      "odds": 35
+      "odds": 36
      },
      {
       "name": "Omar Marmoush",
       "mk": "rc",
       "k": 1,
-      "odds": 36
+      "odds": 41
      },
      {
       "name": "Pedro Porro",
       "mk": "rc",
       "k": 1,
-      "odds": 36
+      "odds": 35
      },
      {
       "name": "Sander Berge",
       "mk": "rc",
       "k": 1,
-      "odds": 31
+      "odds": 29
      },
      {
       "name": "Kenny Tete",
       "mk": "fc",
       "k": 2,
-      "odds": 1.6
+      "odds": 1.63
      },
      {
       "name": "Joshua King",
       "mk": "fc",
       "k": 1,
-      "odds": 1.2
+      "odds": 1.15
      },
      {
       "name": "Kenny Tete",
       "mk": "fc",
       "k": 1,
-      "odds": 1.06
+      "odds": 1.07
      },
      {
       "name": "David Affengruber",
       "mk": "fc",
       "k": 1,
-      "odds": 1.08
+      "odds": 1.09
      },
      {
       "name": "Pedro Porro",
       "mk": "fc",
       "k": 2,
-      "odds": 2.1
+      "odds": 2.05
      },
      {
       "name": "Dominic Solanke",
       "mk": "fc",
       "k": 1,
-      "odds": 1.2
+      "odds": 1.19
      },
      {
       "name": "James Maddison",
       "mk": "fc",
       "k": 2,
-      "odds": 2
+      "odds": 1.98
      },
      {
       "name": "Andy Robertson",
       "mk": "fc",
       "k": 1,
-      "odds": 1.29
+      "odds": 1.28
      },
      {
       "name": "David Affengruber",
       "mk": "fc",
       "k": 2,
-      "odds": 1.65
+      "odds": 1.7
      },
      {
       "name": "Dominic Solanke",
@@ -60293,49 +60343,55 @@
       "name": "Joshua King",
       "mk": "fc",
       "k": 3,
-      "odds": 3.3
+      "odds": 3.5
      },
      {
       "name": "Archie Gray",
       "mk": "fc",
       "k": 2,
-      "odds": 2
+      "odds": 1.98
      },
      {
       "name": "Andy Robertson",
       "mk": "fc",
       "k": 2,
-      "odds": 2.25
+      "odds": 2.2
+     },
+     {
+      "name": "Ryan Sessegnon",
+      "mk": "fc",
+      "k": 1,
+      "odds": 1.11
      },
      {
       "name": "Calvin Bassey",
       "mk": "fc",
       "k": 1,
-      "odds": 1.16
+      "odds": 1.12
      },
      {
       "name": "Mohammed Kudus",
       "mk": "fc",
       "k": 2,
-      "odds": 2.12
+      "odds": 2.15
      },
      {
       "name": "Shea Charles",
       "mk": "fc",
       "k": 3,
-      "odds": 2.8
+      "odds": 2.9
      },
      {
       "name": "Marcos Senesi",
       "mk": "fc",
       "k": 1,
-      "odds": 1.24
+      "odds": 1.23
      },
      {
       "name": "Conor Gallagher",
       "mk": "fc",
       "k": 2,
-      "odds": 1.71
+      "odds": 1.7
      },
      {
       "name": "Jan Paul van Hecke",
@@ -60347,19 +60403,19 @@
       "name": "Shea Charles",
       "mk": "fc",
       "k": 2,
-      "odds": 1.7
+      "odds": 1.75
      },
      {
       "name": "Sander Berge",
       "mk": "fc",
       "k": 3,
-      "odds": 3.4
+      "odds": 3.5
      },
      {
       "name": "Shea Charles",
       "mk": "fc",
       "k": 1,
-      "odds": 1.09
+      "odds": 1.1
      },
      {
       "name": "Sandro Tonali",
@@ -60371,85 +60427,103 @@
       "name": "Destiny Udogie",
       "mk": "fc",
       "k": 3,
-      "odds": 3
+      "odds": 2.95
      },
      {
       "name": "Marcos Senesi",
       "mk": "fc",
       "k": 3,
-      "odds": 3.9
+      "odds": 3.7
      },
      {
       "name": "Rodrigo Muniz",
       "mk": "fc",
       "k": 1,
-      "odds": 1.25
+      "odds": 1.26
      },
      {
       "name": "Sandro Tonali",
       "mk": "fc",
       "k": 2,
-      "odds": 1.92
+      "odds": 1.9
      },
      {
       "name": "Rodrigo Muniz",
       "mk": "fc",
       "k": 3,
-      "odds": 3.9
+      "odds": 4
      },
      {
       "name": "Shea Charles",
       "mk": "sh",
       "k": 3,
-      "odds": 7.5
+      "odds": 8
      },
      {
       "name": "Antonee Robinson",
       "mk": "fc",
       "k": 3,
-      "odds": 3.9
+      "odds": 4.1
+     },
+     {
+      "name": "Destiny Udogie",
+      "mk": "sh",
+      "k": 1,
+      "odds": 2.1
+     },
+     {
+      "name": "Destiny Udogie",
+      "mk": "sh",
+      "k": 2,
+      "odds": 6.25
      },
      {
       "name": "Luca Williams-Barnett",
       "mk": "sh",
       "k": 2,
-      "odds": 1.52
+      "odds": 1.42
      },
      {
       "name": "César Palacios",
       "mk": "sot",
       "k": 1,
-      "odds": 2.18
+      "odds": 2.23
      },
      {
       "name": "César Palacios",
       "mk": "sh",
       "k": 2,
-      "odds": 1.71
-     },
-     {
-      "name": "César Palacios",
-      "mk": "sot",
-      "k": 2,
-      "odds": 6.5
+      "odds": 1.76
      },
      {
       "name": "César Palacios",
       "mk": "fc",
       "k": 2,
-      "odds": 1.5
+      "odds": 1.55
+     },
+     {
+      "name": "Conor Gallagher",
+      "mk": "sh",
+      "k": 3,
+      "odds": 3.6
+     },
+     {
+      "name": "Mateus Fernandes",
+      "mk": "sh",
+      "k": 3,
+      "odds": 3.7
      },
      {
       "name": "Luca Williams-Barnett",
       "mk": "fc",
       "k": 2,
-      "odds": 2.8
+      "odds": 2.75
      },
      {
       "name": "Luca Williams-Barnett",
       "mk": "fc",
       "k": 1,
-      "odds": 1.43
+      "odds": 1.42
      },
      {
       "name": "César Palacios",
@@ -60461,55 +60535,175 @@
       "name": "César Palacios",
       "mk": "sh",
       "k": 1,
-      "odds": 1.08
+      "odds": 1.1
      },
      {
       "name": "César Palacios",
       "mk": "yc",
       "k": 1,
-      "odds": 3.4
+      "odds": 3.2
      },
      {
       "name": "César Palacios",
       "mk": "fc",
       "k": 3,
-      "odds": 2.35
+      "odds": 2.5
      },
      {
       "name": "Conor Gallagher",
       "mk": "fc",
       "k": 3,
-      "odds": 2.85
-     },
-     {
-      "name": "Conor Gallagher",
-      "mk": "sot",
-      "k": 2,
-      "odds": 7
+      "odds": 2.8
      },
      {
       "name": "Luca Williams-Barnett",
       "mk": "sot",
       "k": 2,
-      "odds": 5.2
-     },
-     {
-      "name": "Luca Williams-Barnett",
-      "mk": "sh",
-      "k": 1,
-      "odds": 1.02
+      "odds": 4.3
      },
      {
       "name": "Luca Williams-Barnett",
       "mk": "rc",
       "k": 1,
-      "odds": 71
+      "odds": 56
      },
      {
       "name": "Luca Williams-Barnett",
       "mk": "sh",
       "k": 3,
-      "odds": 2.45
+      "odds": 2.25
+     },
+     {
+      "name": "César Palacios",
+      "mk": "sh",
+      "k": 3,
+      "odds": 3
+     },
+     {
+      "name": "Pedro Porro",
+      "mk": "sh",
+      "k": 3,
+      "odds": 3.9
+     },
+     {
+      "name": "Sander Berge",
+      "mk": "sh",
+      "k": 2,
+      "odds": 7.5
+     },
+     {
+      "name": "Dominic Solanke",
+      "mk": "sh",
+      "k": 7,
+      "odds": 9
+     },
+     {
+      "name": "Luca Williams-Barnett",
+      "mk": "sh",
+      "k": 4,
+      "odds": 3.7
+     },
+     {
+      "name": "Rodrigo Muniz",
+      "mk": "sh",
+      "k": 5,
+      "odds": 5.8
+     },
+     {
+      "name": "Antonee Robinson",
+      "mk": "sh",
+      "k": 2,
+      "odds": 8.5
+     },
+     {
+      "name": "Calvin Bassey",
+      "mk": "sh",
+      "k": 1,
+      "odds": 2.55
+     },
+     {
+      "name": "Antonee Robinson",
+      "mk": "sh",
+      "k": 1,
+      "odds": 2.55
+     },
+     {
+      "name": "Mohammed Kudus",
+      "mk": "sh",
+      "k": 4,
+      "odds": 3.2
+     },
+     {
+      "name": "Alex Iwobi",
+      "mk": "sh",
+      "k": 4,
+      "odds": 9
+     },
+     {
+      "name": "Omar Marmoush",
+      "mk": "sh",
+      "k": 8,
+      "odds": 9
+     },
+     {
+      "name": "Sandro Tonali",
+      "mk": "sh",
+      "k": 3,
+      "odds": 4.1
+     },
+     {
+      "name": "Archie Gray",
+      "mk": "sh",
+      "k": 2,
+      "odds": 3.5
+     },
+     {
+      "name": "Ryan Sessegnon",
+      "mk": "sh",
+      "k": 3,
+      "odds": 9
+     },
+     {
+      "name": "Calvin Bassey",
+      "mk": "sh",
+      "k": 2,
+      "odds": 9
+     },
+     {
+      "name": "Timothy Castagne",
+      "mk": "sh",
+      "k": 1,
+      "odds": 2.6
+     },
+     {
+      "name": "David Affengruber",
+      "mk": "sh",
+      "k": 1,
+      "odds": 2.6
+     },
+     {
+      "name": "David Affengruber",
+      "mk": "sh",
+      "k": 2,
+      "odds": 9.5
+     },
+     {
+      "name": "Timothy Castagne",
+      "mk": "sh",
+      "k": 2,
+      "odds": 9
+     },
+     {
+      "name": "Kenny Tete",
+      "mk": "sh",
+      "k": 1,
+      "odds": 2.25
+     },
+     {
+      "name": "Sander Berge",
+      "mk": "sh",
+      "k": 1,
+      "odds": 2.3
      }
     ],
     "totals": [
@@ -60517,287 +60711,287 @@
       "scope": "home",
       "mk": "sot",
       "line": 4.5,
-      "over": 1.63,
-      "under": 2
+      "over": 1.67,
+      "under": 1.95
      },
      {
       "scope": "home",
       "mk": "cards",
       "line": 1.5,
-      "over": 1.9,
-      "under": 1.77
+      "over": 1.73,
+      "under": 1.95
      },
      {
       "scope": "match",
       "mk": "sot",
       "line": 10.5,
-      "over": 3.5,
-      "under": 1.2
+      "over": 3.8,
+      "under": 1.17
      },
      {
       "scope": "match",
       "mk": "sot",
       "line": 9.5,
-      "over": 2.55,
-      "under": 1.38
+      "over": 2.8,
+      "under": 1.32
      },
      {
       "scope": "match",
       "mk": "sot",
       "line": 8.5,
-      "over": 1.94,
-      "under": 1.68
+      "over": 2.1,
+      "under": 1.58
      },
      {
       "scope": "away",
       "mk": "sot",
       "line": 3.5,
-      "over": 2.12,
-      "under": 1.57
+      "over": 2.28,
+      "under": 1.49
      },
      {
       "scope": "match",
       "mk": "cards",
       "line": 3.5,
-      "over": 1.78,
-      "under": 1.9
+      "over": 1.58,
+      "under": 2.2
      },
      {
       "scope": "home",
       "mk": "sot",
       "line": 5.5,
-      "over": 2.25,
-      "under": 1.5
+      "over": 2.35,
+      "under": 1.46
      },
      {
       "scope": "home",
       "mk": "sot",
       "line": 3.5,
-      "over": 1.27,
-      "under": 3.1
+      "over": 1.29,
+      "under": 2.95
      },
      {
       "scope": "home",
       "mk": "sot",
       "line": 6.5,
-      "over": 3.3,
-      "under": 1.23
+      "over": 3.45,
+      "under": 1.21
      },
      {
       "scope": "away",
       "mk": "sot",
       "line": 4.5,
-      "over": 3.35,
-      "under": 1.23
+      "over": 3.65,
+      "under": 1.18
      },
      {
       "scope": "match",
       "mk": "sot",
       "line": 7.5,
-      "over": 1.54,
-      "under": 2.16
+      "over": 1.63,
+      "under": 2.02
      },
      {
       "scope": "away",
       "mk": "cards",
       "line": 1.5,
-      "over": 1.49,
-      "under": 2.38
+      "over": 1.38,
+      "under": 2.75
      },
      {
       "scope": "match",
       "mk": "cards",
       "line": 4.5,
-      "over": 2.5,
-      "under": 1.44
+      "over": 2.17,
+      "under": 1.58
      },
      {
       "scope": "away",
       "mk": "sot",
       "line": 2.5,
-      "over": 1.45,
-      "under": 2.38
+      "over": 1.52,
+      "under": 2.2
      },
      {
       "scope": "home",
       "mk": "cards",
       "line": 0.5,
-      "over": 1.19,
-      "under": 3.95
+      "over": 1.15,
+      "under": 4.5
      },
      {
       "scope": "home",
       "mk": "cards",
       "line": 2.5,
-      "over": 3.5,
-      "under": 1.24
+      "over": 3.05,
+      "under": 1.3
      },
      {
       "scope": "match",
       "mk": "cards",
       "line": 6.5,
-      "over": 5.75,
-      "under": 1.09
+      "over": 4.6,
+      "under": 1.14
+     },
+     {
+      "scope": "home",
+      "mk": "cards",
+      "line": 3.5,
+      "over": 5.5,
+      "under": 1.1
      },
      {
       "scope": "match",
       "mk": "cards",
       "line": 2.5,
-      "over": 1.33,
-      "under": 2.95
-     },
-     {
-      "scope": "away",
-      "mk": "cards",
-      "line": 0.5,
-      "over": 1.09,
-      "under": 5.75
+      "over": 1.24,
+      "under": 3.5
      },
      {
       "scope": "away",
       "mk": "cards",
       "line": 3.5,
-      "over": 4.1,
-      "under": 1.18
+      "over": 3.5,
+      "under": 1.24
      },
      {
       "scope": "away",
       "mk": "shots",
       "line": 10.5,
-      "over": 1.86,
-      "under": 1.73
-     },
-     {
-      "scope": "home",
-      "mk": "shots",
-      "line": 15.5,
       "over": 1.9,
       "under": 1.7
      },
      {
       "scope": "home",
       "mk": "shots",
+      "line": 15.5,
+      "over": 1.88,
+      "under": 1.71
+     },
+     {
+      "scope": "home",
+      "mk": "shots",
       "line": 14.5,
-      "over": 1.66,
-      "under": 1.95
+      "over": 1.65,
+      "under": 1.97
      },
      {
       "scope": "home",
       "mk": "shots",
       "line": 16.5,
-      "over": 2.2,
-      "under": 1.5
+      "over": 2.17,
+      "under": 1.53
      },
      {
       "scope": "match",
       "mk": "shots",
       "line": 29.5,
-      "over": 3,
-      "under": 1.29
+      "over": 3.05,
+      "under": 1.27
      },
      {
       "scope": "match",
       "mk": "sot",
       "line": 6.5,
-      "over": 1.28,
-      "under": 3
+      "over": 1.33,
+      "under": 2.8
      },
      {
       "scope": "match",
       "mk": "shots",
       "line": 24.5,
-      "over": 1.53,
-      "under": 2.2
+      "over": 1.54,
+      "under": 2.17
      },
      {
       "scope": "match",
       "mk": "cards",
       "line": 5.5,
-      "over": 3.8,
-      "under": 1.21
+      "over": 3.1,
+      "under": 1.3
      },
      {
       "scope": "away",
       "mk": "cards",
       "line": 2.5,
-      "over": 2.4,
-      "under": 1.48
-     },
-     {
-      "scope": "match",
-      "mk": "sot",
-      "line": 11.5,
-      "over": 4.8,
-      "under": 1.1
+      "over": 2.1,
+      "under": 1.63
      },
      {
       "scope": "away",
       "mk": "shots",
       "line": 11.5,
-      "over": 2.25,
-      "under": 1.5
-     },
-     {
-      "scope": "home",
-      "mk": "sot",
-      "line": 7.5,
-      "over": 4.8,
-      "under": 1.09
+      "over": 2.3,
+      "under": 1.47
      },
      {
       "scope": "match",
       "mk": "shots",
       "line": 27.5,
-      "over": 2.2,
-      "under": 1.52
+      "over": 2.23,
+      "under": 1.5
      },
      {
       "scope": "match",
       "mk": "shots",
       "line": 28.5,
-      "over": 2.55,
+      "over": 2.6,
       "under": 1.38
      },
      {
       "scope": "match",
       "mk": "shots",
       "line": 26.5,
-      "over": 1.93,
-      "under": 1.68
+      "over": 1.95,
+      "under": 1.67
      },
      {
       "scope": "match",
       "mk": "shots",
       "line": 23.5,
-      "over": 1.38,
-      "under": 2.6
+      "over": 1.4,
+      "under": 2.55
      },
      {
       "scope": "match",
       "mk": "shots",
       "line": 25.5,
       "over": 1.71,
-      "under": 1.91
+      "under": 1.9
+     },
+     {
+      "scope": "away",
+      "mk": "cards",
+      "line": 4.5,
+      "over": 6,
+      "under": 1.08
      },
      {
       "scope": "away",
       "mk": "shots",
       "line": 9.5,
-      "over": 1.58,
-      "under": 2.07
+      "over": 1.62,
+      "under": 2
      },
      {
       "scope": "away",
       "mk": "sot",
       "line": 1.5,
-      "over": 1.12,
-      "under": 4.4
+      "over": 1.14,
+      "under": 4.1
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 5.5,
+      "over": 1.14,
+      "under": 4.1
      }
     ]
    },
    "probableXI": {
     "source": "ESPN, most-started players in the last 8 matches",
-    "at": "2026-12-02T19:09:06.565Z",
+    "at": "2026-12-03T17:09:01.622Z",
     "home": [
      {
       "id": "324393",
@@ -61038,22 +61232,22 @@
    "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game.",
    "odds1x2": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
-     "h": 1.2,
-     "d": 7,
-     "a": 12
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
+     "h": 1.17,
+     "d": 7.5,
+     "a": 13
     }
    ],
    "oddsBtts": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "yes": 1.67,
      "no": 2.1
     }
    ],
    "oddsOu25": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "over": 1.25,
      "under": 4
     }
@@ -61061,7 +61255,7 @@
    "kickoffUrl": "https://www.kickoff.co.uk/uefa-champions-league-predictions-stats-odds/villarreal-vs-sabah/",
    "props": {
     "source": "Unibet (Kambi feed)",
-    "at": "2026-12-02T19:10:18.097Z",
+    "at": "2026-12-03T17:09:55.985Z",
     "eventId": 1029878851,
     "homeName": "Villarreal",
     "awayName": "Sabah FK",
@@ -61070,13 +61264,13 @@
       "name": "Santiago Mouriño",
       "mk": "sot",
       "k": 1,
-      "odds": 3.05
+      "odds": 3
      },
      {
       "name": "Kaheem Parris",
       "mk": "sot",
       "k": 2,
-      "odds": 5.4
+      "odds": 5.3
      },
      {
       "name": "Steve Solvet",
@@ -61088,7 +61282,7 @@
       "name": "Carlos Romero",
       "mk": "sot",
       "k": 2,
-      "odds": 9
+      "odds": 8.5
      },
      {
       "name": "Christian Nwachukwu",
@@ -61100,37 +61294,31 @@
       "name": "Xander Severina",
       "mk": "sot",
       "k": 2,
-      "odds": 5
+      "odds": 5.2
      },
      {
       "name": "Santi Comesaña",
       "mk": "sot",
       "k": 2,
-      "odds": 5
+      "odds": 5.1
      },
      {
       "name": "Ayoze Pérez",
       "mk": "sot",
       "k": 3,
-      "odds": 3.25
+      "odds": 3.2
      },
      {
       "name": "Du Queiroz",
       "mk": "sot",
       "k": 1,
-      "odds": 2.85
+      "odds": 2.8
      },
      {
       "name": "Orphé Mbina",
       "mk": "sot",
       "k": 2,
-      "odds": 3.5
-     },
-     {
-      "name": "Georges Mikautadze",
-      "mk": "sot",
-      "k": 1,
-      "odds": 1.01
+      "odds": 3.6
      },
      {
       "name": "Carlos Macia",
@@ -61142,13 +61330,13 @@
       "name": "Erivaldo Almeida",
       "mk": "sot",
       "k": 1,
-      "odds": 5.75
+      "odds": 5.8
      },
      {
       "name": "Kaheem Parris",
       "mk": "sot",
       "k": 1,
-      "odds": 1.96
+      "odds": 1.93
      },
      {
       "name": "Alberto Moleiro",
@@ -61166,13 +61354,13 @@
       "name": "Abdullah Khaybulayev",
       "mk": "sot",
       "k": 1,
-      "odds": 4
+      "odds": 3.9
      },
      {
       "name": "Carlos Macia",
       "mk": "sot",
       "k": 2,
-      "odds": 6.5
+      "odds": 6.75
      },
      {
       "name": "Alexander Freeman",
@@ -61184,7 +61372,7 @@
       "name": "Umarali Rakhmonaliev",
       "mk": "sot",
       "k": 1,
-      "odds": 3.6
+      "odds": 3.7
      },
      {
       "name": "Pape Gueye",
@@ -61196,7 +61384,7 @@
       "name": "Joy-Lance Mickels",
       "mk": "sot",
       "k": 1,
-      "odds": 1.58
+      "odds": 1.61
      },
      {
       "name": "Pape Gueye",
@@ -61244,13 +61432,13 @@
       "name": "Veljko Simic",
       "mk": "sot",
       "k": 1,
-      "odds": 1.7
+      "odds": 1.71
      },
      {
       "name": "Khayal Aliyev",
       "mk": "sot",
       "k": 2,
-      "odds": 3.2
+      "odds": 3.25
      },
      {
       "name": "Tani Oluwaseyi",
@@ -61262,13 +61450,13 @@
       "name": "Veljko Simic",
       "mk": "sot",
       "k": 2,
-      "odds": 4.2
+      "odds": 4.3
      },
      {
       "name": "Sergi Cardona",
       "mk": "sot",
       "k": 1,
-      "odds": 3.05
+      "odds": 3
      },
      {
       "name": "Logan Costa",
@@ -61283,12 +61471,6 @@
       "odds": 1.08
      },
      {
-      "name": "Renato Veiga",
-      "mk": "sot",
-      "k": 1,
-      "odds": 3
-     },
-     {
       "name": "Alexander Freeman",
       "mk": "sot",
       "k": 2,
@@ -61298,13 +61480,13 @@
       "name": "Georges Mikautadze",
       "mk": "sot",
       "k": 2,
-      "odds": 1.43
+      "odds": 1.42
      },
      {
       "name": "Ayoze Pérez",
       "mk": "sot",
       "k": 2,
-      "odds": 1.74
+      "odds": 1.73
      },
      {
       "name": "Pape Gueye",
@@ -61316,7 +61498,7 @@
       "name": "Tani Oluwaseyi",
       "mk": "sot",
       "k": 3,
-      "odds": 4.5
+      "odds": 4.4
      },
      {
       "name": "Santi Comesaña",
@@ -61328,7 +61510,7 @@
       "name": "Tajon Buchanan",
       "mk": "sot",
       "k": 1,
-      "odds": 1.46
+      "odds": 1.48
      },
      {
       "name": "Joy-Lance Mickels",
@@ -61340,37 +61522,37 @@
       "name": "Georges Mikautadze",
       "mk": "sot",
       "k": 3,
-      "odds": 2.43
+      "odds": 2.4
      },
      {
       "name": "Khayal Aliyev",
       "mk": "sot",
       "k": 1,
-      "odds": 1.44
+      "odds": 1.45
      },
      {
       "name": "Orphé Mbina",
       "mk": "sot",
       "k": 1,
-      "odds": 1.53
+      "odds": 1.56
      },
      {
       "name": "Pau Navarro",
       "mk": "sot",
       "k": 1,
-      "odds": 3.05
+      "odds": 3.1
      },
      {
       "name": "Georges Mikautadze",
       "mk": "sot",
       "k": 4,
-      "odds": 4.1
+      "odds": 4.2
      },
      {
       "name": "Xander Severina",
       "mk": "sot",
       "k": 1,
-      "odds": 1.91
+      "odds": 1.9
      },
      {
       "name": "Tajon Buchanan",
@@ -61388,7 +61570,7 @@
       "name": "Tani Oluwaseyi",
       "mk": "sot",
       "k": 2,
-      "odds": 2.25
+      "odds": 2.23
      }
     ],
     "totals": [
@@ -61396,7 +61578,7 @@
       "scope": "away",
       "mk": "sot",
       "line": 2.5,
-      "over": 1.4,
+      "over": 1.41,
       "under": 2.5
      },
      {
@@ -61410,7 +61592,7 @@
       "scope": "match",
       "mk": "sot",
       "line": 13.5,
-      "over": 2.95,
+      "over": 2.9,
       "under": 1.3
      },
      {
@@ -61431,8 +61613,8 @@
       "scope": "match",
       "mk": "sot",
       "line": 9.5,
-      "over": 1.28,
-      "under": 3
+      "over": 1.29,
+      "under": 2.95
      },
      {
       "scope": "home",
@@ -61459,29 +61641,29 @@
       "scope": "away",
       "mk": "sot",
       "line": 3.5,
-      "over": 1.98,
-      "under": 1.65
+      "over": 2.02,
+      "under": 1.63
      },
      {
       "scope": "match",
       "mk": "sot",
       "line": 10.5,
-      "over": 1.49,
-      "under": 2.28
+      "over": 1.5,
+      "under": 2.23
      },
      {
       "scope": "match",
       "mk": "sot",
       "line": 8.5,
-      "over": 1.14,
-      "under": 4.1
+      "over": 1.15,
+      "under": 4
      },
      {
       "scope": "away",
       "mk": "sot",
       "line": 4.5,
-      "over": 3.05,
-      "under": 1.27
+      "over": 3.15,
+      "under": 1.26
      },
      {
       "scope": "match",
@@ -61521,22 +61703,22 @@
    "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game.",
    "odds1x2": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
-     "h": 2.63,
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
+     "h": 2.5,
      "d": 4,
-     "a": 2.25
+     "a": 2.35
     }
    ],
    "oddsBtts": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "yes": 1.36,
      "no": 3
     }
    ],
    "oddsOu25": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "over": 1.36,
      "under": 3.2
     }
@@ -61544,7 +61726,7 @@
    "kickoffUrl": "https://www.kickoff.co.uk/uefa-champions-league-predictions-stats-odds/viking-vs-feyenoord/",
    "props": {
     "source": "Unibet (Kambi feed)",
-    "at": "2026-12-02T19:10:18.097Z",
+    "at": "2026-12-03T17:09:55.985Z",
     "eventId": 1029865628,
     "homeName": "Viking Stavanger",
     "awayName": "Feyenoord",
@@ -61945,7 +62127,7 @@
    "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game.",
    "odds1x2": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "h": 1.17,
      "d": 7.5,
      "a": 15
@@ -61953,14 +62135,14 @@
    ],
    "oddsBtts": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "yes": 1.75,
      "no": 2
     }
    ],
    "oddsOu25": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "over": 1.25,
      "under": 4
     }
@@ -61968,7 +62150,7 @@
    "kickoffUrl": "https://www.kickoff.co.uk/uefa-champions-league-predictions-stats-odds/bayern-munich-vs-slavia/",
    "props": {
     "source": "Unibet (Kambi feed)",
-    "at": "2026-12-02T19:10:18.097Z",
+    "at": "2026-12-03T17:09:55.985Z",
     "eventId": 1028943192,
     "homeName": "Bayern Munich",
     "awayName": "Slavia Prague",
@@ -61977,7 +62159,7 @@
       "name": "Luis Díaz",
       "mk": "sot",
       "k": 1,
-      "odds": 1.1
+      "odds": 1.11
      },
      {
       "name": "Tomás Holes",
@@ -61995,13 +62177,13 @@
       "name": "Dayot Upamecano",
       "mk": "sot",
       "k": 1,
-      "odds": 2.9
+      "odds": 2.95
      },
      {
       "name": "Emmanuel Ayaosi",
       "mk": "sot",
       "k": 1,
-      "odds": 1.86
+      "odds": 1.89
      },
      {
       "name": "David Jurasek",
@@ -62013,19 +62195,19 @@
       "name": "Jonathan Tah",
       "mk": "sot",
       "k": 1,
-      "odds": 3.1
+      "odds": 3.05
      },
      {
       "name": "Lennart Karl",
       "mk": "sot",
       "k": 2,
-      "odds": 2.28
+      "odds": 2.3
      },
      {
       "name": "Lennart Karl",
       "mk": "sot",
       "k": 1,
-      "odds": 1.22
+      "odds": 1.21
      },
      {
       "name": "Kim Min-jae",
@@ -62043,13 +62225,13 @@
       "name": "Josip Stanisic",
       "mk": "sot",
       "k": 1,
-      "odds": 2.95
+      "odds": 3
      },
      {
       "name": "Mubarak Suleiman",
       "mk": "sot",
       "k": 1,
-      "odds": 2.6
+      "odds": 2.65
      },
      {
       "name": "Nathaniel Brown",
@@ -62079,7 +62261,7 @@
       "name": "Tom Bischof",
       "mk": "sot",
       "k": 1,
-      "odds": 1.84
+      "odds": 1.85
      },
      {
       "name": "David Zima",
@@ -62091,19 +62273,19 @@
       "name": "Danijel Šturm",
       "mk": "sot",
       "k": 2,
-      "odds": 5.4
+      "odds": 5.3
      },
      {
       "name": "Michal Sadilek",
       "mk": "sot",
       "k": 1,
-      "odds": 4.1
+      "odds": 4.2
      },
      {
       "name": "Lennart Karl",
       "mk": "sot",
       "k": 3,
-      "odds": 4.5
+      "odds": 4.7
      },
      {
       "name": "Caumenan N'Guessan",
@@ -62121,7 +62303,7 @@
       "name": "Hiroki Ito",
       "mk": "sot",
       "k": 1,
-      "odds": 2.8
+      "odds": 2.85
      },
      {
       "name": "Michael Olise",
@@ -62145,7 +62327,7 @@
       "name": "Nathaniel Brown",
       "mk": "sot",
       "k": 1,
-      "odds": 1.56
+      "odds": 1.55
      },
      {
       "name": "Luis Díaz",
@@ -62163,7 +62345,7 @@
       "name": "Danijel Šturm",
       "mk": "sot",
       "k": 1,
-      "odds": 1.92
+      "odds": 1.91
      },
      {
       "name": "Michael Olise",
@@ -62187,31 +62369,31 @@
       "name": "Joshua Kimmich",
       "mk": "sot",
       "k": 1,
-      "odds": 2.9
+      "odds": 2.85
      },
      {
       "name": "Oskar Kubiak",
       "mk": "sot",
       "k": 1,
-      "odds": 2.7
+      "odds": 2.65
      },
      {
       "name": "Luis Díaz",
       "mk": "sot",
       "k": 2,
-      "odds": 1.83
+      "odds": 1.85
      },
      {
       "name": "Wiktor Nowak",
       "mk": "sot",
       "k": 1,
-      "odds": 3.1
+      "odds": 3.15
      },
      {
       "name": "Luis Díaz",
       "mk": "sot",
       "k": 3,
-      "odds": 3.4
+      "odds": 3.5
      },
      {
       "name": "Mojmir Chytil",
@@ -62223,7 +62405,7 @@
       "name": "Mubarak Suleiman",
       "mk": "sot",
       "k": 2,
-      "odds": 9
+      "odds": 9.5
      }
     ],
     "totals": [
@@ -62231,49 +62413,49 @@
       "scope": "away",
       "mk": "sot",
       "line": 4.5,
-      "over": 3.65,
-      "under": 1.19
+      "over": 3.7,
+      "under": 1.18
      },
      {
       "scope": "home",
       "mk": "sot",
       "line": 10.5,
-      "over": 3.4,
-      "under": 1.22
+      "over": 3.45,
+      "under": 1.21
      },
      {
       "scope": "match",
       "mk": "sot",
       "line": 12.5,
-      "over": 2.32,
-      "under": 1.47
+      "over": 2.35,
+      "under": 1.46
      },
      {
       "scope": "match",
       "mk": "sot",
       "line": 11.5,
-      "over": 1.84,
-      "under": 1.76
+      "over": 1.85,
+      "under": 1.75
      },
      {
       "scope": "match",
       "mk": "sot",
       "line": 8.5,
-      "over": 1.15,
-      "under": 4
+      "over": 1.16,
+      "under": 3.9
      },
      {
       "scope": "home",
       "mk": "sot",
       "line": 8.5,
-      "over": 1.94,
-      "under": 1.68
+      "over": 1.96,
+      "under": 1.66
      },
      {
       "scope": "match",
       "mk": "sot",
       "line": 10.5,
-      "over": 1.52,
+      "over": 1.53,
       "under": 2.2
      },
      {
@@ -62281,7 +62463,7 @@
       "mk": "sot",
       "line": 9.5,
       "over": 1.3,
-      "under": 2.9
+      "under": 2.85
      },
      {
       "scope": "match",
@@ -62301,7 +62483,7 @@
       "scope": "away",
       "mk": "sot",
       "line": 3.5,
-      "over": 2.28,
+      "over": 2.3,
       "under": 1.48
      },
      {
@@ -62315,14 +62497,14 @@
       "scope": "home",
       "mk": "sot",
       "line": 7.5,
-      "over": 1.55,
-      "under": 2.15
+      "over": 1.56,
+      "under": 2.12
      },
      {
       "scope": "match",
       "mk": "sot",
       "line": 13.5,
-      "over": 3,
+      "over": 3.05,
       "under": 1.28
      },
      {
@@ -62336,14 +62518,14 @@
       "scope": "home",
       "mk": "sot",
       "line": 6.5,
-      "over": 1.29,
+      "over": 1.3,
       "under": 2.95
      },
      {
       "scope": "home",
       "mk": "sot",
       "line": 5.5,
-      "over": 1.12,
+      "over": 1.13,
       "under": 4.3
      }
     ]
@@ -62363,30 +62545,30 @@
    "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game.",
    "odds1x2": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
-     "h": 1.73,
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
+     "h": 1.8,
      "d": 4.75,
-     "a": 3.7
+     "a": 3.5
     }
    ],
    "oddsBtts": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "yes": 1.29,
      "no": 3.5
     }
    ],
    "oddsOu25": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
-     "over": 1.22,
-     "under": 4.33
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
+     "over": 1.25,
+     "under": 4
     }
    ],
    "kickoffUrl": "https://www.kickoff.co.uk/uefa-champions-league-predictions-stats-odds/barcelona-vs-man-city/",
    "props": {
     "source": "Unibet (Kambi feed)",
-    "at": "2026-12-02T19:10:18.097Z",
+    "at": "2026-12-03T17:09:55.985Z",
     "eventId": 1029878852,
     "homeName": "FC Barcelona",
     "awayName": "Manchester City",
@@ -62395,43 +62577,49 @@
       "name": "Fermín López",
       "mk": "sot",
       "k": 3,
-      "odds": 10
+      "odds": 9.5
      },
      {
       "name": "Enzo Fernández",
       "mk": "sot",
       "k": 1,
-      "odds": 2.04
+      "odds": 2
      },
      {
       "name": "Anthony Gordon",
       "mk": "sot",
       "k": 2,
-      "odds": 3.2
+      "odds": 3.3
      },
      {
       "name": "Rayan Cherki",
       "mk": "sot",
       "k": 1,
-      "odds": 1.68
+      "odds": 1.63
      },
      {
       "name": "Erling Haaland",
       "mk": "sot",
       "k": 3,
-      "odds": 3.15
+      "odds": 3.1
+     },
+     {
+      "name": "Raphinha",
+      "mk": "sot",
+      "k": 4,
+      "odds": 7.5
      },
      {
       "name": "Erling Haaland",
       "mk": "sot",
       "k": 1,
-      "odds": 1.08
+      "odds": 1.07
      },
      {
       "name": "Anthony Gordon",
       "mk": "sot",
       "k": 1,
-      "odds": 1.45
+      "odds": 1.46
      },
      {
       "name": "Karim Adeyemi",
@@ -62443,13 +62631,13 @@
       "name": "Rayan Cherki",
       "mk": "sot",
       "k": 2,
-      "odds": 4.1
+      "odds": 4
      },
      {
       "name": "Enzo Fernández",
       "mk": "sot",
       "k": 2,
-      "odds": 5.75
+      "odds": 5.6
      },
      {
       "name": "Josko Gvardiol",
@@ -62461,25 +62649,19 @@
       "name": "Eric García",
       "mk": "sot",
       "k": 1,
-      "odds": 4.2
-     },
-     {
-      "name": "Lamine Yamal",
-      "mk": "sot",
-      "k": 3,
-      "odds": 4
+      "odds": 4.1
      },
      {
       "name": "Gavi",
       "mk": "sot",
       "k": 1,
-      "odds": 2.9
+      "odds": 2.85
      },
      {
       "name": "Raphinha",
       "mk": "sot",
       "k": 1,
-      "odds": 1.12
+      "odds": 1.11
      },
      {
       "name": "Karim Adeyemi",
@@ -62503,31 +62685,31 @@
       "name": "Phil Foden",
       "mk": "sot",
       "k": 1,
-      "odds": 1.71
+      "odds": 1.68
      },
      {
       "name": "Nico O'Reilly",
       "mk": "sot",
       "k": 1,
-      "odds": 3.2
+      "odds": 3.25
      },
      {
       "name": "Dani Olmo",
       "mk": "sot",
       "k": 1,
-      "odds": 1.67
+      "odds": 1.68
      },
      {
       "name": "Fermín López",
       "mk": "sot",
       "k": 2,
-      "odds": 3.7
+      "odds": 3.6
      },
      {
       "name": "Erling Haaland",
       "mk": "sot",
       "k": 2,
-      "odds": 1.72
+      "odds": 1.68
      },
      {
       "name": "Erling Haaland",
@@ -62539,7 +62721,7 @@
       "name": "Anthony Gordon",
       "mk": "sot",
       "k": 3,
-      "odds": 7.5
+      "odds": 8
      },
      {
       "name": "Pau Cubarsí",
@@ -62557,67 +62739,61 @@
       "name": "Jérémy Doku",
       "mk": "sot",
       "k": 1,
-      "odds": 1.93
+      "odds": 1.91
      },
      {
       "name": "Raphinha",
       "mk": "sot",
       "k": 2,
-      "odds": 1.91
+      "odds": 1.89
      },
      {
       "name": "Abdukodir Khusanov",
       "mk": "sot",
       "k": 1,
-      "odds": 4.7
+      "odds": 4.6
      },
      {
       "name": "Iliman Ndiaye",
       "mk": "sot",
       "k": 1,
-      "odds": 1.91
+      "odds": 1.9
      },
      {
       "name": "Matheus Nunes",
       "mk": "sot",
       "k": 1,
-      "odds": 4.6
+      "odds": 4.7
      },
      {
       "name": "Fermín López",
       "mk": "sot",
       "k": 1,
-      "odds": 1.56
+      "odds": 1.55
      },
      {
       "name": "Gerard Martín",
       "mk": "sot",
       "k": 1,
-      "odds": 4.3
-     },
-     {
-      "name": "Lamine Yamal",
-      "mk": "sot",
-      "k": 2,
-      "odds": 2.05
+      "odds": 4.2
      },
      {
       "name": "Gabriel Jesus",
       "mk": "sot",
       "k": 3,
-      "odds": 5.1
+      "odds": 5.2
      },
      {
       "name": "Gabriel Jesus",
       "mk": "sot",
       "k": 1,
-      "odds": 1.25
+      "odds": 1.26
      },
      {
       "name": "Jérémy Doku",
       "mk": "sot",
       "k": 2,
-      "odds": 5.2
+      "odds": 5.3
      },
      {
       "name": "Ayyoub Bouaddi",
@@ -62635,7 +62811,7 @@
       "name": "Ruben Dias",
       "mk": "sot",
       "k": 1,
-      "odds": 4.7
+      "odds": 4.6
      },
      {
       "name": "João Cancelo",
@@ -62650,16 +62826,10 @@
       "odds": 4.5
      },
      {
-      "name": "Lamine Yamal",
-      "mk": "sot",
-      "k": 1,
-      "odds": 1.16
-     },
-     {
       "name": "Phil Foden",
       "mk": "sot",
       "k": 2,
-      "odds": 4.3
+      "odds": 4.2
      },
      {
       "name": "Raphinha",
@@ -62671,13 +62841,13 @@
       "name": "Gabriel Jesus",
       "mk": "sot",
       "k": 2,
-      "odds": 2.45
+      "odds": 2.5
      },
      {
       "name": "Iliman Ndiaye",
       "mk": "sot",
       "k": 2,
-      "odds": 5.2
+      "odds": 5.1
      },
      {
       "name": "Jules Koundé",
@@ -62689,13 +62859,13 @@
       "name": "Dani Olmo",
       "mk": "sot",
       "k": 2,
-      "odds": 4
+      "odds": 4.2
      },
      {
       "name": "Rodri",
       "mk": "sot",
       "k": 1,
-      "odds": 3.8
+      "odds": 3.7
      }
     ],
     "totals": [
@@ -62703,22 +62873,22 @@
       "scope": "home",
       "mk": "sot",
       "line": 8.5,
-      "over": 4.1,
-      "under": 1.14
+      "over": 4.4,
+      "under": 1.12
      },
      {
       "scope": "match",
       "mk": "sot",
       "line": 10.5,
-      "over": 1.7,
+      "over": 1.71,
       "under": 1.91
      },
      {
       "scope": "home",
       "mk": "sot",
       "line": 4.5,
-      "over": 1.27,
-      "under": 3.1
+      "over": 1.29,
+      "under": 2.95
      },
      {
       "scope": "match",
@@ -62731,43 +62901,43 @@
       "scope": "away",
       "mk": "sot",
       "line": 6.5,
-      "over": 3.8,
-      "under": 1.17
+      "over": 3.6,
+      "under": 1.19
      },
      {
       "scope": "away",
       "mk": "sot",
       "line": 3.5,
-      "over": 1.36,
-      "under": 2.7
+      "over": 1.33,
+      "under": 2.75
      },
      {
       "scope": "away",
       "mk": "sot",
       "line": 5.5,
-      "over": 2.55,
-      "under": 1.4
+      "over": 2.48,
+      "under": 1.42
      },
      {
       "scope": "home",
       "mk": "sot",
       "line": 5.5,
-      "over": 1.58,
-      "under": 2.08
+      "over": 1.62,
+      "under": 2.02
      },
      {
       "scope": "home",
       "mk": "sot",
       "line": 6.5,
-      "over": 2.08,
-      "under": 1.58
+      "over": 2.18,
+      "under": 1.53
      },
      {
       "scope": "home",
       "mk": "sot",
       "line": 7.5,
-      "over": 2.9,
-      "under": 1.3
+      "over": 3.05,
+      "under": 1.27
      },
      {
       "scope": "match",
@@ -62780,15 +62950,15 @@
       "scope": "match",
       "mk": "sot",
       "line": 13.5,
-      "over": 3.6,
+      "over": 3.65,
       "under": 1.19
      },
      {
       "scope": "away",
       "mk": "sot",
       "line": 4.5,
-      "over": 1.79,
-      "under": 1.81
+      "over": 1.75,
+      "under": 1.86
      },
      {
       "scope": "match",
@@ -62801,8 +62971,8 @@
       "scope": "match",
       "mk": "sot",
       "line": 12.5,
-      "over": 2.75,
-      "under": 1.34
+      "over": 2.8,
+      "under": 1.33
      }
     ]
    }
@@ -62821,7 +62991,7 @@
    "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game.",
    "odds1x2": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "h": 1.62,
      "d": 3.9,
      "a": 5.25
@@ -62829,14 +62999,14 @@
    ],
    "oddsBtts": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "yes": 1.5,
      "no": 2.5
     }
    ],
    "oddsOu25": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "over": 1.44,
      "under": 2.75
     }
@@ -62844,7 +63014,7 @@
    "kickoffUrl": "https://www.kickoff.co.uk/uefa-champions-league-predictions-stats-odds/roma-vs-sporting-lisbon/",
    "props": {
     "source": "Unibet (Kambi feed)",
-    "at": "2026-12-02T19:10:18.097Z",
+    "at": "2026-12-03T17:09:55.985Z",
     "eventId": 1029938927,
     "homeName": "Roma",
     "awayName": "Sporting Lisbon",
@@ -63287,7 +63457,7 @@
    "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game.",
    "odds1x2": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "h": 1.91,
      "d": 4.33,
      "a": 3.25
@@ -63295,14 +63465,14 @@
    ],
    "oddsBtts": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "yes": 1.33,
      "no": 3.25
     }
    ],
    "oddsOu25": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "over": 1.33,
      "under": 3.4
     }
@@ -63323,7 +63493,7 @@
    "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game.",
    "odds1x2": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "h": 1.73,
      "d": 4.2,
      "a": 4
@@ -63331,14 +63501,14 @@
    ],
    "oddsBtts": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "yes": 1.44,
      "no": 2.63
     }
    ],
    "oddsOu25": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "over": 1.44,
      "under": 2.75
     }
@@ -63346,7 +63516,7 @@
    "kickoffUrl": "https://www.kickoff.co.uk/uefa-champions-league-predictions-stats-odds/napoli-vs-club-brugge/",
    "props": {
     "source": "Unibet (Kambi feed)",
-    "at": "2026-12-02T19:10:18.097Z",
+    "at": "2026-12-03T17:09:55.985Z",
     "eventId": 1028943186,
     "homeName": "Napoli",
     "awayName": "Club Brugge",
@@ -63741,7 +63911,7 @@
    "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game.",
    "odds1x2": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "h": 2.45,
      "d": 3.6,
      "a": 2.55
@@ -63749,14 +63919,14 @@
    ],
    "oddsBtts": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "yes": 1.44,
      "no": 2.63
     }
    ],
    "oddsOu25": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "over": 1.53,
      "under": 2.5
     }
@@ -63764,7 +63934,7 @@
    "kickoffUrl": "https://www.kickoff.co.uk/uefa-champions-league-predictions-stats-odds/aek-vs-galatasaray/",
    "props": {
     "source": "Unibet (Kambi feed)",
-    "at": "2026-12-02T19:10:18.097Z",
+    "at": "2026-12-03T17:09:55.985Z",
     "eventId": 1029158176,
     "homeName": "AEK Athens",
     "awayName": "Galatasaray",
@@ -64146,7 +64316,7 @@
    "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game.",
    "odds1x2": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "h": 2.6,
      "d": 3.9,
      "a": 2.4
@@ -64154,14 +64324,14 @@
    ],
    "oddsBtts": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "yes": 1.5,
      "no": 2.5
     }
    ],
    "oddsOu25": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "over": 1.53,
      "under": 2.5
     }
@@ -64169,7 +64339,7 @@
    "kickoffUrl": "https://www.kickoff.co.uk/uefa-champions-league-predictions-stats-odds/real-betis-vs-como-calcio/",
    "props": {
     "source": "Unibet (Kambi feed)",
-    "at": "2026-12-02T19:10:18.097Z",
+    "at": "2026-12-03T17:09:55.985Z",
     "eventId": 1028943188,
     "homeName": "Real Betis",
     "awayName": "Como",
@@ -64611,7 +64781,7 @@
    "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game.",
    "odds1x2": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "h": 4.5,
      "d": 4,
      "a": 1.67
@@ -64619,14 +64789,14 @@
    ],
    "oddsBtts": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "yes": 1.62,
      "no": 2.2
     }
    ],
    "oddsOu25": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "over": 1.62,
      "under": 2.3
     }
@@ -64634,7 +64804,7 @@
    "kickoffUrl": "https://www.kickoff.co.uk/uefa-champions-league-predictions-stats-odds/s-bratislava-vs-shakhtar/",
    "props": {
     "source": "Unibet (Kambi feed)",
-    "at": "2026-12-02T19:10:18.097Z",
+    "at": "2026-12-03T17:09:55.985Z",
     "eventId": 1028943170,
     "homeName": "Slovan Bratislava",
     "awayName": "Shakhtar Donetsk",
@@ -65052,7 +65222,7 @@
    "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game.",
    "odds1x2": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "h": 1.48,
      "d": 4.33,
      "a": 6.25
@@ -65060,14 +65230,14 @@
    ],
    "oddsBtts": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "yes": 1.62,
      "no": 2.2
     }
    ],
    "oddsOu25": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "over": 1.5,
      "under": 2.63
     }
@@ -65075,7 +65245,7 @@
    "kickoffUrl": "https://www.kickoff.co.uk/uefa-champions-league-predictions-stats-odds/liverpool-vs-porto/",
    "props": {
     "source": "Unibet (Kambi feed)",
-    "at": "2026-12-02T19:10:18.097Z",
+    "at": "2026-12-03T17:09:55.985Z",
     "eventId": 1028943174,
     "homeName": "Liverpool",
     "awayName": "FC Porto",
@@ -65518,22 +65688,22 @@
    "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game.",
    "odds1x2": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
-     "h": 2.2,
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
+     "h": 2.15,
      "d": 3.8,
-     "a": 2.88
+     "a": 2.9
     }
    ],
    "oddsBtts": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "yes": 1.5,
      "no": 2.5
     }
    ],
    "oddsOu25": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "over": 1.53,
      "under": 2.5
     }
@@ -65541,7 +65711,7 @@
    "kickoffUrl": "https://www.kickoff.co.uk/uefa-champions-league-predictions-stats-odds/arsenal-vs-real-madrid/",
    "props": {
     "source": "Unibet (Kambi feed)",
-    "at": "2026-12-02T19:10:18.097Z",
+    "at": "2026-12-03T17:09:55.985Z",
     "eventId": 1028943172,
     "homeName": "Arsenal",
     "awayName": "Real Madrid",
@@ -65971,7 +66141,7 @@
    "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game.",
    "odds1x2": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "h": 2.55,
      "d": 3.5,
      "a": 2.55
@@ -65979,14 +66149,14 @@
    ],
    "oddsBtts": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "yes": 1.4,
      "no": 2.75
     }
    ],
    "oddsOu25": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "over": 1.44,
      "under": 2.75
     }
@@ -65994,7 +66164,7 @@
    "kickoffUrl": "https://www.kickoff.co.uk/uefa-champions-league-predictions-stats-odds/borussia-dortmund-vs-inter-milan/",
    "props": {
     "source": "Unibet (Kambi feed)",
-    "at": "2026-12-02T19:10:18.097Z",
+    "at": "2026-12-03T17:09:55.985Z",
     "eventId": 1028943177,
     "homeName": "Borussia Dortmund",
     "awayName": "Inter",
@@ -66420,7 +66590,7 @@
    "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game.",
    "odds1x2": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "h": 1.7,
      "d": 4.2,
      "a": 4.2
@@ -66428,14 +66598,14 @@
    ],
    "oddsBtts": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "yes": 1.5,
      "no": 2.5
     }
    ],
    "oddsOu25": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "over": 1.5,
      "under": 2.63
     }
@@ -66443,7 +66613,7 @@
    "kickoffUrl": "https://www.kickoff.co.uk/uefa-champions-league-predictions-stats-odds/stuttgart-vs-lille/",
    "props": {
     "source": "Unibet (Kambi feed)",
-    "at": "2026-12-02T19:10:18.097Z",
+    "at": "2026-12-03T17:09:55.985Z",
     "eventId": 1028943191,
     "homeName": "VfB Stuttgart",
     "awayName": "Lille",
@@ -66452,13 +66622,13 @@
       "name": "Ermedin Demirovic",
       "mk": "sot",
       "k": 2,
-      "odds": 2.55
+      "odds": 2.5
      },
      {
       "name": "Maximilian Mittelstädt",
       "mk": "sot",
       "k": 2,
-      "odds": 7
+      "odds": 6.75
      },
      {
       "name": "Josha Vagnoman",
@@ -66470,7 +66640,7 @@
       "name": "Dilane Bakwa",
       "mk": "sot",
       "k": 1,
-      "odds": 2.08
+      "odds": 2.14
      },
      {
       "name": "Maximilian Mittelstädt",
@@ -66491,16 +66661,10 @@
       "odds": 1.7
      },
      {
-      "name": "Julian Chabot",
-      "mk": "sot",
-      "k": 1,
-      "odds": 3.9
-     },
-     {
       "name": "Ethan Mbappé",
       "mk": "sot",
       "k": 1,
-      "odds": 2.02
+      "odds": 2.06
      },
      {
       "name": "Ethan Mbappé",
@@ -66518,13 +66682,13 @@
       "name": "Grischa Prömel",
       "mk": "sot",
       "k": 1,
-      "odds": 2.08
+      "odds": 2.07
      },
      {
       "name": "Jamie Leweling",
       "mk": "sot",
       "k": 1,
-      "odds": 1.97
+      "odds": 1.94
      },
      {
       "name": "Ayase Ueda",
@@ -66536,7 +66700,7 @@
       "name": "Nikolas Nartey",
       "mk": "sot",
       "k": 1,
-      "odds": 2.28
+      "odds": 2.18
      },
      {
       "name": "Nabil Bentaleb",
@@ -66548,19 +66712,19 @@
       "name": "Deniz Undav",
       "mk": "sot",
       "k": 4,
-      "odds": 8
+      "odds": 7.5
      },
      {
       "name": "Luca Jaquez",
       "mk": "sot",
       "k": 1,
-      "odds": 3.3
+      "odds": 3.2
      },
      {
       "name": "Ayase Ueda",
       "mk": "sot",
       "k": 3,
-      "odds": 6.5
+      "odds": 6.75
      },
      {
       "name": "Grischa Prömel",
@@ -66572,13 +66736,13 @@
       "name": "Chris Führich",
       "mk": "sot",
       "k": 1,
-      "odds": 1.89
+      "odds": 1.87
      },
      {
       "name": "Bilal El Khannouss",
       "mk": "sot",
       "k": 2,
-      "odds": 3.8
+      "odds": 3.7
      },
      {
       "name": "Soriba Diaoune",
@@ -66596,25 +66760,19 @@
       "name": "Ayase Ueda",
       "mk": "sot",
       "k": 1,
-      "odds": 1.36
+      "odds": 1.37
      },
      {
       "name": "Ermedin Demirovic",
       "mk": "sot",
       "k": 3,
-      "odds": 5.4
+      "odds": 5.2
      },
      {
       "name": "Bilal El Khannouss",
       "mk": "sot",
       "k": 1,
-      "odds": 1.58
-     },
-     {
-      "name": "Yanik Noah Spalt",
-      "mk": "sot",
-      "k": 1,
-      "odds": 1.86
+      "odds": 1.57
      },
      {
       "name": "Ramon Hendriks",
@@ -66626,7 +66784,7 @@
       "name": "Deniz Undav",
       "mk": "sot",
       "k": 2,
-      "odds": 1.95
+      "odds": 1.92
      },
      {
       "name": "Benjamin Andre",
@@ -66650,31 +66808,25 @@
       "name": "Chris Führich",
       "mk": "sot",
       "k": 2,
-      "odds": 5.2
+      "odds": 5
      },
      {
       "name": "Maxima Adeagan Goffi",
       "mk": "sot",
       "k": 1,
-      "odds": 5
+      "odds": 4.8
      },
      {
       "name": "Finn Jeltsch",
       "mk": "sot",
       "k": 1,
-      "odds": 3.9
+      "odds": 4
      },
      {
       "name": "Romain Perraud",
       "mk": "sot",
       "k": 1,
-      "odds": 3.2
-     },
-     {
-      "name": "Dilane Bakwa",
-      "mk": "sot",
-      "k": 2,
-      "odds": 6.25
+      "odds": 3.3
      },
      {
       "name": "Ermedin Demirovic",
@@ -66686,13 +66838,7 @@
       "name": "Soriba Diaoune",
       "mk": "sot",
       "k": 1,
-      "odds": 1.56
-     },
-     {
-      "name": "Yanik Noah Spalt",
-      "mk": "sot",
-      "k": 2,
-      "odds": 5
+      "odds": 1.54
      },
      {
       "name": "Soriba Diaoune",
@@ -66704,7 +66850,7 @@
       "name": "Deniz Undav",
       "mk": "sot",
       "k": 1,
-      "odds": 1.13
+      "odds": 1.12
      },
      {
       "name": "Calvin Verdonk",
@@ -66716,7 +66862,7 @@
       "name": "Deniz Undav",
       "mk": "sot",
       "k": 3,
-      "odds": 3.7
+      "odds": 3.6
      }
     ],
     "totals": [
@@ -66731,29 +66877,29 @@
       "scope": "away",
       "mk": "sot",
       "line": 2.5,
-      "over": 1.25,
-      "under": 3.15
+      "over": 1.26,
+      "under": 3.1
      },
      {
       "scope": "match",
       "mk": "sot",
       "line": 9.5,
-      "over": 1.82,
-      "under": 1.78
+      "over": 1.83,
+      "under": 1.77
      },
      {
       "scope": "home",
       "mk": "sot",
       "line": 5.5,
-      "over": 1.78,
-      "under": 1.82
+      "over": 1.79,
+      "under": 1.81
      },
      {
       "scope": "away",
       "mk": "sot",
       "line": 3.5,
-      "over": 1.67,
-      "under": 1.95
+      "over": 1.68,
+      "under": 1.93
      },
      {
       "scope": "away",
@@ -66773,8 +66919,8 @@
       "scope": "match",
       "mk": "sot",
       "line": 8.5,
-      "over": 1.47,
-      "under": 2.32
+      "over": 1.48,
+      "under": 2.3
      },
      {
       "scope": "match",
@@ -66801,8 +66947,8 @@
       "scope": "home",
       "mk": "sot",
       "line": 3.5,
-      "over": 1.15,
-      "under": 4
+      "over": 1.14,
+      "under": 4.1
      },
      {
       "scope": "home",
@@ -66815,22 +66961,22 @@
       "scope": "home",
       "mk": "sot",
       "line": 6.5,
-      "over": 2.48,
-      "under": 1.41
+      "over": 2.5,
+      "under": 1.4
      },
      {
       "scope": "match",
       "mk": "sot",
       "line": 12.5,
-      "over": 4.1,
-      "under": 1.14
+      "over": 4.2,
+      "under": 1.13
      },
      {
       "scope": "match",
       "mk": "sot",
       "line": 10.5,
-      "over": 2.32,
-      "under": 1.47
+      "over": 2.35,
+      "under": 1.46
      }
     ]
    }
@@ -66849,7 +66995,7 @@
    "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game.",
    "odds1x2": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "h": 2.75,
      "d": 3.75,
      "a": 2.3
@@ -66857,14 +67003,14 @@
    ],
    "oddsBtts": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "yes": 1.44,
      "no": 2.63
     }
    ],
    "oddsOu25": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "over": 1.5,
      "under": 2.63
     }
@@ -66872,7 +67018,7 @@
    "kickoffUrl": "https://www.kickoff.co.uk/uefa-champions-league-predictions-stats-odds/lask-linz-vs-fenerbahce/",
    "props": {
     "source": "Unibet (Kambi feed)",
-    "at": "2026-12-02T19:10:18.097Z",
+    "at": "2026-12-03T17:09:55.985Z",
     "eventId": 1028943179,
     "homeName": "LASK",
     "awayName": "Fenerbahçe",
@@ -66905,7 +67051,7 @@
       "name": "Mason Greenwood",
       "mk": "sot",
       "k": 1,
-      "odds": 1.24
+      "odds": 1.2
      },
      {
       "name": "Krystof Danek",
@@ -66947,7 +67093,7 @@
       "name": "Mason Greenwood",
       "mk": "sot",
       "k": 2,
-      "odds": 2.4
+      "odds": 2.25
      },
      {
       "name": "Miguel Freckleton",
@@ -66995,7 +67141,7 @@
       "name": "Kerem Aktürkoglu",
       "mk": "sot",
       "k": 1,
-      "odds": 1.91
+      "odds": 1.94
      },
      {
       "name": "Oguz Aydin",
@@ -67019,7 +67165,7 @@
       "name": "Vedat Muriqi",
       "mk": "sot",
       "k": 3,
-      "odds": 7.5
+      "odds": 8
      },
      {
       "name": "Archie Brown",
@@ -67079,7 +67225,7 @@
       "name": "Irfan Can Kahveci",
       "mk": "sot",
       "k": 1,
-      "odds": 2.48
+      "odds": 2.5
      },
      {
       "name": "Sascha Horvath",
@@ -67145,7 +67291,7 @@
       "name": "Kerem Aktürkoglu",
       "mk": "sot",
       "k": 2,
-      "odds": 5.2
+      "odds": 5.3
      },
      {
       "name": "Samuel Adeniran",
@@ -67157,7 +67303,7 @@
       "name": "Mason Greenwood",
       "mk": "sot",
       "k": 3,
-      "odds": 4.8
+      "odds": 4.4
      },
      {
       "name": "Mattéo Guendouzi",
@@ -67282,7 +67428,7 @@
    "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game.",
    "odds1x2": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "h": 2.15,
      "d": 3.6,
      "a": 3
@@ -67290,14 +67436,14 @@
    ],
    "oddsBtts": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "yes": 1.36,
      "no": 3
     }
    ],
    "oddsOu25": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Wed 2 Dec 19:09",
+     "source": "kickoff.co.uk match page (Bet365), Thu 3 Dec 17:09",
      "over": 1.4,
      "under": 3
     }
@@ -67305,7 +67451,7 @@
    "kickoffUrl": "https://www.kickoff.co.uk/uefa-champions-league-predictions-stats-odds/lens-vs-bodo-glimt/",
    "props": {
     "source": "Unibet (Kambi feed)",
-    "at": "2026-12-02T19:10:18.097Z",
+    "at": "2026-12-03T17:09:55.985Z",
     "eventId": 1028943185,
     "homeName": "Lens",
     "awayName": "Bodø/Glimt",
@@ -67715,7 +67861,4858 @@
      }
     ]
    }
+  },
+  {
+   "league": "Europa League",
+   "home": "AZ Alkmaar",
+   "away": "Sturm Graz",
+   "kickoff": "2026-12-10T17:45:00+00:00",
+   "uefa": {
+    "home": "AZ Alkmaar",
+    "homeCountry": "NED",
+    "away": "Sturm Graz",
+    "awayCountry": "AUT"
+   },
+   "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game.",
+   "props": {
+    "source": "Unibet (Kambi feed)",
+    "at": "2026-12-03T17:09:55.985Z",
+    "eventId": 1028946538,
+    "homeName": "AZ Alkmaar",
+    "awayName": "Sturm Graz",
+    "players": [
+     {
+      "name": "Dave Kwakman",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.1
+     },
+     {
+      "name": "Elijah Dijkstra",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.7
+     },
+     {
+      "name": "Luca Weinhandl",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.9
+     },
+     {
+      "name": "Simon Seidl",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.2
+     },
+     {
+      "name": "Valmir Matoshi",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.05
+     },
+     {
+      "name": "Ro-Zangelo Daal",
+      "mk": "sot",
+      "k": 2,
+      "odds": 2.35
+     },
+     {
+      "name": "Peer Koopmeiners",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.7
+     },
+     {
+      "name": "Ro-Zangelo Daal",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.3
+     },
+     {
+      "name": "Calvin Stengs",
+      "mk": "sot",
+      "k": 2,
+      "odds": 2.65
+     },
+     {
+      "name": "Arjan Malic",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.8
+     },
+     {
+      "name": "Valdemar Byskov",
+      "mk": "sot",
+      "k": 2,
+      "odds": 4.1
+     },
+     {
+      "name": "Mexx Meerdink",
+      "mk": "sot",
+      "k": 2,
+      "odds": 1.63
+     },
+     {
+      "name": "Mexx Meerdink",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.13
+     },
+     {
+      "name": "Bendegúz Kovács",
+      "mk": "sot",
+      "k": 2,
+      "odds": 1.78
+     },
+     {
+      "name": "Oumar Diakite",
+      "mk": "sot",
+      "k": 2,
+      "odds": 3.6
+     },
+     {
+      "name": "Paul Koller",
+      "mk": "sot",
+      "k": 1,
+      "odds": 5.4
+     },
+     {
+      "name": "Jürgen Heil",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.7
+     },
+     {
+      "name": "Joshua Quarshie",
+      "mk": "sot",
+      "k": 1,
+      "odds": 5.2
+     },
+     {
+      "name": "Mexx Meerdink",
+      "mk": "sot",
+      "k": 3,
+      "odds": 2.7
+     },
+     {
+      "name": "Seedy Jatta",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.9
+     },
+     {
+      "name": "Jon Gorenc Stankovic",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.9
+     },
+     {
+      "name": "Wouter Goes",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.3
+     },
+     {
+      "name": "Mateo Chávez",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.1
+     },
+     {
+      "name": "Calvin Stengs",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.38
+     },
+     {
+      "name": "Valdemar Byskov",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.75
+     },
+     {
+      "name": "Jordy Clasie",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.1
+     },
+     {
+      "name": "Ayoub Oufkir",
+      "mk": "sot",
+      "k": 2,
+      "odds": 3.6
+     },
+     {
+      "name": "Ayoub Oufkir",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.62
+     },
+     {
+      "name": "Jacob Hödl",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2
+     },
+     {
+      "name": "Bendegúz Kovács",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.16
+     },
+     {
+      "name": "Denso Kasius",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.6
+     },
+     {
+      "name": "Oumar Diakite",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.6
+     },
+     {
+      "name": "Wesley Hoedt",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.1
+     }
+    ],
+    "totals": [
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 5.5,
+      "over": 1.38,
+      "under": 2.55
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 10.5,
+      "over": 1.97,
+      "under": 1.66
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 8.5,
+      "over": 3.2,
+      "under": 1.25
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 7.5,
+      "over": 2.33,
+      "under": 1.47
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 8.5,
+      "over": 1.33,
+      "under": 2.75
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 2.5,
+      "over": 1.4,
+      "under": 2.5
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 6.5,
+      "over": 1.75,
+      "under": 1.85
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 11.5,
+      "over": 2.55,
+      "under": 1.4
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 3.5,
+      "over": 2,
+      "under": 1.63
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 9.5,
+      "over": 1.58,
+      "under": 2.08
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 4.5,
+      "over": 3.1,
+      "under": 1.26
+     }
+    ]
+   }
+  },
+  {
+   "league": "Europa League",
+   "home": "Marseille",
+   "away": "Celta",
+   "kickoff": "2026-12-10T17:45:00+00:00",
+   "uefa": {
+    "home": "Marseille",
+    "homeCountry": "FRA",
+    "away": "Celta",
+    "awayCountry": "ESP"
+   },
+   "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game.",
+   "props": {
+    "source": "Unibet (Kambi feed)",
+    "at": "2026-12-03T17:09:55.985Z",
+    "eventId": 1028946567,
+    "homeName": "Marseille",
+    "awayName": "Celta Vigo",
+    "players": [
+     {
+      "name": "CJ Egan-Riley",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.4
+     },
+     {
+      "name": "Pierre-Emile Højbjerg",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.1
+     },
+     {
+      "name": "Aleix Febas",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.75
+     },
+     {
+      "name": "Hugo Burcio",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.2
+     },
+     {
+      "name": "Marcos Alonso",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.8
+     },
+     {
+      "name": "Pablo Durán",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.54
+     },
+     {
+      "name": "Sergio Carreira",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.9
+     },
+     {
+      "name": "Ulisses Garcia",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.3
+     },
+     {
+      "name": "Tochukwu Nnadi",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.3
+     },
+     {
+      "name": "Iago Aspas",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.55
+     },
+     {
+      "name": "Hugo González",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.61
+     },
+     {
+      "name": "Williot Swedberg",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.67
+     },
+     {
+      "name": "Nayef Aguerd",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.4
+     },
+     {
+      "name": "Amine Gouiri",
+      "mk": "sot",
+      "k": 2,
+      "odds": 2.12
+     },
+     {
+      "name": "Keyliane Abdallah",
+      "mk": "sot",
+      "k": 2,
+      "odds": 3.9
+     },
+     {
+      "name": "Igor Paixão",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.53
+     },
+     {
+      "name": "Hugo Álvarez",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2
+     },
+     {
+      "name": "Angel Gomes",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.1
+     },
+     {
+      "name": "Timothy Weah",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.5
+     },
+     {
+      "name": "Amine Gouiri",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.25
+     },
+     {
+      "name": "Ferran Jutgla",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.4
+     },
+     {
+      "name": "Javier Rueda",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.12
+     },
+     {
+      "name": "Amine Gouiri",
+      "mk": "sot",
+      "k": 3,
+      "odds": 4.1
+     },
+     {
+      "name": "Abdoulaye Faye",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.3
+     },
+     {
+      "name": "Keyliane Abdallah",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.68
+     },
+     {
+      "name": "Pablo Durán",
+      "mk": "sot",
+      "k": 2,
+      "odds": 3.2
+     },
+     {
+      "name": "Amine Harit",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.15
+     },
+     {
+      "name": "Igor Paixão",
+      "mk": "sot",
+      "k": 2,
+      "odds": 3.2
+     },
+     {
+      "name": "Javi Rodríguez",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.9
+     },
+     {
+      "name": "Kelyann Bezahaf",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.6
+     },
+     {
+      "name": "Yoel Lago",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.6
+     },
+     {
+      "name": "Himad Abdelli",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.98
+     },
+     {
+      "name": "Couhaib Driouech",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.97
+     }
+    ],
+    "totals": [
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 5.5,
+      "over": 2.5,
+      "under": 1.4
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 10.5,
+      "over": 2.7,
+      "under": 1.35
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 8.5,
+      "over": 1.63,
+      "under": 2.02
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 4.5,
+      "over": 2.04,
+      "under": 1.61
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 9.5,
+      "over": 2.05,
+      "under": 1.61
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 4.5,
+      "over": 1.78,
+      "under": 1.82
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 5.5,
+      "over": 3,
+      "under": 1.28
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 3.5,
+      "over": 1.35,
+      "under": 2.7
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 3.5,
+      "over": 1.48,
+      "under": 2.28
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 7.5,
+      "over": 1.35,
+      "under": 2.7
+     }
+    ]
+   }
+  },
+  {
+   "league": "Europa League",
+   "home": "Rennes",
+   "away": "GNK Dinamo",
+   "kickoff": "2026-12-10T17:45:00+00:00",
+   "uefa": {
+    "home": "Rennes",
+    "homeCountry": "FRA",
+    "away": "GNK Dinamo",
+    "awayCountry": "CRO"
+   },
+   "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game.",
+   "props": {
+    "source": "Unibet (Kambi feed)",
+    "at": "2026-12-03T17:09:55.985Z",
+    "eventId": 1028946545,
+    "homeName": "Rennes",
+    "awayName": "Dinamo Zagreb",
+    "players": [
+     {
+      "name": "Adrien Thomasson",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.4
+     },
+     {
+      "name": "Esteban Lepaul",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.13
+     },
+     {
+      "name": "Luka Stojkovic",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.25
+     },
+     {
+      "name": "Dion Beljo",
+      "mk": "sot",
+      "k": 2,
+      "odds": 2.55
+     },
+     {
+      "name": "Abdelhamid Ait Boudlal",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.6
+     },
+     {
+      "name": "Eliezer Mayenda",
+      "mk": "sot",
+      "k": 2,
+      "odds": 2.65
+     },
+     {
+      "name": "Mislav Orsic",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.5
+     },
+     {
+      "name": "Valentin Rongier",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.5
+     },
+     {
+      "name": "Boulaye Dia",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.23
+     },
+     {
+      "name": "Lukas Kacavenda",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.25
+     },
+     {
+      "name": "Arbër Hoxha",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.78
+     },
+     {
+      "name": "Charlie Cresswell",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.4
+     },
+     {
+      "name": "Goncalo Oliveira",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.85
+     },
+     {
+      "name": "Dion Beljo",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.37
+     },
+     {
+      "name": "Sebastian Szymanski",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.1
+     },
+     {
+      "name": "Mateo Lisica",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.5
+     },
+     {
+      "name": "Eliezer Mayenda",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.38
+     },
+     {
+      "name": "Boulaye Dia",
+      "mk": "sot",
+      "k": 3,
+      "odds": 3.9
+     },
+     {
+      "name": "Djaoui Cissé",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.15
+     },
+     {
+      "name": "Mahamadou Nagida",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.6
+     },
+     {
+      "name": "Esteban Lepaul",
+      "mk": "sot",
+      "k": 3,
+      "odds": 2.7
+     },
+     {
+      "name": "Musa Al-Tamari",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.62
+     },
+     {
+      "name": "Luka Ivanusec",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.35
+     },
+     {
+      "name": "Bryan Reynolds",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.15
+     },
+     {
+      "name": "Arbër Hoxha",
+      "mk": "sot",
+      "k": 2,
+      "odds": 4.3
+     },
+     {
+      "name": "Esteban Lepaul",
+      "mk": "sot",
+      "k": 2,
+      "odds": 1.62
+     },
+     {
+      "name": "Boulaye Dia",
+      "mk": "sot",
+      "k": 2,
+      "odds": 2.05
+     },
+     {
+      "name": "Anthony Rouault",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.5
+     }
+    ],
+    "totals": [
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 3.5,
+      "over": 1.82,
+      "under": 1.78
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 11.5,
+      "over": 3.15,
+      "under": 1.25
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 6.5,
+      "over": 2.35,
+      "under": 1.46
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 10.5,
+      "over": 2.38,
+      "under": 1.45
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 4.5,
+      "over": 1.35,
+      "under": 2.7
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 5.5,
+      "over": 1.73,
+      "under": 1.88
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 9.5,
+      "over": 1.85,
+      "under": 1.75
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 8.5,
+      "over": 1.49,
+      "under": 2.28
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 4.5,
+      "over": 2.75,
+      "under": 1.34
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 2.5,
+      "over": 1.32,
+      "under": 2.85
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 7.5,
+      "over": 1.27,
+      "under": 3.1
+     }
+    ]
+   }
+  },
+  {
+   "league": "Europa League",
+   "home": "Anderlecht",
+   "away": "Hoffenheim",
+   "kickoff": "2026-12-10T17:45:00+00:00",
+   "uefa": {
+    "home": "Anderlecht",
+    "homeCountry": "BEL",
+    "away": "Hoffenheim",
+    "awayCountry": "GER"
+   },
+   "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game.",
+   "props": {
+    "source": "Unibet (Kambi feed)",
+    "at": "2026-12-03T17:09:55.985Z",
+    "eventId": 1028946568,
+    "homeName": "Anderlecht",
+    "awayName": "TSG Hoffenheim",
+    "players": [
+     {
+      "name": "Danylo Sikan",
+      "mk": "sot",
+      "k": 2,
+      "odds": 2.35
+     },
+     {
+      "name": "Adam Daghim",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.9
+     },
+     {
+      "name": "Ali Maamar",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.5
+     },
+     {
+      "name": "Mihajlo Cvetkovic",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.42
+     },
+     {
+      "name": "Marten Winkler",
+      "mk": "sot",
+      "k": 2,
+      "odds": 3.8
+     },
+     {
+      "name": "Koki Machida",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.5
+     },
+     {
+      "name": "Andrej Kramaric",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.47
+     },
+     {
+      "name": "Lukas Ambros",
+      "mk": "sot",
+      "k": 2,
+      "odds": 3.2
+     },
+     {
+      "name": "Lukas Ambros",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.55
+     },
+     {
+      "name": "Oleg Reabciuk",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.2
+     },
+     {
+      "name": "Wouter Burger",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.9
+     },
+     {
+      "name": "Thelo Aasgaard",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.87
+     },
+     {
+      "name": "Ozan Kabak",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.5
+     },
+     {
+      "name": "Mihajlo Cvetkovic",
+      "mk": "sot",
+      "k": 2,
+      "odds": 2.75
+     },
+     {
+      "name": "Giulian Biancone",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4
+     },
+     {
+      "name": "Bernardo Fernandes da Silva Junior",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.6
+     },
+     {
+      "name": "Léo Pétrot",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.9
+     },
+     {
+      "name": "Marten Winkler",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.65
+     },
+     {
+      "name": "Mats Rots",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.65
+     },
+     {
+      "name": "Adam Hlozek",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.48
+     },
+     {
+      "name": "Mario Stroeykens",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.1
+     },
+     {
+      "name": "Tawfik Bentayeb",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.38
+     },
+     {
+      "name": "Vladimir Coufal",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.4
+     },
+     {
+      "name": "Fisnik Asllani",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.53
+     },
+     {
+      "name": "Danylo Sikan",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.3
+     },
+     {
+      "name": "Tim Lemperle",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.63
+     },
+     {
+      "name": "Alexander Prass",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.65
+     },
+     {
+      "name": "Enric Llansana",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.35
+     },
+     {
+      "name": "Ludwig Augustinsson",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.8
+     },
+     {
+      "name": "Leon Avdullahu",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.8
+     }
+    ],
+    "totals": [
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 8.5,
+      "over": 1.4,
+      "under": 2.55
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 11.5,
+      "over": 2.75,
+      "under": 1.33
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 5.5,
+      "over": 2,
+      "under": 1.64
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 4.5,
+      "over": 1.5,
+      "under": 2.25
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 10.5,
+      "over": 2.12,
+      "under": 1.56
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 3.5,
+      "over": 1.38,
+      "under": 2.6
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 9.5,
+      "over": 1.68,
+      "under": 1.94
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 6.5,
+      "over": 2.8,
+      "under": 1.32
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 4.5,
+      "over": 1.87,
+      "under": 1.74
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 5.5,
+      "over": 2.75,
+      "under": 1.34
+     }
+    ]
+   }
+  },
+  {
+   "league": "Europa League",
+   "home": "Celje",
+   "away": "Olympiacos",
+   "kickoff": "2026-12-10T17:45:00+00:00",
+   "uefa": {
+    "home": "Celje",
+    "homeCountry": "SVN",
+    "away": "Olympiacos",
+    "awayCountry": "GRE"
+   },
+   "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game."
+  },
+  {
+   "league": "Europa League",
+   "home": "Jagiellonia",
+   "away": "Crystal Palace",
+   "kickoff": "2026-12-10T17:45:00+00:00",
+   "uefa": {
+    "home": "Jagiellonia",
+    "homeCountry": "POL",
+    "away": "Crystal Palace",
+    "awayCountry": "ENG"
+   },
+   "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game.",
+   "props": {
+    "source": "Unibet (Kambi feed)",
+    "at": "2026-12-03T17:09:55.985Z",
+    "eventId": 1028946564,
+    "homeName": "Jagiellonia Białystok",
+    "awayName": "Crystal Palace",
+    "players": [
+     {
+      "name": "Yeremy Pino",
+      "mk": "sot",
+      "k": 2,
+      "odds": 3
+     },
+     {
+      "name": "Jørgen Strand Larsen",
+      "mk": "sot",
+      "k": 2,
+      "odds": 1.97
+     },
+     {
+      "name": "Eddie Nketiah",
+      "mk": "sot",
+      "k": 2,
+      "odds": 2.25
+     },
+     {
+      "name": "Anders Klynge",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.8
+     },
+     {
+      "name": "Kajetan Szmyt",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.9
+     },
+     {
+      "name": "Kamil Jóźwiak",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.15
+     },
+     {
+      "name": "Nik Prelec",
+      "mk": "sot",
+      "k": 2,
+      "odds": 3.2
+     },
+     {
+      "name": "Taras Romanczuk",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.25
+     },
+     {
+      "name": "Quinten Timber",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.5
+     },
+     {
+      "name": "Daichi Kamada",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.83
+     },
+     {
+      "name": "Jean-Philippe Mateta",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.16
+     },
+     {
+      "name": "Nik Prelec",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.54
+     },
+     {
+      "name": "Jefferson Lerma",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.1
+     },
+     {
+      "name": "Ousmane Sow",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.9
+     },
+     {
+      "name": "Dwight McNeil",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.75
+     },
+     {
+      "name": "Rodrigo Conceição",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.8
+     },
+     {
+      "name": "Jean-Philippe Mateta",
+      "mk": "sot",
+      "k": 2,
+      "odds": 1.75
+     },
+     {
+      "name": "Guilherme Manuel Serrao Montoia",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.5
+     },
+     {
+      "name": "Chris Richards",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.5
+     },
+     {
+      "name": "Tyrick Mitchell",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.3
+     },
+     {
+      "name": "Eryk Kozlowski",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.45
+     },
+     {
+      "name": "Adam Wharton",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.2
+     },
+     {
+      "name": "Yuki Kobayashi",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.2
+     },
+     {
+      "name": "Eddie Nketiah",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.29
+     },
+     {
+      "name": "Yeremy Pino",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.49
+     },
+     {
+      "name": "Jesús Imaz",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.58
+     },
+     {
+      "name": "Anan Khalaili",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.8
+     },
+     {
+      "name": "Ben Chilwell",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.85
+     },
+     {
+      "name": "Axel Disasi",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.7
+     },
+     {
+      "name": "Jesús Imaz",
+      "mk": "sot",
+      "k": 2,
+      "odds": 3.5
+     },
+     {
+      "name": "Bernardo Vital",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.4
+     },
+     {
+      "name": "Dusan Stojinovic",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.5
+     },
+     {
+      "name": "Jørgen Strand Larsen",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.21
+     }
+    ],
+    "totals": [
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 9.5,
+      "over": 1.67,
+      "under": 1.96
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 7.5,
+      "over": 3.2,
+      "under": 1.25
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 3.5,
+      "over": 1.63,
+      "under": 2.02
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 6.5,
+      "over": 2.25,
+      "under": 1.5
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 4.5,
+      "over": 2.35,
+      "under": 1.46
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 11.5,
+      "over": 2.75,
+      "under": 1.33
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 4.5,
+      "over": 1.32,
+      "under": 2.85
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 8.5,
+      "over": 1.38,
+      "under": 2.6
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 5.5,
+      "over": 1.67,
+      "under": 1.96
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 10.5,
+      "over": 2.1,
+      "under": 1.58
+     }
+    ]
+   }
+  },
+  {
+   "league": "Europa League",
+   "home": "Omonia",
+   "away": "Celtic",
+   "kickoff": "2026-12-10T17:45:00+00:00",
+   "uefa": {
+    "home": "Omonia",
+    "homeCountry": "CYP",
+    "away": "Celtic",
+    "awayCountry": "SCO"
+   },
+   "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game.",
+   "props": {
+    "source": "Unibet (Kambi feed)",
+    "at": "2026-12-03T17:09:55.985Z",
+    "eventId": 1029243122,
+    "homeName": "Omonia Nicosia",
+    "awayName": "Celtic",
+    "players": [
+     {
+      "name": "Liam Scales",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.2
+     },
+     {
+      "name": "Mika Baur",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.2
+     },
+     {
+      "name": "Cameron Carter-Vickers",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.2
+     },
+     {
+      "name": "Camilo Durán",
+      "mk": "sot",
+      "k": 2,
+      "odds": 2.45
+     },
+     {
+      "name": "Florin Tănase",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.05
+     },
+     {
+      "name": "Hyun-jun Yang",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.73
+     },
+     {
+      "name": "Kieran Tierney",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.8
+     },
+     {
+      "name": "Jaden Montnor",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2
+     },
+     {
+      "name": "Muamer Tanković",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.7
+     },
+     {
+      "name": "Jean-Kevin Duverne",
+      "mk": "sot",
+      "k": 1,
+      "odds": 5.2
+     },
+     {
+      "name": "Benjamin Nygren",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.48
+     },
+     {
+      "name": "Mihlali Mayambela",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.05
+     },
+     {
+      "name": "Andronikos Kakoullis",
+      "mk": "sot",
+      "k": 2,
+      "odds": 3.2
+     },
+     {
+      "name": "Kasper Waarts Høgh",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.33
+     },
+     {
+      "name": "Lubomír Satka",
+      "mk": "sot",
+      "k": 1,
+      "odds": 5
+     },
+     {
+      "name": "Panagiotis Andreou",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.4
+     },
+     {
+      "name": "Neves Filipe Jota",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.58
+     },
+     {
+      "name": "Ewandro Costa",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2
+     },
+     {
+      "name": "Mateo Maric",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.2
+     },
+     {
+      "name": "Muamer Tanković",
+      "mk": "sot",
+      "k": 2,
+      "odds": 4
+     },
+     {
+      "name": "Colby Donovan",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.2
+     },
+     {
+      "name": "Senou Coulibaly",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.4
+     },
+     {
+      "name": "Loïs Diony",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.54
+     },
+     {
+      "name": "Camilo Durán",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.34
+     },
+     {
+      "name": "Loïs Diony",
+      "mk": "sot",
+      "k": 2,
+      "odds": 3.2
+     },
+     {
+      "name": "Andronikos Kakoullis",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.52
+     },
+     {
+      "name": "Kasper Waarts Høgh",
+      "mk": "sot",
+      "k": 2,
+      "odds": 2.4
+     },
+     {
+      "name": "Callum McGregor",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.1
+     },
+     {
+      "name": "Alex Oxlade-Chamberlain",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.15
+     },
+     {
+      "name": "Neves Filipe Jota",
+      "mk": "sot",
+      "k": 2,
+      "odds": 3.5
+     },
+     {
+      "name": "Luke McCowan",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.97
+     }
+    ],
+    "totals": [
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 5.5,
+      "over": 2.3,
+      "under": 1.48
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 9.5,
+      "over": 2.18,
+      "under": 1.53
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 8.5,
+      "over": 1.7,
+      "under": 1.91
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 7.5,
+      "over": 1.4,
+      "under": 2.55
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 3.5,
+      "over": 1.68,
+      "under": 1.94
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 10.5,
+      "over": 2.95,
+      "under": 1.3
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 4.5,
+      "over": 2.5,
+      "under": 1.41
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 4.5,
+      "over": 1.65,
+      "under": 1.98
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 3.5,
+      "over": 1.28,
+      "under": 3
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 2.5,
+      "over": 1.26,
+      "under": 3.15
+     }
+    ]
+   }
+  },
+  {
+   "league": "Europa League",
+   "home": "H. Beer-Sheva",
+   "away": "Juventus",
+   "kickoff": "2026-12-10T17:45:00+00:00",
+   "uefa": {
+    "home": "H. Beer-Sheva",
+    "homeCountry": "ISR",
+    "away": "Juventus",
+    "awayCountry": "ITA"
+   },
+   "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game.",
+   "props": {
+    "source": "Unibet (Kambi feed)",
+    "at": "2026-12-03T17:09:55.985Z",
+    "eventId": 1028946561,
+    "homeName": "Hapoel Beer Sheva",
+    "awayName": "Juventus",
+    "players": [
+     {
+      "name": "Javon Romario East",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.78
+     },
+     {
+      "name": "Francisco Conceição",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.5
+     },
+     {
+      "name": "Douglas Luiz",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.15
+     },
+     {
+      "name": "Djibril Diop",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.9
+     },
+     {
+      "name": "Adrián Ugarriza",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.68
+     },
+     {
+      "name": "Kerim Alajbegovic",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.4
+     },
+     {
+      "name": "Eliel Peretz",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.7
+     },
+     {
+      "name": "Pape Sarr",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.15
+     },
+     {
+      "name": "Nick Woltemade",
+      "mk": "sot",
+      "k": 2,
+      "odds": 2.15
+     },
+     {
+      "name": "Jhon Lucumí",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.7
+     },
+     {
+      "name": "Juan Cabal",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.6
+     },
+     {
+      "name": "Randal Kolo Muani",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.19
+     },
+     {
+      "name": "Nick Woltemade",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.26
+     },
+     {
+      "name": "Muhammad Abu Rumi",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.3
+     },
+     {
+      "name": "Pedro Amador",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.3
+     },
+     {
+      "name": "Igor Zlatanovic",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.75
+     },
+     {
+      "name": "Amankwah Forson",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.15
+     },
+     {
+      "name": "Jeff Ekhator",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.33
+     },
+     {
+      "name": "Bremer",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.8
+     },
+     {
+      "name": "Randal Kolo Muani",
+      "mk": "sot",
+      "k": 2,
+      "odds": 1.9
+     },
+     {
+      "name": "Jeremie Boga",
+      "mk": "sot",
+      "k": 2,
+      "odds": 2.65
+     },
+     {
+      "name": "Teun Koopmeiners",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.35
+     },
+     {
+      "name": "Edon Zhegrova",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.67
+     },
+     {
+      "name": "Zahi Ahmed",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.05
+     },
+     {
+      "name": "Weston McKennie",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.9
+     },
+     {
+      "name": "Yonas Malede",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.35
+     },
+     {
+      "name": "Niv Yehoshua",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.6
+     },
+     {
+      "name": "Jeremie Boga",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.38
+     },
+     {
+      "name": "Lloyd Kelly",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.5
+     },
+     {
+      "name": "Miguel Vitor",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.8
+     }
+    ],
+    "totals": [
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 9.5,
+      "over": 1.93,
+      "under": 1.68
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 2.5,
+      "over": 1.42,
+      "under": 2.45
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 4.5,
+      "over": 1.3,
+      "under": 2.85
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 3.5,
+      "over": 2.06,
+      "under": 1.6
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 7.5,
+      "over": 1.3,
+      "under": 2.95
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 7.5,
+      "over": 3.15,
+      "under": 1.25
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 4.5,
+      "over": 3.2,
+      "under": 1.24
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 6.5,
+      "over": 2.23,
+      "under": 1.52
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 10.5,
+      "over": 2.5,
+      "under": 1.4
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 8.5,
+      "over": 1.54,
+      "under": 2.17
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 5.5,
+      "over": 1.65,
+      "under": 1.98
+     }
+    ]
+   }
+  },
+  {
+   "league": "Europa League",
+   "home": "Ararat-Armenia",
+   "away": "N.E.C.",
+   "kickoff": "2026-12-10T17:45:00+00:00",
+   "uefa": {
+    "home": "Ararat-Armenia",
+    "homeCountry": "ARM",
+    "away": "N.E.C.",
+    "awayCountry": "NED"
+   },
+   "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game."
+  },
+  {
+   "league": "Europa League",
+   "home": "Leverkusen",
+   "away": "Beşiktaş",
+   "kickoff": "2026-12-10T20:00:00+00:00",
+   "uefa": {
+    "home": "Leverkusen",
+    "homeCountry": "GER",
+    "away": "Beşiktaş",
+    "awayCountry": "TUR"
+   },
+   "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game.",
+   "props": {
+    "source": "Unibet (Kambi feed)",
+    "at": "2026-12-03T17:09:55.985Z",
+    "eventId": 1028946550,
+    "homeName": "Bayer Leverkusen",
+    "awayName": "Beşiktaş",
+    "players": [
+     {
+      "name": "Ernest Poku",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.55
+     },
+     {
+      "name": "Miguel Gutiérrez",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.1
+     },
+     {
+      "name": "Malik Tillman",
+      "mk": "sot",
+      "k": 2,
+      "odds": 3.7
+     },
+     {
+      "name": "Dusan Vlahovic",
+      "mk": "sot",
+      "k": 2,
+      "odds": 2.9
+     },
+     {
+      "name": "Junior Olaïtan Ishola",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.35
+     },
+     {
+      "name": "Patrik Schick",
+      "mk": "sot",
+      "k": 4,
+      "odds": 4.5
+     },
+     {
+      "name": "Leandro Trossard",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.85
+     },
+     {
+      "name": "Václav Cerny",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.05
+     },
+     {
+      "name": "Patrik Schick",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.11
+     },
+     {
+      "name": "Wilfred Ndidi",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.5
+     },
+     {
+      "name": "Dusan Vlahovic",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.47
+     },
+     {
+      "name": "Orkun Kokcu",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2
+     },
+     {
+      "name": "Jarell Quansah",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.6
+     },
+     {
+      "name": "Aleix Garcia",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.12
+     },
+     {
+      "name": "Moussa Diaby",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.55
+     },
+     {
+      "name": "Oh Hyeon-gyu",
+      "mk": "sot",
+      "k": 2,
+      "odds": 3.9
+     },
+     {
+      "name": "Patrik Schick",
+      "mk": "sot",
+      "k": 2,
+      "odds": 1.55
+     },
+     {
+      "name": "Edmond Tapsoba",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3
+     },
+     {
+      "name": "Malik Tillman",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.63
+     },
+     {
+      "name": "Nathan Tella",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.68
+     },
+     {
+      "name": "Ilhan Fakili",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.05
+     },
+     {
+      "name": "Facundo Medina",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.5
+     },
+     {
+      "name": "Ibrahim Maza",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.53
+     },
+     {
+      "name": "Salih Özcan",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4
+     },
+     {
+      "name": "Patrik Schick",
+      "mk": "sot",
+      "k": 3,
+      "odds": 2.5
+     },
+     {
+      "name": "Ezequiel Fernández",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.4
+     },
+     {
+      "name": "Loïc Badé",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.4
+     },
+     {
+      "name": "Oh Hyeon-gyu",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.68
+     },
+     {
+      "name": "Afonso Bastardo Moreira",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.57
+     }
+    ],
+    "totals": [
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 3.5,
+      "over": 1.7,
+      "under": 1.92
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 11.5,
+      "over": 2.95,
+      "under": 1.29
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 5.5,
+      "over": 1.7,
+      "under": 1.92
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 4.5,
+      "over": 1.33,
+      "under": 2.75
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 8.5,
+      "over": 1.43,
+      "under": 2.43
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 6.5,
+      "over": 2.3,
+      "under": 1.48
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 9.5,
+      "over": 1.74,
+      "under": 1.87
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 10.5,
+      "over": 2.23,
+      "under": 1.5
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 4.5,
+      "over": 2.5,
+      "under": 1.41
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 2.5,
+      "over": 1.26,
+      "under": 3.1
+     }
+    ]
+   }
+  },
+  {
+   "league": "Europa League",
+   "home": "Benfica",
+   "away": "OFI Crete",
+   "kickoff": "2026-12-10T20:00:00+00:00",
+   "uefa": {
+    "home": "Benfica",
+    "homeCountry": "POR",
+    "away": "OFI Crete",
+    "awayCountry": "GRE"
+   },
+   "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game.",
+   "props": {
+    "source": "Unibet (Kambi feed)",
+    "at": "2026-12-03T17:09:55.985Z",
+    "eventId": 1028946542,
+    "homeName": "Benfica",
+    "awayName": "OFI Crete",
+    "players": [
+     {
+      "name": "Rafa Silva",
+      "mk": "sot",
+      "k": 2,
+      "odds": 2.17
+     },
+     {
+      "name": "Manuel Jorge Silva",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3
+     },
+     {
+      "name": "Enzo Barrenechea",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3
+     },
+     {
+      "name": "Claudio Echeverri",
+      "mk": "sot",
+      "k": 2,
+      "odds": 2.7
+     },
+     {
+      "name": "Vangelis Pavlidis",
+      "mk": "sot",
+      "k": 3,
+      "odds": 1.88
+     },
+     {
+      "name": "Claudio Echeverri",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.38
+     },
+     {
+      "name": "Lorenzo Dickmann",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.6
+     },
+     {
+      "name": "Clément Lenglet",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3
+     },
+     {
+      "name": "Taxiarchis Fountas",
+      "mk": "sot",
+      "k": 2,
+      "odds": 4.5
+     },
+     {
+      "name": "Andreas Schjelderup",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.41
+     },
+     {
+      "name": "Gianluca Prestianni",
+      "mk": "sot",
+      "k": 2,
+      "odds": 1.98
+     },
+     {
+      "name": "Gianluca Prestianni",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.21
+     },
+     {
+      "name": "Jakub Kamiński",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.35
+     },
+     {
+      "name": "Thiago Nuss",
+      "mk": "sot",
+      "k": 2,
+      "odds": 4.2
+     },
+     {
+      "name": "Dimitrios Nikolaou",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4
+     },
+     {
+      "name": "Christos Sielis",
+      "mk": "sot",
+      "k": 1,
+      "odds": 5
+     },
+     {
+      "name": "Thiago Nuss",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.75
+     },
+     {
+      "name": "Georgiy Sudakov",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.58
+     },
+     {
+      "name": "Tomás Araújo",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3
+     },
+     {
+      "name": "Jhon Durán",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.13
+     },
+     {
+      "name": "Alexander Bah",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.55
+     },
+     {
+      "name": "Alessandro Circati",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.8
+     },
+     {
+      "name": "Andreas Bouchalakis",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.8
+     },
+     {
+      "name": "Athanasios Androutsos",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.1
+     },
+     {
+      "name": "Nikolaos Athanasiou",
+      "mk": "sot",
+      "k": 1,
+      "odds": 5
+     },
+     {
+      "name": "Daniel Armando Fonseca da Silva Banjaqui",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.95
+     },
+     {
+      "name": "Jhon Durán",
+      "mk": "sot",
+      "k": 2,
+      "odds": 1.65
+     },
+     {
+      "name": "Aitor Cantalapiedra",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.1
+     },
+     {
+      "name": "Rafa Silva",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.26
+     },
+     {
+      "name": "Vangelis Pavlidis",
+      "mk": "sot",
+      "k": 2,
+      "odds": 1.3
+     },
+     {
+      "name": "Samuel Dahl",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.1
+     },
+     {
+      "name": "Dodi Lukébakio",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.3
+     },
+     {
+      "name": "Achilleas Poungouras",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.4
+     },
+     {
+      "name": "Taxiarchis Fountas",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.8
+     },
+     {
+      "name": "João Palhinha",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.2
+     },
+     {
+      "name": "Souffian El Karouani",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.05
+     }
+    ],
+    "totals": [
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 10.5,
+      "over": 1.47,
+      "under": 2.33
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 3.5,
+      "over": 2.3,
+      "under": 1.48
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 9.5,
+      "over": 1.26,
+      "under": 3.15
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 13.5,
+      "over": 2.75,
+      "under": 1.33
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 7.5,
+      "over": 1.47,
+      "under": 2.32
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 8.5,
+      "over": 1.82,
+      "under": 1.78
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 12.5,
+      "over": 2.16,
+      "under": 1.54
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 2.5,
+      "over": 1.53,
+      "under": 2.18
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 9.5,
+      "over": 2.33,
+      "under": 1.46
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 11.5,
+      "over": 1.74,
+      "under": 1.86
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 10.5,
+      "over": 3.1,
+      "under": 1.26
+     }
+    ]
+   }
+  },
+  {
+   "league": "Europa League",
+   "home": "Milan",
+   "away": "Sunderland",
+   "kickoff": "2026-12-10T20:00:00+00:00",
+   "uefa": {
+    "home": "Milan",
+    "homeCountry": "ITA",
+    "away": "Sunderland",
+    "awayCountry": "ENG"
+   },
+   "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game.",
+   "props": {
+    "source": "Unibet (Kambi feed)",
+    "at": "2026-12-03T17:09:55.985Z",
+    "eventId": 1028946547,
+    "homeName": "AC Milan",
+    "awayName": "Sunderland",
+    "players": [
+     {
+      "name": "Alphadjo Cissè",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.43
+     },
+     {
+      "name": "Sankhoun Diawara",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.8
+     },
+     {
+      "name": "Ardon Jashari",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.4
+     },
+     {
+      "name": "Nilson Angulo",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.72
+     },
+     {
+      "name": "Thomas Meunier",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.8
+     },
+     {
+      "name": "Timur Tutierov",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.5
+     },
+     {
+      "name": "Christian Pulisic",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.36
+     },
+     {
+      "name": "Chemsdine Talbi",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.1
+     },
+     {
+      "name": "Omari Hutchinson",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.85
+     },
+     {
+      "name": "Wilson Isidor",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.5
+     },
+     {
+      "name": "Gonçalo Ramos",
+      "mk": "sot",
+      "k": 3,
+      "odds": 3.2
+     },
+     {
+      "name": "Diego Moreira",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.2
+     },
+     {
+      "name": "Nordi Mukiele",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.1
+     },
+     {
+      "name": "Koni De Winter",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.7
+     },
+     {
+      "name": "Luka Modric",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.45
+     },
+     {
+      "name": "Yunus Musah",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.8
+     },
+     {
+      "name": "Reinildo Mandava",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.5
+     },
+     {
+      "name": "Trai Hume",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.4
+     },
+     {
+      "name": "Luke O'Nien",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.8
+     },
+     {
+      "name": "Christopher Rigg",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.55
+     },
+     {
+      "name": "Adrien Rabiot",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.95
+     },
+     {
+      "name": "Malick Fofana",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.9
+     },
+     {
+      "name": "Noah Sadiki",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.5
+     },
+     {
+      "name": "Alphadjo Cissè",
+      "mk": "sot",
+      "k": 2,
+      "odds": 2.8
+     },
+     {
+      "name": "Enzo Le Fée",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.82
+     },
+     {
+      "name": "Brian Brobbey",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.41
+     },
+     {
+      "name": "Mario Gila",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.7
+     },
+     {
+      "name": "Gonçalo Ramos",
+      "mk": "sot",
+      "k": 2,
+      "odds": 1.85
+     },
+     {
+      "name": "Gonçalo Ramos",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.18
+     },
+     {
+      "name": "Christian Pulisic",
+      "mk": "sot",
+      "k": 2,
+      "odds": 2.55
+     },
+     {
+      "name": "Davide Bartesaghi",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.9
+     }
+    ],
+    "totals": [
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 10.5,
+      "over": 2.43,
+      "under": 1.43
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 3.5,
+      "over": 1.61,
+      "under": 2.04
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 5.5,
+      "over": 1.98,
+      "under": 1.65
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 7.5,
+      "over": 1.28,
+      "under": 3
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 9.5,
+      "over": 1.89,
+      "under": 1.72
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 4.5,
+      "over": 1.48,
+      "under": 2.28
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 4.5,
+      "over": 2.32,
+      "under": 1.47
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 8.5,
+      "over": 1.52,
+      "under": 2.2
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 6.5,
+      "over": 2.8,
+      "under": 1.32
+     }
+    ]
+   }
+  },
+  {
+   "league": "Europa League",
+   "home": "Lyon",
+   "away": "Union SG",
+   "kickoff": "2026-12-10T20:00:00+00:00",
+   "uefa": {
+    "home": "Lyon",
+    "homeCountry": "FRA",
+    "away": "Union SG",
+    "awayCountry": "BEL"
+   },
+   "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game.",
+   "props": {
+    "source": "Unibet (Kambi feed)",
+    "at": "2026-12-03T17:09:55.985Z",
+    "eventId": 1028946531,
+    "homeName": "Lyon",
+    "awayName": "Union Saint-Gilloise",
+    "players": [
+     {
+      "name": "Moussa Niakhaté",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4
+     },
+     {
+      "name": "Rémi Stéphane Himbert",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.4
+     },
+     {
+      "name": "Kevin Rodríguez",
+      "mk": "sot",
+      "k": 2,
+      "odds": 4.1
+     },
+     {
+      "name": "Nicolás Tagliafico",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.9
+     },
+     {
+      "name": "Ruben Kluivert",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4
+     },
+     {
+      "name": "Guilherme Smith",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.72
+     },
+     {
+      "name": "Besfort Zeneli",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.35
+     },
+     {
+      "name": "Kamiel Van De Perre",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.7
+     },
+     {
+      "name": "Tanner Tessmann",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.1
+     },
+     {
+      "name": "Abner Vinicius da Silva Santos",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.7
+     },
+     {
+      "name": "Corentin Tolisso",
+      "mk": "sot",
+      "k": 2,
+      "odds": 3
+     },
+     {
+      "name": "Noah Nartey",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.07
+     },
+     {
+      "name": "Guilherme Smith",
+      "mk": "sot",
+      "k": 2,
+      "odds": 4
+     },
+     {
+      "name": "Massiré Sylla",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.2
+     },
+     {
+      "name": "Denzel De Roeve",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.9
+     },
+     {
+      "name": "Felix Bacher",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.7
+     },
+     {
+      "name": "Keito Nakamura",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.45
+     },
+     {
+      "name": "Relebohile Mofokeng",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.87
+     },
+     {
+      "name": "Kevin Rodríguez",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.75
+     },
+     {
+      "name": "Khalis Merah",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.75
+     },
+     {
+      "name": "Raul Florucz",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.58
+     },
+     {
+      "name": "Darius Olaru",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.9
+     },
+     {
+      "name": "Julien Duranville",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.6
+     },
+     {
+      "name": "Nohim Chibani",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4
+     },
+     {
+      "name": "Raul Florucz",
+      "mk": "sot",
+      "k": 2,
+      "odds": 3.5
+     },
+     {
+      "name": "Adem Zorgane",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.8
+     },
+     {
+      "name": "Louis Patris",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.8
+     },
+     {
+      "name": "Ernest Nuamah",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.55
+     },
+     {
+      "name": "Kail Boudache",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.73
+     },
+     {
+      "name": "Ross Sykes",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3
+     },
+     {
+      "name": "Zachary Athekame",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.4
+     },
+     {
+      "name": "Corentin Tolisso",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.48
+     },
+     {
+      "name": "Keito Nakamura",
+      "mk": "sot",
+      "k": 2,
+      "odds": 2.9
+     }
+    ],
+    "totals": [
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 3.5,
+      "over": 1.27,
+      "under": 3.1
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 9.5,
+      "over": 2,
+      "under": 1.64
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 5.5,
+      "over": 2.23,
+      "under": 1.5
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 7.5,
+      "over": 1.32,
+      "under": 2.85
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 3.5,
+      "over": 1.55,
+      "under": 2.15
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 4.5,
+      "over": 2.2,
+      "under": 1.53
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 8.5,
+      "over": 1.58,
+      "under": 2.08
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 4.5,
+      "over": 1.62,
+      "under": 2.02
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 10.5,
+      "over": 2.6,
+      "under": 1.38
+     }
+    ]
+   }
+  },
+  {
+   "league": "Europa League",
+   "home": "Real Sociedad",
+   "away": "Torreense",
+   "kickoff": "2026-12-10T20:00:00+00:00",
+   "uefa": {
+    "home": "Real Sociedad",
+    "homeCountry": "ESP",
+    "away": "Torreense",
+    "awayCountry": "POR"
+   },
+   "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game.",
+   "props": {
+    "source": "Unibet (Kambi feed)",
+    "at": "2026-12-03T17:09:55.985Z",
+    "eventId": 1028946533,
+    "homeName": "Real Sociedad",
+    "awayName": "Torreense",
+    "players": [
+     {
+      "name": "Karem Zoabi",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.82
+     },
+     {
+      "name": "Mikel Oyarzabal",
+      "mk": "sot",
+      "k": 2,
+      "odds": 1.38
+     },
+     {
+      "name": "Aihen Muñoz",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3
+     },
+     {
+      "name": "Musa Drammeh",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.62
+     },
+     {
+      "name": "Danny Jean",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.7
+     },
+     {
+      "name": "Jon Gorrotxategi",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.1
+     },
+     {
+      "name": "Mikel Oyarzabal",
+      "mk": "sot",
+      "k": 3,
+      "odds": 2.1
+     },
+     {
+      "name": "Orri Steinn Óskarsson",
+      "mk": "sot",
+      "k": 3,
+      "odds": 3
+     },
+     {
+      "name": "Luka Sucic",
+      "mk": "sot",
+      "k": 2,
+      "odds": 3.5
+     },
+     {
+      "name": "Jonathan Mutombo Mawesi",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.8
+     },
+     {
+      "name": "Héctor Fort",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.6
+     },
+     {
+      "name": "Orri Steinn Óskarsson",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.16
+     },
+     {
+      "name": "Mohamed Ali Diadié",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.7
+     },
+     {
+      "name": "Arsen Zakharyan",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.2
+     },
+     {
+      "name": "Javi Vázquez",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.5
+     },
+     {
+      "name": "Carlos Soler",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.83
+     },
+     {
+      "name": "João Marques",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.25
+     },
+     {
+      "name": "Luis Quintero Hernández",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2
+     },
+     {
+      "name": "Orri Steinn Óskarsson",
+      "mk": "sot",
+      "k": 2,
+      "odds": 1.75
+     },
+     {
+      "name": "Manuel Pozo",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.9
+     },
+     {
+      "name": "Jon Martín",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.2
+     },
+     {
+      "name": "Volnei Feltes",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.9
+     },
+     {
+      "name": "Mikel Oyarzabal",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.07
+     },
+     {
+      "name": "Alex Alfaro",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.9
+     },
+     {
+      "name": "Ianique Stopira",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.6
+     },
+     {
+      "name": "Luka Sucic",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.61
+     },
+     {
+      "name": "Takefusa Kubo",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.54
+     },
+     {
+      "name": "Igor Zubeldia",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.2
+     },
+     {
+      "name": "Mikel Oyarzabal",
+      "mk": "sot",
+      "k": 4,
+      "odds": 3.5
+     },
+     {
+      "name": "Job Ochieng",
+      "mk": "sot",
+      "k": 2,
+      "odds": 2.4
+     },
+     {
+      "name": "Gonçalo Guedes",
+      "mk": "sot",
+      "k": 2,
+      "odds": 2.65
+     },
+     {
+      "name": "Gonçalo Guedes",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.38
+     },
+     {
+      "name": "Beñat Turrientes",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.5
+     },
+     {
+      "name": "Job Ochieng",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.32
+     }
+    ],
+    "totals": [
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 3.5,
+      "over": 1.95,
+      "under": 1.67
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 12.5,
+      "over": 2.28,
+      "under": 1.49
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 7.5,
+      "over": 1.66,
+      "under": 1.97
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 8.5,
+      "over": 2.12,
+      "under": 1.56
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 9.5,
+      "over": 2.8,
+      "under": 1.32
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 2.5,
+      "over": 1.38,
+      "under": 2.55
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 4.5,
+      "over": 2.95,
+      "under": 1.29
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 9.5,
+      "over": 1.29,
+      "under": 2.95
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 10.5,
+      "over": 1.5,
+      "under": 2.23
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 13.5,
+      "over": 2.9,
+      "under": 1.3
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 11.5,
+      "over": 1.82,
+      "under": 1.78
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 6.5,
+      "over": 1.35,
+      "under": 2.7
+     }
+    ]
+   }
+  },
+  {
+   "league": "Europa League",
+   "home": "Salzburg",
+   "away": "Sparta Praha",
+   "kickoff": "2026-12-10T20:00:00+00:00",
+   "uefa": {
+    "home": "Salzburg",
+    "homeCountry": "AUT",
+    "away": "Sparta Praha",
+    "awayCountry": "CZE"
+   },
+   "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game.",
+   "props": {
+    "source": "Unibet (Kambi feed)",
+    "at": "2026-12-03T17:09:55.985Z",
+    "eventId": 1028946551,
+    "homeName": "Red Bull Salzburg",
+    "awayName": "Sparta Prague",
+    "players": [
+     {
+      "name": "Josimar Alcócer",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.9
+     },
+     {
+      "name": "Jesper Lindstrøm",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.65
+     },
+     {
+      "name": "Edmund Baidoo",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.45
+     },
+     {
+      "name": "Martin Suchomel",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.4
+     },
+     {
+      "name": "Leandro Morgalla",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.6
+     },
+     {
+      "name": "Matej Jurásek",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.45
+     },
+     {
+      "name": "John Mercado",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.82
+     },
+     {
+      "name": "Umut Tohumcu",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.45
+     },
+     {
+      "name": "Tim Drexler",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.2
+     },
+     {
+      "name": "Abubakr Barry",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.1
+     },
+     {
+      "name": "Jonatan Braut Brunes",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.33
+     },
+     {
+      "name": "Frans Kratzig",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.55
+     },
+     {
+      "name": "Santiago Eneme",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.8
+     },
+     {
+      "name": "Haris Tabakovic",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.32
+     },
+     {
+      "name": "Ki-Jana Hoever",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.7
+     },
+     {
+      "name": "Valentin Zabransky",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.4
+     },
+     {
+      "name": "Sivert Mannsverk",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.7
+     },
+     {
+      "name": "Sota Kitano",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.75
+     },
+     {
+      "name": "Yorbe Vertessen",
+      "mk": "sot",
+      "k": 2,
+      "odds": 3.6
+     },
+     {
+      "name": "Kevin Boma",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.1
+     },
+     {
+      "name": "Matyas Vojta",
+      "mk": "sot",
+      "k": 2,
+      "odds": 2.7
+     },
+     {
+      "name": "Loïc Mbe Soh",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.6
+     },
+     {
+      "name": "Andy Irving",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.9
+     },
+     {
+      "name": "Matyas Vojta",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.4
+     },
+     {
+      "name": "Bartosz Mazurek",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.08
+     },
+     {
+      "name": "Hugo Sochurek",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.9
+     },
+     {
+      "name": "Yorbe Vertessen",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.6
+     },
+     {
+      "name": "Roman Macek",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.7
+     },
+     {
+      "name": "Haris Tabakovic",
+      "mk": "sot",
+      "k": 2,
+      "odds": 2.4
+     },
+     {
+      "name": "Tobias Guddal",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4
+     },
+     {
+      "name": "Jonatan Braut Brunes",
+      "mk": "sot",
+      "k": 2,
+      "odds": 2.4
+     },
+     {
+      "name": "Edmund Baidoo",
+      "mk": "sot",
+      "k": 2,
+      "odds": 2.9
+     },
+     {
+      "name": "Dominik Schmid",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.5
+     },
+     {
+      "name": "Jaroslav Zelený",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.8
+     },
+     {
+      "name": "Patrik Vydra",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.1
+     }
+    ],
+    "totals": [
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 10.5,
+      "over": 2.43,
+      "under": 1.43
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 5.5,
+      "over": 2.08,
+      "under": 1.58
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 8.5,
+      "over": 1.52,
+      "under": 2.2
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 9.5,
+      "over": 1.88,
+      "under": 1.73
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 4.5,
+      "over": 2.16,
+      "under": 1.54
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 6.5,
+      "over": 3,
+      "under": 1.28
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 4.5,
+      "over": 1.54,
+      "under": 2.16
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 11.5,
+      "over": 3.25,
+      "under": 1.24
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 3.5,
+      "over": 1.53,
+      "under": 2.18
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 5.5,
+      "over": 3.25,
+      "under": 1.24
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 7.5,
+      "over": 1.28,
+      "under": 3
+     }
+    ]
+   }
+  },
+  {
+   "league": "Europa League",
+   "home": "Lech Poznań",
+   "away": "Ferencváros",
+   "kickoff": "2026-12-10T20:00:00+00:00",
+   "uefa": {
+    "home": "Lech Poznań",
+    "homeCountry": "POL",
+    "away": "Ferencváros",
+    "awayCountry": "HUN"
+   },
+   "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game.",
+   "props": {
+    "source": "Unibet (Kambi feed)",
+    "at": "2026-12-03T17:09:55.985Z",
+    "eventId": 1028946557,
+    "homeName": "Lech Poznań",
+    "awayName": "Ferencváros",
+    "players": [
+     {
+      "name": "Terry Yegbe",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.5
+     },
+     {
+      "name": "Joel Pereira",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.3
+     },
+     {
+      "name": "Yannick Agnero",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.45
+     },
+     {
+      "name": "Antoni Kozubal",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.6
+     },
+     {
+      "name": "Marius Corbu",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.05
+     },
+     {
+      "name": "Toon Raemaekers",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.8
+     },
+     {
+      "name": "Leo Bengtsson",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.8
+     },
+     {
+      "name": "Cadu",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.9
+     },
+     {
+      "name": "Daniel Arzani",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.5
+     },
+     {
+      "name": "Lenny Joseph",
+      "mk": "sot",
+      "k": 2,
+      "odds": 3.1
+     },
+     {
+      "name": "Veljko Birmancevic",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.68
+     },
+     {
+      "name": "Patrik Wålemark",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.62
+     },
+     {
+      "name": "Daniel Håkans",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.85
+     },
+     {
+      "name": "Mateusz Skrzypczak",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.4
+     },
+     {
+      "name": "Gustav Berggren",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.6
+     },
+     {
+      "name": "Bamidele Isa Yusuf",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.4
+     },
+     {
+      "name": "Bamidele Isa Yusuf",
+      "mk": "sot",
+      "k": 2,
+      "odds": 2.65
+     },
+     {
+      "name": "Ádám Nagy",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.4
+     },
+     {
+      "name": "Luis Palma",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.8
+     },
+     {
+      "name": "Matús Bero",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.2
+     },
+     {
+      "name": "Kristoffer Zachariassen",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.85
+     },
+     {
+      "name": "Yannick Agnero",
+      "mk": "sot",
+      "k": 2,
+      "odds": 2.8
+     },
+     {
+      "name": "Filip Jagiello",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.4
+     },
+     {
+      "name": "Lenny Joseph",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.5
+     },
+     {
+      "name": "Radosław Murawski",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.1
+     },
+     {
+      "name": "Michal Gurgul",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.1
+     },
+     {
+      "name": "Veljko Birmancevic",
+      "mk": "sot",
+      "k": 2,
+      "odds": 3.9
+     },
+     {
+      "name": "Mariano Gómez",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.8
+     },
+     {
+      "name": "Olivér Nagy",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.8
+     }
+    ],
+    "totals": [
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 8.5,
+      "over": 1.9,
+      "under": 1.71
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 9.5,
+      "over": 2.5,
+      "under": 1.41
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 5.5,
+      "over": 3,
+      "under": 1.28
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 4.5,
+      "over": 2.28,
+      "under": 1.49
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 3.5,
+      "over": 1.58,
+      "under": 2.08
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 3.5,
+      "over": 1.46,
+      "under": 2.35
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 4.5,
+      "over": 2.04,
+      "under": 1.62
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 7.5,
+      "over": 1.5,
+      "under": 2.23
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 6.5,
+      "over": 1.25,
+      "under": 3.15
+     }
+    ]
+   }
+  },
+  {
+   "league": "Europa League",
+   "home": "Bournemouth",
+   "away": "Viktoria Plzeň",
+   "kickoff": "2026-12-10T20:00:00+00:00",
+   "uefa": {
+    "home": "Bournemouth",
+    "homeCountry": "ENG",
+    "away": "Viktoria Plzeň",
+    "awayCountry": "CZE"
+   },
+   "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game.",
+   "props": {
+    "source": "Unibet (Kambi feed)",
+    "at": "2026-12-03T17:09:55.985Z",
+    "eventId": 1028946549,
+    "homeName": "Bournemouth",
+    "awayName": "Viktoria Plzeň",
+    "players": [
+     {
+      "name": "Prince Kwabena Adu",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.6
+     },
+     {
+      "name": "Merchas Doski",
+      "mk": "sot",
+      "k": 1,
+      "odds": 5.5
+     },
+     {
+      "name": "Amine Adli",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.3
+     },
+     {
+      "name": "Evanilson Barbosa",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.14
+     },
+     {
+      "name": "Christophe Kabongo",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.97
+     },
+     {
+      "name": "David Brooks",
+      "mk": "sot",
+      "k": 2,
+      "odds": 2.5
+     },
+     {
+      "name": "António Silva",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.9
+     },
+     {
+      "name": "Ryan Christie",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.53
+     },
+     {
+      "name": "Sampson Dweh",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.5
+     },
+     {
+      "name": "Marcus Tavernier",
+      "mk": "sot",
+      "k": 2,
+      "odds": 1.9
+     },
+     {
+      "name": "Tomas Ladra",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.25
+     },
+     {
+      "name": "Ryan Christie",
+      "mk": "sot",
+      "k": 2,
+      "odds": 3.2
+     },
+     {
+      "name": "Alex Scott",
+      "mk": "sot",
+      "k": 2,
+      "odds": 4.8
+     },
+     {
+      "name": "Alvaro Rodriguez",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.13
+     },
+     {
+      "name": "Denis Višinský",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.05
+     },
+     {
+      "name": "Rayan Vitor",
+      "mk": "sot",
+      "k": 2,
+      "odds": 1.8
+     },
+     {
+      "name": "Prince Kwabena Adu",
+      "mk": "sot",
+      "k": 2,
+      "odds": 3.5
+     },
+     {
+      "name": "Evanilson Barbosa",
+      "mk": "sot",
+      "k": 2,
+      "odds": 1.67
+     },
+     {
+      "name": "Lewis Cook",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.9
+     },
+     {
+      "name": "Justin Kluivert",
+      "mk": "sot",
+      "k": 2,
+      "odds": 2.15
+     },
+     {
+      "name": "Alvaro Rodriguez",
+      "mk": "sot",
+      "k": 2,
+      "odds": 1.62
+     },
+     {
+      "name": "Julio Soler",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.6
+     },
+     {
+      "name": "Adrien Truffert",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.1
+     },
+     {
+      "name": "James Hill",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3
+     },
+     {
+      "name": "Lukás Cerv",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.1
+     },
+     {
+      "name": "Marcus Tavernier",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.19
+     },
+     {
+      "name": "Amar Memic",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.35
+     },
+     {
+      "name": "David Brooks",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.35
+     },
+     {
+      "name": "Adam Smith",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.95
+     },
+     {
+      "name": "Bafodé Diakité",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.8
+     },
+     {
+      "name": "Alex Scott",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.85
+     },
+     {
+      "name": "Rayan Vitor",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.17
+     },
+     {
+      "name": "Justin Kluivert",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.25
+     },
+     {
+      "name": "Tyler Adams",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.95
+     },
+     {
+      "name": "Patrik Hrosovsky",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.8
+     },
+     {
+      "name": "Tobias Paliscak",
+      "mk": "sot",
+      "k": 1,
+      "odds": 5.3
+     },
+     {
+      "name": "David Brooks",
+      "mk": "sot",
+      "k": 3,
+      "odds": 5.4
+     }
+    ],
+    "totals": [
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 2.5,
+      "over": 1.62,
+      "under": 2.02
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 9.5,
+      "over": 1.38,
+      "under": 2.6
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 6.5,
+      "over": 1.33,
+      "under": 2.75
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 9.5,
+      "over": 2.75,
+      "under": 1.34
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 12.5,
+      "over": 2.6,
+      "under": 1.38
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 8.5,
+      "over": 2.07,
+      "under": 1.6
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 11.5,
+      "over": 2.02,
+      "under": 1.62
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 10.5,
+      "over": 1.64,
+      "under": 2
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 7.5,
+      "over": 1.63,
+      "under": 2.02
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 3.5,
+      "over": 2.48,
+      "under": 1.41
+     }
+    ]
+   }
+  },
+  {
+   "league": "Europa League",
+   "home": "Levski Sofia",
+   "away": "Lillestrøm",
+   "kickoff": "2026-12-10T20:00:00+00:00",
+   "uefa": {
+    "home": "Levski Sofia",
+    "homeCountry": "BUL",
+    "away": "Lillestrøm",
+    "awayCountry": "NOR"
+   },
+   "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game.",
+   "props": {
+    "source": "Unibet (Kambi feed)",
+    "at": "2026-12-03T17:09:55.985Z",
+    "eventId": 1028946532,
+    "homeName": "Levski Sofia",
+    "awayName": "Lillestrøm",
+    "players": [
+     {
+      "name": "Aldair Neves",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.85
+     },
+     {
+      "name": "Kristian Dimitrov",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.2
+     },
+     {
+      "name": "Vá Félix",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.05
+     },
+     {
+      "name": "Mazire Soula",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.45
+     },
+     {
+      "name": "Álex Centelles",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.2
+     },
+     {
+      "name": "Thomas Lehne Olsen",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.85
+     },
+     {
+      "name": "Ruben Gabrielsen",
+      "mk": "sot",
+      "k": 1,
+      "odds": 5
+     },
+     {
+      "name": "Maicon Santos",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3.1
+     },
+     {
+      "name": "Christian Makoun",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.8
+     },
+     {
+      "name": "Camil Jebara",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.77
+     },
+     {
+      "name": "Henrik Melland",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.65
+     },
+     {
+      "name": "Everton Bala",
+      "mk": "sot",
+      "k": 2,
+      "odds": 2.25
+     },
+     {
+      "name": "Everton Bala",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.28
+     },
+     {
+      "name": "Gustav Kjølstad Nyheim",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.35
+     },
+     {
+      "name": "Nikola Serafimov",
+      "mk": "sot",
+      "k": 1,
+      "odds": 3
+     },
+     {
+      "name": "Eric Kitolano",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.3
+     },
+     {
+      "name": "Armstrong Okoflex",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.33
+     },
+     {
+      "name": "Reinaldo Satorno",
+      "mk": "sot",
+      "k": 2,
+      "odds": 2.5
+     },
+     {
+      "name": "Gustav Nordh",
+      "mk": "sot",
+      "k": 2,
+      "odds": 4.6
+     },
+     {
+      "name": "Marko Grujic",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.6
+     },
+     {
+      "name": "Lars Mogstad Ranger",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.6
+     },
+     {
+      "name": "Reinaldo Satorno",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.34
+     },
+     {
+      "name": "Mehdi Moubarik",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.3
+     },
+     {
+      "name": "Sander Moen Foss",
+      "mk": "sot",
+      "k": 1,
+      "odds": 4.5
+     },
+     {
+      "name": "Gustav Nordh",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.85
+     },
+     {
+      "name": "Sérgio Miguel Lobo Araújo",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.93
+     },
+     {
+      "name": "Juan Esteban Perea",
+      "mk": "sot",
+      "k": 1,
+      "odds": 1.3
+     },
+     {
+      "name": "Ylldren Ibrahimaj",
+      "mk": "sot",
+      "k": 1,
+      "odds": 2.35
+     },
+     {
+      "name": "Camil Jebara",
+      "mk": "sot",
+      "k": 2,
+      "odds": 4.3
+     }
+    ],
+    "totals": [
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 4.5,
+      "over": 1.45,
+      "under": 2.38
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 3.5,
+      "over": 2.14,
+      "under": 1.56
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 5.5,
+      "over": 1.91,
+      "under": 1.71
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 7.5,
+      "over": 1.41,
+      "under": 2.5
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 8.5,
+      "over": 1.73,
+      "under": 1.87
+     },
+     {
+      "scope": "away",
+      "mk": "sot",
+      "line": 2.5,
+      "over": 1.45,
+      "under": 2.38
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 9.5,
+      "over": 2.23,
+      "under": 1.52
+     },
+     {
+      "scope": "home",
+      "mk": "sot",
+      "line": 6.5,
+      "over": 2.65,
+      "under": 1.36
+     },
+     {
+      "scope": "match",
+      "mk": "sot",
+      "line": 10.5,
+      "over": 2.95,
+      "under": 1.29
+     }
+    ]
+   }
+  },
+  {
+   "league": "Conference League",
+   "home": "Kairat Almaty",
+   "away": "Univ. Craiova",
+   "kickoff": "2026-12-10T15:30:00+00:00",
+   "uefa": {
+    "home": "Kairat Almaty",
+    "homeCountry": "KAZ",
+    "away": "Univ. Craiova",
+    "awayCountry": "ROU"
+   },
+   "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game."
+  },
+  {
+   "league": "Conference League",
+   "home": "Freiburg",
+   "away": "Panathinaikos",
+   "kickoff": "2026-12-10T17:45:00+00:00",
+   "uefa": {
+    "home": "Freiburg",
+    "homeCountry": "GER",
+    "away": "Panathinaikos",
+    "awayCountry": "GRE"
+   },
+   "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game."
+  },
+  {
+   "league": "Conference League",
+   "home": "Copenhagen",
+   "away": "Lugano",
+   "kickoff": "2026-12-10T17:45:00+00:00",
+   "uefa": {
+    "home": "Copenhagen",
+    "homeCountry": "DEN",
+    "away": "Lugano",
+    "awayCountry": "SUI"
+   },
+   "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game."
+  },
+  {
+   "league": "Conference League",
+   "home": "Getafe",
+   "away": "Inter Escaldes",
+   "kickoff": "2026-12-10T17:45:00+00:00",
+   "uefa": {
+    "home": "Getafe",
+    "homeCountry": "ESP",
+    "away": "Inter Escaldes",
+    "awayCountry": "AND"
+   },
+   "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game."
+  },
+  {
+   "league": "Conference League",
+   "home": "KuPS Kuopio",
+   "away": "CSKA Sofia",
+   "kickoff": "2026-12-10T17:45:00+00:00",
+   "uefa": {
+    "home": "KuPS Kuopio",
+    "homeCountry": "FIN",
+    "away": "CSKA Sofia",
+    "awayCountry": "BUL"
+   },
+   "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game."
+  },
+  {
+   "league": "Conference League",
+   "home": "L. Red Imps",
+   "away": "Midtjylland",
+   "kickoff": "2026-12-10T17:45:00+00:00",
+   "uefa": {
+    "home": "L. Red Imps",
+    "homeCountry": "GIB",
+    "away": "Midtjylland",
+    "awayCountry": "DEN"
+   },
+   "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game."
+  },
+  {
+   "league": "Conference League",
+   "home": "Brann",
+   "away": "Braga",
+   "kickoff": "2026-12-10T17:45:00+00:00",
+   "uefa": {
+    "home": "Brann",
+    "homeCountry": "NOR",
+    "away": "Braga",
+    "awayCountry": "POR"
+   },
+   "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game."
+  },
+  {
+   "league": "Conference League",
+   "home": "Trabzonspor",
+   "away": "Jablonec",
+   "kickoff": "2026-12-10T17:45:00+00:00",
+   "uefa": {
+    "home": "Trabzonspor",
+    "homeCountry": "TUR",
+    "away": "Jablonec",
+    "awayCountry": "CZE"
+   },
+   "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game."
+  },
+  {
+   "league": "Conference League",
+   "home": "Riga",
+   "away": "Atalanta",
+   "kickoff": "2026-12-10T17:45:00+00:00",
+   "uefa": {
+    "home": "Riga",
+    "homeCountry": "LVA",
+    "away": "Atalanta",
+    "awayCountry": "ITA"
+   },
+   "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game."
+  },
+  {
+   "league": "Conference League",
+   "home": "Iberia Tbilisi",
+   "away": "Crvena Zvezda",
+   "kickoff": "2026-12-10T17:45:00+00:00",
+   "uefa": {
+    "home": "Iberia Tbilisi",
+    "homeCountry": "GEO",
+    "away": "Crvena Zvezda",
+    "awayCountry": "SRB"
+   },
+   "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game."
+  },
+  {
+   "league": "Conference League",
+   "home": "Brighton",
+   "away": "Monaco",
+   "kickoff": "2026-12-10T20:00:00+00:00",
+   "uefa": {
+    "home": "Brighton",
+    "homeCountry": "ENG",
+    "away": "Monaco",
+    "awayCountry": "FRA"
+   },
+   "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game."
+  },
+  {
+   "league": "Conference League",
+   "home": "Sint-Truidense",
+   "away": "Ajax",
+   "kickoff": "2026-12-10T20:00:00+00:00",
+   "uefa": {
+    "home": "Sint-Truidense",
+    "homeCountry": "BEL",
+    "away": "Ajax",
+    "awayCountry": "NED"
+   },
+   "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game."
+  },
+  {
+   "league": "Conference League",
+   "home": "Hearts",
+   "away": "Borac",
+   "kickoff": "2026-12-10T20:00:00+00:00",
+   "uefa": {
+    "home": "Hearts",
+    "homeCountry": "SCO",
+    "away": "Borac",
+    "awayCountry": "BIH"
+   },
+   "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game."
+  },
+  {
+   "league": "Conference League",
+   "home": "Hajduk Split",
+   "away": "Nordsjælland",
+   "kickoff": "2026-12-10T20:00:00+00:00",
+   "uefa": {
+    "home": "Hajduk Split",
+    "homeCountry": "CRO",
+    "away": "Nordsjælland",
+    "awayCountry": "DEN"
+   },
+   "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game."
+  },
+  {
+   "league": "Conference League",
+   "home": "Aarhus",
+   "away": "Twente",
+   "kickoff": "2026-12-10T20:00:00+00:00",
+   "uefa": {
+    "home": "Aarhus",
+    "homeCountry": "DEN",
+    "away": "Twente",
+    "awayCountry": "NED"
+   },
+   "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game."
+  },
+  {
+   "league": "Conference League",
+   "home": "Thun",
+   "away": "Gent",
+   "kickoff": "2026-12-10T20:00:00+00:00",
+   "uefa": {
+    "home": "Thun",
+    "homeCountry": "SUI",
+    "away": "Gent",
+    "awayCountry": "BEL"
+   },
+   "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game."
+  },
+  {
+   "league": "Conference League",
+   "home": "Mjällby",
+   "away": "Pafos",
+   "kickoff": "2026-12-10T20:00:00+00:00",
+   "uefa": {
+    "home": "Mjällby",
+    "homeCountry": "SWE",
+    "away": "Pafos",
+    "awayCountry": "CYP"
+   },
+   "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game."
+  },
+  {
+   "league": "Conference League",
+   "home": "Egnatia",
+   "away": "Kauno Žalgiris",
+   "kickoff": "2026-12-10T20:00:00+00:00",
+   "uefa": {
+    "home": "Egnatia",
+    "homeCountry": "ALB",
+    "away": "Kauno Žalgiris",
+    "awayCountry": "LTU"
+   },
+   "form": "Fixture and kick-off from UEFA match data (League Phase). No bookmaker prices gathered for this game."
   }
  ],
- "updateTag": "Wed 2 Dec 19:09"
+ "updateTag": "Thu 3 Dec 17:09"
 }
