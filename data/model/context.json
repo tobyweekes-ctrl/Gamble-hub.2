@@ -16,16 +16,16 @@
   }
  },
  "lineup": {
-  "regRef": 0.8529411764705882,
-  "gamma": 0.15,
-  "delta": 0.2,
-  "kappa": 1.05,
+  "regRef": 0.8552631578947368,
+  "gamma": 0.35,
+  "delta": 0.35,
+  "kappa": 1.025,
   "enabled": false
  },
  "rotation": {
-  "threshold": 0.6,
-  "scored": 1.029,
-  "conceded": 1.108,
+  "threshold": 0.7,
+  "scored": 0.855,
+  "conceded": 1.049,
   "enabled": false
  },
  "report": {

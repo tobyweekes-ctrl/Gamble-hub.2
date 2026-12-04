@@ -245,6 +245,24 @@ League Cup (Carabao Cup) ties are now on the site, predicted by the cross-league
 - **Gap:** no Bet365 price yet for Brest v Paris FC.
 - **Fix:** "Hamburg SV" (ESPN spelling) is now mapped to Hamburg.
 
+## Weekly build and monthly backtests, 4 Dec 2026 (round 2026-12-04-weekly)
+
+- **Live record:** 351 graded games. Favourite won 55.6%; Brier 0.574.
+  - On the 245 games with Bet365 prices logged, Bet365 was more accurate: Brier 0.560 v 0.572.
+- **Player props (24,883 graded):** value picks on confirmed starters, 389 bets, -69.8 units (-17.9%). All value picks: 514 bets, -19.8%.
+- **Monthly backtests (domestic test seasons, 2,606 games):**
+  - Model log-loss 1.0089 v Bet365 0.9961.
+  - Value bets at 5%: 1,268 bets, -15.1% (95% range -24.2% to -5.8%).
+  - Lineup and rotation effects were refitted on validation with more lineup data:
+    - validation chose a 70% rotation threshold;
+    - on 524 test games the adjustment made predictions worse (1.0073 v 0.9987);
+    - both stay off.
+  - Cross-league and player models are refitted; the player model still beats position averages.
+- **This round:** 99 fixtures.
+  - Domestic: Premier League 10, Championship 24, Bundesliga 3, Serie A 4, Ligue 1 4.
+  - European: Champions League, Europa League and Conference League, 54 ties.
+- **Gaps:** no Bet365 price yet for 12 Championship games, PSG v Le Mans or Rennes v Brest.
+
 ## Pending
 
 - **Round 2026-10-21-weekly:** 36 fixtures, Thu 22 to Wed 28 Oct. Grade them at the next weekly run.
