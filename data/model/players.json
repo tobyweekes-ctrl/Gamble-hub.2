@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-06T08:54:00.779Z",
+ "generatedAt": "2026-12-04T08:56:15.469Z",
  "testSeasons": "2025/26 and 2026/27 to date",
  "params": {
   "k": {
@@ -31,454 +31,454 @@
   "sot1": {
    "label": "1+ shots on target",
    "position": {
-    "n": 48680,
-    "logloss": 0.5455,
-    "brier": 0.1823
+    "n": 52100,
+    "logloss": 0.5467,
+    "brier": 0.1828
    },
    "player": {
-    "n": 48680,
-    "logloss": 0.5273,
-    "brier": 0.1749
+    "n": 52100,
+    "logloss": 0.528,
+    "brier": 0.1752
    },
    "model": {
-    "n": 48680,
-    "logloss": 0.5242,
-    "brier": 0.1737
+    "n": 52100,
+    "logloss": 0.5249,
+    "brier": 0.174
    },
    "calibration": [
     {
      "bin": "0-10%",
-     "n": 5555,
-     "predicted": 0.0751,
-     "actual": 0.09
+     "n": 5922,
+     "predicted": 0.075,
+     "actual": 0.0895
     },
     {
      "bin": "10-20%",
-     "n": 15022,
+     "n": 15977,
      "predicted": 0.1488,
-     "actual": 0.149
+     "actual": 0.1496
     },
     {
      "bin": "20-30%",
-     "n": 10529,
-     "predicted": 0.2451,
-     "actual": 0.2388
+     "n": 11292,
+     "predicted": 0.2452,
+     "actual": 0.2382
     },
     {
      "bin": "30-40%",
-     "n": 6482,
-     "predicted": 0.3479,
-     "actual": 0.363
+     "n": 6987,
+     "predicted": 0.3478,
+     "actual": 0.3652
     },
     {
      "bin": "40-50%",
-     "n": 5520,
-     "predicted": 0.4493,
-     "actual": 0.4589
+     "n": 5922,
+     "predicted": 0.4492,
+     "actual": 0.4627
     },
     {
      "bin": "50-60%",
-     "n": 3975,
-     "predicted": 0.5447,
-     "actual": 0.5376
+     "n": 4281,
+     "predicted": 0.5444,
+     "actual": 0.5415
     },
     {
      "bin": "60-70%",
-     "n": 1356,
+     "n": 1451,
      "predicted": 0.6385,
-     "actual": 0.6468
+     "actual": 0.6506
     },
     {
      "bin": "70-80%",
-     "n": 208,
-     "predicted": 0.7335,
-     "actual": 0.774
+     "n": 233,
+     "predicted": 0.7342,
+     "actual": 0.7725
     }
    ],
    "byPosition": {
     "D": {
-     "n": 18125,
-     "predicted": 0.1371,
-     "actual": 0.1386
+     "n": 19416,
+     "predicted": 0.1373,
+     "actual": 0.1391
     },
     "M": {
-     "n": 21392,
-     "predicted": 0.2875,
-     "actual": 0.2925
+     "n": 22905,
+     "predicted": 0.2888,
+     "actual": 0.2953
     },
     "F": {
-     "n": 9163,
-     "predicted": 0.496,
-     "actual": 0.4991
+     "n": 9779,
+     "predicted": 0.4966,
+     "actual": 0.5023
     }
    }
   },
   "sh2": {
    "label": "2+ shots",
    "position": {
-    "n": 48680,
-    "logloss": 0.5393,
-    "brier": 0.1804
+    "n": 52100,
+    "logloss": 0.5406,
+    "brier": 0.181
    },
    "player": {
-    "n": 48680,
-    "logloss": 0.5012,
-    "brier": 0.1654
+    "n": 52100,
+    "logloss": 0.5027,
+    "brier": 0.166
    },
    "model": {
-    "n": 48680,
-    "logloss": 0.4953,
-    "brier": 0.1631
+    "n": 52100,
+    "logloss": 0.4968,
+    "brier": 0.1637
    },
    "calibration": [
     {
      "bin": "0-10%",
-     "n": 10819,
-     "predicted": 0.0616,
-     "actual": 0.0693
+     "n": 11537,
+     "predicted": 0.0617,
+     "actual": 0.0702
     },
     {
      "bin": "10-20%",
-     "n": 11653,
-     "predicted": 0.1461,
-     "actual": 0.1474
+     "n": 12433,
+     "predicted": 0.1462,
+     "actual": 0.1475
     },
     {
      "bin": "20-30%",
-     "n": 7483,
-     "predicted": 0.2475,
-     "actual": 0.2492
+     "n": 8028,
+     "predicted": 0.2474,
+     "actual": 0.251
     },
     {
      "bin": "30-40%",
-     "n": 5578,
-     "predicted": 0.3487,
-     "actual": 0.3749
+     "n": 5975,
+     "predicted": 0.3486,
+     "actual": 0.3782
     },
     {
      "bin": "40-50%",
-     "n": 5007,
-     "predicted": 0.4485,
-     "actual": 0.4723
+     "n": 5370,
+     "predicted": 0.4487,
+     "actual": 0.4762
     },
     {
      "bin": "50-60%",
-     "n": 4125,
-     "predicted": 0.5481,
-     "actual": 0.5595
+     "n": 4430,
+     "predicted": 0.5479,
+     "actual": 0.5625
     },
     {
      "bin": "60-70%",
-     "n": 2697,
-     "predicted": 0.6441,
-     "actual": 0.663
+     "n": 2899,
+     "predicted": 0.6442,
+     "actual": 0.6654
     },
     {
      "bin": "70-80%",
-     "n": 1060,
-     "predicted": 0.7408,
-     "actual": 0.75
+     "n": 1143,
+     "predicted": 0.7406,
+     "actual": 0.7515
     },
     {
      "bin": "80-90%",
-     "n": 249,
-     "predicted": 0.8332,
-     "actual": 0.8554
+     "n": 276,
+     "predicted": 0.8337,
+     "actual": 0.8478
     }
    ],
    "byPosition": {
     "D": {
-     "n": 18125,
-     "predicted": 0.1165,
-     "actual": 0.1206
+     "n": 19416,
+     "predicted": 0.1168,
+     "actual": 0.1207
     },
     "M": {
-     "n": 21392,
-     "predicted": 0.3025,
-     "actual": 0.3133
+     "n": 22905,
+     "predicted": 0.3039,
+     "actual": 0.3177
     },
     "F": {
-     "n": 9163,
-     "predicted": 0.5271,
-     "actual": 0.5471
+     "n": 9779,
+     "predicted": 0.5277,
+     "actual": 0.5499
     }
    }
   },
   "fc1": {
    "label": "1+ fouls committed",
    "position": {
-    "n": 48680,
-    "logloss": 0.6739,
+    "n": 52100,
+    "logloss": 0.6738,
     "brier": 0.2404
    },
    "player": {
-    "n": 48680,
-    "logloss": 0.6535,
+    "n": 52100,
+    "logloss": 0.6534,
     "brier": 0.2307
    },
    "model": {
-    "n": 48680,
-    "logloss": 0.6517,
-    "brier": 0.2299
+    "n": 52100,
+    "logloss": 0.6516,
+    "brier": 0.2298
    },
    "calibration": [
     {
      "bin": "20-30%",
-     "n": 217,
+     "n": 234,
      "predicted": 0.2757,
-     "actual": 0.2673
+     "actual": 0.265
     },
     {
      "bin": "30-40%",
-     "n": 1896,
-     "predicted": 0.3625,
-     "actual": 0.3718
+     "n": 2024,
+     "predicted": 0.3623,
+     "actual": 0.3696
     },
     {
      "bin": "40-50%",
-     "n": 6833,
+     "n": 7294,
      "predicted": 0.4574,
-     "actual": 0.4588
+     "actual": 0.46
     },
     {
      "bin": "50-60%",
-     "n": 14166,
+     "n": 15179,
      "predicted": 0.554,
-     "actual": 0.5529
+     "actual": 0.5539
     },
     {
      "bin": "60-70%",
-     "n": 15449,
+     "n": 16566,
      "predicted": 0.6478,
-     "actual": 0.6404
+     "actual": 0.6405
     },
     {
      "bin": "70-80%",
-     "n": 8472,
-     "predicted": 0.7414,
-     "actual": 0.7171
+     "n": 9020,
+     "predicted": 0.7413,
+     "actual": 0.7167
     },
     {
      "bin": "80-90%",
-     "n": 1594,
-     "predicted": 0.8299,
-     "actual": 0.803
+     "n": 1725,
+     "predicted": 0.83,
+     "actual": 0.8035
     },
     {
      "bin": "90-100%",
-     "n": 51,
-     "predicted": 0.9192,
-     "actual": 0.8824
+     "n": 55,
+     "predicted": 0.9189,
+     "actual": 0.8727
     }
    ],
    "byPosition": {
     "D": {
-     "n": 18125,
-     "predicted": 0.5752,
-     "actual": 0.5739
+     "n": 19416,
+     "predicted": 0.5753,
+     "actual": 0.5751
     },
     "M": {
-     "n": 21392,
-     "predicted": 0.6194,
+     "n": 22905,
+     "predicted": 0.6193,
      "actual": 0.6086
     },
     "F": {
-     "n": 9163,
-     "predicted": 0.6224,
-     "actual": 0.6115
+     "n": 9779,
+     "predicted": 0.6227,
+     "actual": 0.6112
     }
    }
   },
   "fw1": {
    "label": "1+ fouls won",
    "position": {
-    "n": 48680,
-    "logloss": 0.6797,
-    "brier": 0.2433
+    "n": 52100,
+    "logloss": 0.6794,
+    "brier": 0.2432
    },
    "player": {
-    "n": 48680,
-    "logloss": 0.6406,
-    "brier": 0.2249
+    "n": 52100,
+    "logloss": 0.6405,
+    "brier": 0.2248
    },
    "model": {
-    "n": 48680,
-    "logloss": 0.6406,
-    "brier": 0.2249
+    "n": 52100,
+    "logloss": 0.6405,
+    "brier": 0.2248
    },
    "calibration": [
     {
      "bin": "10-20%",
-     "n": 123,
-     "predicted": 0.1809,
-     "actual": 0.187
+     "n": 135,
+     "predicted": 0.1812,
+     "actual": 0.1704
     },
     {
      "bin": "20-30%",
-     "n": 1563,
-     "predicted": 0.2639,
-     "actual": 0.2623
+     "n": 1706,
+     "predicted": 0.2641,
+     "actual": 0.2614
     },
     {
      "bin": "30-40%",
-     "n": 5074,
-     "predicted": 0.3567,
-     "actual": 0.3348
+     "n": 5435,
+     "predicted": 0.3566,
+     "actual": 0.3345
     },
     {
      "bin": "40-50%",
-     "n": 9174,
-     "predicted": 0.4532,
-     "actual": 0.4368
+     "n": 9825,
+     "predicted": 0.4531,
+     "actual": 0.4383
     },
     {
      "bin": "50-60%",
-     "n": 12217,
-     "predicted": 0.5517,
-     "actual": 0.5475
+     "n": 13056,
+     "predicted": 0.5518,
+     "actual": 0.5485
     },
     {
      "bin": "60-70%",
-     "n": 11651,
+     "n": 12459,
      "predicted": 0.6479,
-     "actual": 0.6418
+     "actual": 0.6423
     },
     {
      "bin": "70-80%",
-     "n": 7124,
-     "predicted": 0.7417,
-     "actual": 0.7478
+     "n": 7625,
+     "predicted": 0.7416,
+     "actual": 0.7475
     },
     {
      "bin": "80-90%",
-     "n": 1673,
-     "predicted": 0.835,
-     "actual": 0.8422
+     "n": 1775,
+     "predicted": 0.8351,
+     "actual": 0.84
     },
     {
      "bin": "90-100%",
-     "n": 81,
-     "predicted": 0.9123,
-     "actual": 0.8765
+     "n": 84,
+     "predicted": 0.9124,
+     "actual": 0.881
     }
    ],
    "byPosition": {
     "D": {
-     "n": 18125,
-     "predicted": 0.4766,
-     "actual": 0.4774
+     "n": 19416,
+     "predicted": 0.4761,
+     "actual": 0.4765
     },
     "M": {
-     "n": 21392,
-     "predicted": 0.6039,
-     "actual": 0.5941
+     "n": 22905,
+     "predicted": 0.6042,
+     "actual": 0.5955
     },
     "F": {
-     "n": 9163,
-     "predicted": 0.6426,
-     "actual": 0.6275
+     "n": 9779,
+     "predicted": 0.6414,
+     "actual": 0.6268
     }
    }
   },
   "yc1": {
    "label": "booked",
    "position": {
-    "n": 48680,
-    "logloss": 0.4171,
-    "brier": 0.1256
+    "n": 52100,
+    "logloss": 0.4178,
+    "brier": 0.1259
    },
    "player": {
-    "n": 48680,
-    "logloss": 0.4137,
-    "brier": 0.1247
+    "n": 52100,
+    "logloss": 0.4144,
+    "brier": 0.125
    },
    "model": {
-    "n": 48680,
-    "logloss": 0.4132,
-    "brier": 0.1246
+    "n": 52100,
+    "logloss": 0.4139,
+    "brier": 0.1249
    },
    "calibration": [
     {
      "bin": "0-10%",
-     "n": 8127,
-     "predicted": 0.0818,
-     "actual": 0.0907
+     "n": 8802,
+     "predicted": 0.0819,
+     "actual": 0.0909
     },
     {
      "bin": "10-20%",
-     "n": 36476,
+     "n": 38976,
      "predicted": 0.1448,
-     "actual": 0.1516
+     "actual": 0.1523
     },
     {
      "bin": "20-30%",
-     "n": 4062,
-     "predicted": 0.2219,
-     "actual": 0.2307
+     "n": 4307,
+     "predicted": 0.222,
+     "actual": 0.231
     }
    ],
    "byPosition": {
     "D": {
-     "n": 18125,
-     "predicted": 0.1549,
-     "actual": 0.1676
+     "n": 19416,
+     "predicted": 0.1548,
+     "actual": 0.1684
     },
     "M": {
-     "n": 21392,
-     "predicted": 0.1462,
-     "actual": 0.1519
+     "n": 22905,
+     "predicted": 0.1458,
+     "actual": 0.1521
     },
     "F": {
-     "n": 9163,
+     "n": 9779,
      "predicted": 0.1003,
-     "actual": 0.1005
+     "actual": 0.1004
     }
    }
   },
   "rc1": {
    "label": "sent off",
    "position": {
-    "n": 48680,
-    "logloss": 0.0383,
+    "n": 52100,
+    "logloss": 0.0382,
     "brier": 0.0063
    },
    "player": {
-    "n": 48680,
-    "logloss": 0.0383,
+    "n": 52100,
+    "logloss": 0.0382,
     "brier": 0.0063
    },
    "model": {
-    "n": 48680,
-    "logloss": 0.0383,
+    "n": 52100,
+    "logloss": 0.0382,
     "brier": 0.0063
    },
    "calibration": [
     {
      "bin": "0-1%",
-     "n": 42534,
+     "n": 45750,
      "predicted": 0.0056,
      "actual": 0.0058
     },
     {
      "bin": "1-2%",
-     "n": 6146,
+     "n": 6350,
      "predicted": 0.0132,
-     "actual": 0.0106
+     "actual": 0.0104
     }
    ],
    "byPosition": {
     "D": {
-     "n": 18125,
+     "n": 19416,
      "predicted": 0.0093,
-     "actual": 0.0087
+     "actual": 0.0088
     },
     "M": {
-     "n": 21392,
+     "n": 22905,
      "predicted": 0.0053,
-     "actual": 0.0056
+     "actual": 0.0055
     },
     "F": {
-     "n": 9163,
+     "n": 9779,
      "predicted": 0.004,
      "actual": 0.0037
     }

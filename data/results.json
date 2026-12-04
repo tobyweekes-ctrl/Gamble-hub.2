@@ -4296,5 +4296,17 @@
    "ESPN"
   ],
   "note": ""
+ },
+ "pl-20261203-tott-fulh": {
+  "kickoff": "2026-12-03T20:00:00+00:00",
+  "score": [
+   1,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
  }
 }
