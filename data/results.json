@@ -4356,5 +4356,89 @@
    "ESPN"
   ],
   "note": ""
+ },
+ "pl-20261205-chel-live": {
+  "kickoff": "2026-12-05T12:30:00+00:00",
+  "score": [
+   3,
+   0
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261205-bolt-blac": {
+  "kickoff": "2026-12-05T12:30:00+00:00",
+  "score": [
+   3,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261205-bris-swan": {
+  "kickoff": "2026-12-05T12:30:00+00:00",
+  "score": [
+   2,
+   4
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261205-midd-derb": {
+  "kickoff": "2026-12-05T12:30:00+00:00",
+  "score": [
+   1,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261205-watf-mill": {
+  "kickoff": "2026-12-05T12:30:00+00:00",
+  "score": [
+   1,
+   2
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "bl-20261205-rble-main": {
+  "kickoff": "2026-12-05T14:30:00+00:00",
+  "score": [
+   1,
+   3
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "bl-20261205-frei-hoff": {
+  "kickoff": "2026-12-05T14:30:00+00:00",
+  "score": [
+   1,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
  }
 }
