@@ -4308,5 +4308,53 @@
    "ESPN"
   ],
   "note": ""
+ },
+ "bl-20261204-baye-pade": {
+  "kickoff": "2026-12-04T19:30:00+00:00",
+  "score": [
+   1,
+   0
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "sa-20261204-bolo-roma": {
+  "kickoff": "2026-12-04T19:45:00+00:00",
+  "score": [
+   1,
+   0
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "l1-20261204-toul-pari": {
+  "kickoff": "2026-12-04T19:45:00+00:00",
+  "score": [
+   0,
+   2
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261204-shef-west": {
+  "kickoff": "2026-12-04T20:00:00+00:00",
+  "score": [
+   1,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
  }
 }
