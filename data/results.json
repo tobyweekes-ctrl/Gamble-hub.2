@@ -4607,5 +4607,17 @@
    "ESPN"
   ],
   "note": ""
+ },
+ "ch-20261206-burn-pres": {
+  "kickoff": "2026-12-06T12:00:00+00:00",
+  "score": [
+   1,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
  }
 }
