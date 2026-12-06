@@ -4440,5 +4440,172 @@
    "ESPN"
   ],
   "note": ""
+ },
+ "pl-20261205-asto-crys": {
+  "kickoff": "2026-12-05T15:00:00+00:00",
+  "score": [
+   3,
+   3
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "pl-20261205-bour-hull": {
+  "kickoff": "2026-12-05T15:00:00+00:00",
+  "score": [
+   0,
+   2
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "pl-20261205-leed-ipsw": {
+  "kickoff": "2026-12-05T15:00:00+00:00",
+  "score": [
+   2,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "pl-20261205-manc-cove": {
+  "kickoff": "2026-12-05T15:00:00+00:00",
+  "score": [
+   3,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261205-card-linc": {
+  "kickoff": "2026-12-05T15:00:00+00:00",
+  "score": [
+   3,
+   2
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261205-char-birm": {
+  "kickoff": "2026-12-05T15:00:00+00:00",
+  "score": [
+   2,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261205-norw-wrex": {
+  "kickoff": "2026-12-05T15:00:00+00:00",
+  "score": [
+   1,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261205-port-west": {
+  "kickoff": "2026-12-05T15:00:00+00:00",
+  "score": [
+   0,
+   2
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261205-stok-quee": {
+  "kickoff": "2026-12-05T15:00:00+00:00",
+  "score": [
+   1,
+   0
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261205-wolv-sout": {
+  "kickoff": "2026-12-05T15:00:00+00:00",
+  "score": [
+   4,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "sa-20261205-fros-inte": {
+  "kickoff": "2026-12-05T17:00:00+00:00",
+  "score": [
+   4,
+   4
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures"
+  ],
+  "note": "single source"
+ },
+ "pl-20261205-nott-brig": {
+  "kickoff": "2026-12-05T17:30:00+00:00",
+  "score": [
+   0,
+   0
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "l1-20261205-pari-lema": {
+  "kickoff": "2026-12-05T19:45:00+00:00",
+  "score": [
+   0,
+   0
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "pl-20261205-bren-manc": {
+  "kickoff": "2026-12-05T20:00:00+00:00",
+  "score": [
+   1,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
  }
 }
