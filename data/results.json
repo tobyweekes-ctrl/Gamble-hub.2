@@ -4619,5 +4619,88 @@
    "ESPN"
   ],
   "note": ""
+ },
+ "pl-20261206-ever-fulh": {
+  "kickoff": "2026-12-06T14:00:00+00:00",
+  "score": [
+   2,
+   2
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "pl-20261206-newc-sund": {
+  "kickoff": "2026-12-06T14:00:00+00:00",
+  "score": [
+   0,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "sa-20261206-lazi-atal": {
+  "kickoff": "2026-12-06T14:00:00+00:00",
+  "score": [
+   2,
+   2
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "l1-20261206-stad-bres": {
+  "kickoff": "2026-12-06T16:15:00+00:00",
+  "score": [
+   4,
+   3
+  ],
+  "sources": [
+   "ESPN"
+  ],
+  "note": "single source"
+ },
+ "pl-20261206-tott-arse": {
+  "kickoff": "2026-12-06T16:30:00+00:00",
+  "score": [
+   1,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "sa-20261206-acmi-parm": {
+  "kickoff": "2026-12-06T19:45:00+00:00",
+  "score": [
+   1,
+   0
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "l1-20261206-mars-nice": {
+  "kickoff": "2026-12-06T19:45:00+00:00",
+  "score": [
+   1,
+   0
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
  }
 }
