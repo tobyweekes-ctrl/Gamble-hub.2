@@ -4702,5 +4702,208 @@
    "ESPN"
   ],
   "note": ""
+ },
+ "ucl-20261208-vill-saba": {
+  "kickoff": "2026-12-08T17:45:00+00:00",
+  "score": [
+   4,
+   2
+  ],
+  "sources": [
+   "match.uefa.com",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ucl-20261208-viki-feye": {
+  "kickoff": "2026-12-08T17:45:00+00:00",
+  "score": [
+   3,
+   2
+  ],
+  "sources": [
+   "match.uefa.com",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ucl-20261208-baye-slav": {
+  "kickoff": "2026-12-08T20:00:00+00:00",
+  "score": [
+   3,
+   5
+  ],
+  "sources": [
+   "match.uefa.com",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ucl-20261208-barc-manc": {
+  "kickoff": "2026-12-08T20:00:00+00:00",
+  "score": [
+   2,
+   1
+  ],
+  "sources": [
+   "match.uefa.com",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ucl-20261208-roma-spor": {
+  "kickoff": "2026-12-08T20:00:00+00:00",
+  "score": [
+   0,
+   0
+  ],
+  "sources": [
+   "match.uefa.com",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ucl-20261208-asto-pari": {
+  "kickoff": "2026-12-08T20:00:00+00:00",
+  "score": [
+   1,
+   1
+  ],
+  "sources": [
+   "match.uefa.com",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ucl-20261208-manu-leip": {
+  "kickoff": "2026-12-08T20:00:00+00:00",
+  "score": [
+   1,
+   1
+  ],
+  "sources": [
+   "match.uefa.com"
+  ],
+  "note": "single source"
+ },
+ "ucl-20261208-napo-club": {
+  "kickoff": "2026-12-08T20:00:00+00:00",
+  "score": [
+   2,
+   1
+  ],
+  "sources": [
+   "match.uefa.com",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ucl-20261208-aeka-gala": {
+  "kickoff": "2026-12-08T20:00:00+00:00",
+  "score": [
+   3,
+   3
+  ],
+  "sources": [
+   "match.uefa.com",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261208-blac-norw": {
+  "kickoff": "2026-12-08T19:45:00+00:00",
+  "score": [
+   2,
+   2
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261208-mill-shef": {
+  "kickoff": "2026-12-08T19:45:00+00:00",
+  "score": [
+   2,
+   2
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261208-quee-wolv": {
+  "kickoff": "2026-12-08T19:45:00+00:00",
+  "score": [
+   0,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261208-swan-bolt": {
+  "kickoff": "2026-12-08T19:45:00+00:00",
+  "score": [
+   1,
+   2
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261208-west-card": {
+  "kickoff": "2026-12-08T19:45:00+00:00",
+  "score": [
+   1,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261208-wrex-char": {
+  "kickoff": "2026-12-08T19:45:00+00:00",
+  "score": [
+   2,
+   0
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261208-birm-watf": {
+  "kickoff": "2026-12-08T20:00:00+00:00",
+  "score": [
+   3,
+   3
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261208-west-midd": {
+  "kickoff": "2026-12-08T20:00:00+00:00",
+  "score": [
+   0,
+   2
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
  }
 }
