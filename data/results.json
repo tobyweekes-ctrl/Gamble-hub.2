@@ -4905,5 +4905,161 @@
    "ESPN"
   ],
   "note": ""
+ },
+ "ucl-20261209-real-como": {
+  "kickoff": "2026-12-09T17:45:00+00:00",
+  "score": [
+   0,
+   0
+  ],
+  "sources": [
+   "match.uefa.com",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ucl-20261209-sbra-shak": {
+  "kickoff": "2026-12-09T17:45:00+00:00",
+  "score": [
+   0,
+   3
+  ],
+  "sources": [
+   "match.uefa.com",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ucl-20261209-live-port": {
+  "kickoff": "2026-12-09T20:00:00+00:00",
+  "score": [
+   1,
+   2
+  ],
+  "sources": [
+   "match.uefa.com",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ucl-20261209-arse-real": {
+  "kickoff": "2026-12-09T20:00:00+00:00",
+  "score": [
+   2,
+   4
+  ],
+  "sources": [
+   "match.uefa.com",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ucl-20261209-bdor-inte": {
+  "kickoff": "2026-12-09T20:00:00+00:00",
+  "score": [
+   2,
+   1
+  ],
+  "sources": [
+   "match.uefa.com",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ucl-20261209-psv-atle": {
+  "kickoff": "2026-12-09T20:00:00+00:00",
+  "score": [
+   1,
+   1
+  ],
+  "sources": [
+   "match.uefa.com",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ucl-20261209-stut-lill": {
+  "kickoff": "2026-12-09T20:00:00+00:00",
+  "score": [
+   0,
+   1
+  ],
+  "sources": [
+   "match.uefa.com",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ucl-20261209-lask-fene": {
+  "kickoff": "2026-12-09T20:00:00+00:00",
+  "score": [
+   2,
+   2
+  ],
+  "sources": [
+   "match.uefa.com",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ucl-20261209-lens-bodg": {
+  "kickoff": "2026-12-09T20:00:00+00:00",
+  "score": [
+   4,
+   0
+  ],
+  "sources": [
+   "match.uefa.com",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261209-derb-bris": {
+  "kickoff": "2026-12-09T19:45:00+00:00",
+  "score": [
+   3,
+   0
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261209-linc-stok": {
+  "kickoff": "2026-12-09T19:45:00+00:00",
+  "score": [
+   2,
+   0
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261209-pres-port": {
+  "kickoff": "2026-12-09T19:45:00+00:00",
+  "score": [
+   0,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261209-sout-burn": {
+  "kickoff": "2026-12-09T20:00:00+00:00",
+  "score": [
+   1,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
  }
 }
