@@ -263,6 +263,20 @@ League Cup (Carabao Cup) ties are now on the site, predicted by the cross-league
   - European: Champions League, Europa League and Conference League, 54 ties.
 - **Gaps:** no Bet365 price yet for 12 Championship games, PSG v Le Mans or Rennes v Brest.
 
+## Weekly build 11 Dec 2026 (round 2026-12-11-weekly)
+
+- **Results graded:** 70, covering the Champions League, Europa League and Conference League week and the midweek Championship games.
+- **Live record:** 450 graded games. Favourite won 53.1%; Brier 0.591.
+  - On the 304 games with Bet365 prices logged, Bet365 was more accurate: Brier 0.588 v 0.604.
+  - A run of European upsets (Bayern 3-5 Slavia, Liverpool 1-2 Porto, Arsenal 2-4 Real Madrid) pulled the record down.
+- **Player props (31,288 graded):** value picks on confirmed starters, 508 bets, -16.5%.
+- **This round:** 52 fixtures.
+  - Domestic: Premier League 10, Championship 12, Bundesliga 4, Serie A 3, Ligue 1 2.
+  - European: 18 ties.
+  - League Cup quarter-finals: Man City v Bradford, Palace v Sunderland, Liverpool v Bournemouth. Fleetwood v Everton is left out: Fleetwood have no league data.
+- **Fix:** `make-round.mjs` matched ESPN's "Paris FC" to Paris Saint-Germain, because "FC" was ignored. It now keeps "FC" when matching names.
+- **Gap:** no Bet365 price yet for Lyon v Marseille.
+
 ## Pending
 
 - **Round 2026-10-21-weekly:** 36 fixtures, Thu 22 to Wed 28 Oct. Grade them at the next weekly run.
