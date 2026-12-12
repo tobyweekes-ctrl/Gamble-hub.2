@@ -5493,5 +5493,17 @@
    "ESPN"
   ],
   "note": ""
+ },
+ "ch-20261211-bolt-wrex": {
+  "kickoff": "2026-12-11T20:00:00+00:00",
+  "score": [
+   1,
+   0
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
  }
 }

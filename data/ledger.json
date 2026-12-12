@@ -25694,9 +25694,9 @@
   "league": "League Cup",
   "fixture": "Manchester City vs Bradford City",
   "kickoff": "2026-12-15T20:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
    "h": 85,
    "d": 10,
@@ -25719,7 +25719,7 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Fri 11 Dec 19:08",
+   "source": "kickoff.co.uk match page (Bet365), Sat 12 Dec 11:23",
    "h": 1.11,
    "d": 9.5,
    "a": 17,
@@ -25741,9 +25741,9 @@
   "league": "League Cup",
   "fixture": "Crystal Palace vs Sunderland",
   "kickoff": "2026-12-16T19:30:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
    "h": 47,
    "d": 27,
@@ -25766,7 +25766,7 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Fri 11 Dec 19:08",
+   "source": "kickoff.co.uk match page (Bet365), Sat 12 Dec 11:23",
    "h": 2,
    "d": 3.5,
    "a": 3.6,
@@ -25788,9 +25788,9 @@
   "league": "League Cup",
   "fixture": "Liverpool vs AFC Bournemouth",
   "kickoff": "2026-12-16T20:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
    "h": 55,
    "d": 24,
@@ -25813,7 +25813,7 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Fri 11 Dec 19:08",
+   "source": "kickoff.co.uk match page (Bet365), Sat 12 Dec 11:23",
    "h": 1.7,
    "d": 3.8,
    "a": 4.5,
@@ -25835,9 +25835,9 @@
   "league": "Conference League",
   "fixture": "Atalanta vs Mjällby",
   "kickoff": "2026-12-17T20:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
    "h": null,
    "d": null,
@@ -25873,9 +25873,9 @@
   "league": "Conference League",
   "fixture": "Braga vs Egnatia",
   "kickoff": "2026-12-17T20:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
    "h": null,
    "d": null,
@@ -25911,9 +25911,9 @@
   "league": "Conference League",
   "fixture": "Ajax vs Getafe",
   "kickoff": "2026-12-17T20:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
    "h": null,
    "d": null,
@@ -25949,9 +25949,9 @@
   "league": "Conference League",
   "fixture": "Monaco vs L. Red Imps",
   "kickoff": "2026-12-17T20:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
    "h": null,
    "d": null,
@@ -25987,9 +25987,9 @@
   "league": "Conference League",
   "fixture": "Midtjylland vs Hajduk Split",
   "kickoff": "2026-12-17T20:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
    "h": null,
    "d": null,
@@ -26025,9 +26025,9 @@
   "league": "Conference League",
   "fixture": "Crvena Zvezda vs Trabzonspor",
   "kickoff": "2026-12-17T20:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
    "h": null,
    "d": null,
@@ -26063,9 +26063,9 @@
   "league": "Conference League",
   "fixture": "Gent vs Brann",
   "kickoff": "2026-12-17T20:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
    "h": null,
    "d": null,
@@ -26101,9 +26101,9 @@
   "league": "Conference League",
   "fixture": "Panathinaikos vs Brighton",
   "kickoff": "2026-12-17T20:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
    "h": null,
    "d": null,
@@ -26139,9 +26139,9 @@
   "league": "Conference League",
   "fixture": "Pafos vs Hearts",
   "kickoff": "2026-12-17T20:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
    "h": null,
    "d": null,
@@ -26177,9 +26177,9 @@
   "league": "Conference League",
   "fixture": "Lugano vs Sint-Truidense",
   "kickoff": "2026-12-17T20:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
    "h": null,
    "d": null,
@@ -26215,9 +26215,9 @@
   "league": "Conference League",
   "fixture": "Twente vs Kairat Almaty",
   "kickoff": "2026-12-17T20:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
    "h": null,
    "d": null,
@@ -26253,9 +26253,9 @@
   "league": "Conference League",
   "fixture": "Borac vs Riga",
   "kickoff": "2026-12-17T20:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
    "h": null,
    "d": null,
@@ -26291,9 +26291,9 @@
   "league": "Conference League",
   "fixture": "Univ. Craiova vs Copenhagen",
   "kickoff": "2026-12-17T20:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
    "h": null,
    "d": null,
@@ -26329,9 +26329,9 @@
   "league": "Conference League",
   "fixture": "Jablonec vs Iberia Tbilisi",
   "kickoff": "2026-12-17T20:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
    "h": null,
    "d": null,
@@ -26367,9 +26367,9 @@
   "league": "Conference League",
   "fixture": "Nordsjælland vs KuPS Kuopio",
   "kickoff": "2026-12-17T20:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
    "h": null,
    "d": null,
@@ -26405,9 +26405,9 @@
   "league": "Conference League",
   "fixture": "Inter Escaldes vs Aarhus",
   "kickoff": "2026-12-17T20:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
    "h": null,
    "d": null,
@@ -26418,7 +26418,7 @@
   "goalModel": {
    "h": 14,
    "d": 17.3,
-   "a": 68.6
+   "a": 68.7
   },
   "modelMarkets": {
    "btts": 57.6,
@@ -26443,9 +26443,9 @@
   "league": "Conference League",
   "fixture": "CSKA Sofia vs Thun",
   "kickoff": "2026-12-17T20:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
    "h": null,
    "d": null,
@@ -26481,9 +26481,9 @@
   "league": "Conference League",
   "fixture": "Kauno Žalgiris vs Freiburg",
   "kickoff": "2026-12-17T20:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
    "h": null,
    "d": null,
@@ -26559,23 +26559,26 @@
    "gfA": 1.309,
    "gaA": 1.259
   },
-  "result": null
+  "result": {
+   "home": 1,
+   "away": 0
+  }
  },
  {
   "id": "ch-20261212-pres-midd",
   "league": "Championship",
   "fixture": "Preston North End vs Middlesbrough",
   "kickoff": "2026-12-12T12:30:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
-   "h": 14,
+   "h": 15,
    "d": 22,
-   "a": 64
+   "a": 63
   },
   "btts": 54,
-  "ou25": 60,
+  "ou25": 59,
   "goalModel": {
    "h": 18.8,
    "d": 24.9,
@@ -26591,14 +26594,14 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Fri 11 Dec 19:08",
+   "source": "kickoff.co.uk match page (Bet365), Sat 12 Dec 11:23",
    "h": 6.5,
-   "d": 4.33,
+   "d": 4.2,
    "a": 1.48,
    "bttsY": 1.73,
    "bttsN": 2,
-   "o25": 1.57,
-   "u25": 2.38
+   "o25": 1.62,
+   "u25": 2.3
   },
   "inputs": {
    "gfH": 1.209,
@@ -26613,15 +26616,15 @@
   "league": "Championship",
   "fixture": "Queens Park Rangers vs Watford",
   "kickoff": "2026-12-12T12:30:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
-   "h": 61,
+   "h": 64,
    "d": 23,
-   "a": 16
+   "a": 13
   },
-  "btts": 54,
+  "btts": 51,
   "ou25": 57,
   "goalModel": {
    "h": 61,
@@ -26638,12 +26641,12 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Fri 11 Dec 19:08",
-   "h": 1.53,
-   "d": 4,
-   "a": 6,
-   "bttsY": 1.73,
-   "bttsN": 2,
+   "source": "kickoff.co.uk match page (Bet365), Sat 12 Dec 11:23",
+   "h": 1.48,
+   "d": 4.2,
+   "a": 7,
+   "bttsY": 1.8,
+   "bttsN": 1.91,
    "o25": 1.67,
    "u25": 2.2
   },
@@ -26660,16 +26663,16 @@
   "league": "Championship",
   "fixture": "Stoke City vs West Bromwich Albion",
   "kickoff": "2026-12-12T12:30:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
    "h": 33,
-   "d": 29,
-   "a": 38
+   "d": 30,
+   "a": 37
   },
-  "btts": 50,
-  "ou25": 43,
+  "btts": 49,
+  "ou25": 41,
   "goalModel": {
    "h": 28.7,
    "d": 31,
@@ -26685,14 +26688,14 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Fri 11 Dec 19:08",
-   "h": 2.9,
-   "d": 3.2,
-   "a": 2.5,
-   "bttsY": 1.83,
-   "bttsN": 1.83,
-   "o25": 2.2,
-   "u25": 1.67
+   "source": "kickoff.co.uk match page (Bet365), Sat 12 Dec 11:23",
+   "h": 2.88,
+   "d": 3.1,
+   "a": 2.55,
+   "bttsY": 1.91,
+   "bttsN": 1.8,
+   "o25": 2.3,
+   "u25": 1.62
   },
   "inputs": {
    "gfH": 1.409,
@@ -26707,16 +26710,16 @@
   "league": "Bundesliga",
   "fixture": "Borussia Dortmund vs Augsburg",
   "kickoff": "2026-12-12T14:30:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
-   "h": 62,
-   "d": 20,
-   "a": 18
+   "h": 57,
+   "d": 22,
+   "a": 21
   },
-  "btts": 63,
-  "ou25": 70,
+  "btts": 65,
+  "ou25": 68,
   "goalModel": {
    "h": 60.3,
    "d": 21.9,
@@ -26732,14 +26735,14 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Fri 11 Dec 19:08",
-   "h": 1.53,
-   "d": 4.75,
-   "a": 5.25,
-   "bttsY": 1.5,
-   "bttsN": 2.5,
-   "o25": 1.36,
-   "u25": 3.2
+   "source": "kickoff.co.uk match page (Bet365), Sat 12 Dec 11:23",
+   "h": 1.65,
+   "d": 4.33,
+   "a": 4.5,
+   "bttsY": 1.44,
+   "bttsN": 2.63,
+   "o25": 1.4,
+   "u25": 3
   },
   "inputs": {
    "gfH": 1.648,
@@ -26754,16 +26757,16 @@
   "league": "Premier League",
   "fixture": "Fulham vs Brentford",
   "kickoff": "2026-12-12T15:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
-   "h": 30,
+   "h": 29,
    "d": 27,
-   "a": 43
+   "a": 44
   },
   "btts": 58,
-  "ou25": 55,
+  "ou25": 53,
   "goalModel": {
    "h": 35.2,
    "d": 27.9,
@@ -26779,14 +26782,14 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Fri 11 Dec 19:08",
-   "h": 3.2,
+   "source": "kickoff.co.uk match page (Bet365), Sat 12 Dec 11:23",
+   "h": 3.25,
    "d": 3.5,
    "a": 2.2,
    "bttsY": 1.62,
    "bttsN": 2.2,
-   "o25": 1.73,
-   "u25": 2.1
+   "o25": 1.8,
+   "u25": 2
   },
   "inputs": {
    "gfH": 1.223,
@@ -26801,16 +26804,16 @@
   "league": "Premier League",
   "fixture": "Ipswich Town vs Newcastle United",
   "kickoff": "2026-12-12T15:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
-   "h": 26,
+   "h": 27,
    "d": 26,
-   "a": 48
+   "a": 47
   },
-  "btts": 58,
-  "ou25": 55,
+  "btts": 61,
+  "ou25": 57,
   "goalModel": {
    "h": 29,
    "d": 25.5,
@@ -26826,14 +26829,14 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Fri 11 Dec 19:08",
-   "h": 3.6,
-   "d": 3.6,
+   "source": "kickoff.co.uk match page (Bet365), Sat 12 Dec 11:23",
+   "h": 3.5,
+   "d": 3.7,
    "a": 2,
-   "bttsY": 1.62,
-   "bttsN": 2.2,
-   "o25": 1.73,
-   "u25": 2.1
+   "bttsY": 1.53,
+   "bttsN": 2.38,
+   "o25": 1.67,
+   "u25": 2.2
   },
   "inputs": {
    "gfH": 1.33,
@@ -26848,16 +26851,16 @@
   "league": "Premier League",
   "fixture": "Liverpool vs Leeds United",
   "kickoff": "2026-12-12T15:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
    "h": 49,
    "d": 26,
    "a": 25
   },
   "btts": 58,
-  "ou25": 55,
+  "ou25": 57,
   "goalModel": {
    "h": 49.1,
    "d": 27.3,
@@ -26873,14 +26876,14 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Fri 11 Dec 19:08",
+   "source": "kickoff.co.uk match page (Bet365), Sat 12 Dec 11:23",
    "h": 1.95,
    "d": 3.6,
-   "a": 3.8,
+   "a": 3.75,
    "bttsY": 1.62,
    "bttsN": 2.2,
-   "o25": 1.73,
-   "u25": 2.1
+   "o25": 1.67,
+   "u25": 2.2
   },
   "inputs": {
    "gfH": 1.438,
@@ -26895,16 +26898,16 @@
   "league": "Championship",
   "fixture": "Blackburn Rovers vs Derby County",
   "kickoff": "2026-12-12T15:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
-   "h": 42,
+   "h": 43,
    "d": 28,
-   "a": 30
+   "a": 29
   },
-  "btts": 54,
-  "ou25": 47,
+  "btts": 56,
+  "ou25": 50,
   "goalModel": {
    "h": 48.1,
    "d": 27.9,
@@ -26920,14 +26923,14 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Fri 11 Dec 19:08",
-   "h": 2.25,
-   "d": 3.3,
-   "a": 3.1,
-   "bttsY": 1.73,
-   "bttsN": 2,
-   "o25": 2,
-   "u25": 1.8
+   "source": "kickoff.co.uk match page (Bet365), Sat 12 Dec 11:23",
+   "h": 2.2,
+   "d": 3.4,
+   "a": 3.2,
+   "bttsY": 1.67,
+   "bttsN": 2.1,
+   "o25": 1.91,
+   "u25": 1.91
   },
   "inputs": {
    "gfH": 1.434,
@@ -26942,16 +26945,16 @@
   "league": "Championship",
   "fixture": "Cardiff City vs Southampton",
   "kickoff": "2026-12-12T15:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
    "h": 32,
-   "d": 25,
-   "a": 43
+   "d": 24,
+   "a": 44
   },
   "btts": 71,
-  "ou25": 68,
+  "ou25": 70,
   "goalModel": {
    "h": 28.1,
    "d": 22.1,
@@ -26967,14 +26970,14 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Fri 11 Dec 19:08",
-   "h": 2.88,
-   "d": 3.8,
-   "a": 2.2,
+   "source": "kickoff.co.uk match page (Bet365), Sat 12 Dec 11:23",
+   "h": 2.9,
+   "d": 3.9,
+   "a": 2.15,
    "bttsY": 1.33,
    "bttsN": 3.25,
-   "o25": 1.4,
-   "u25": 3
+   "o25": 1.36,
+   "u25": 3.2
   },
   "inputs": {
    "gfH": 1.509,
@@ -26989,13 +26992,13 @@
   "league": "Championship",
   "fixture": "Charlton Athletic vs Swansea City",
   "kickoff": "2026-12-12T15:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
-   "h": 29,
+   "h": 30,
    "d": 28,
-   "a": 43
+   "a": 42
   },
   "btts": 54,
   "ou25": 50,
@@ -27014,10 +27017,10 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Fri 11 Dec 19:08",
-   "h": 3.2,
+   "source": "kickoff.co.uk match page (Bet365), Sat 12 Dec 11:23",
+   "h": 3.1,
    "d": 3.4,
-   "a": 2.2,
+   "a": 2.25,
    "bttsY": 1.73,
    "bttsN": 2,
    "o25": 1.91,
@@ -27036,15 +27039,15 @@
   "league": "Championship",
   "fixture": "Portsmouth vs Birmingham City",
   "kickoff": "2026-12-12T15:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
-   "h": 32,
+   "h": 34,
    "d": 29,
-   "a": 39
+   "a": 37
   },
-  "btts": 51,
+  "btts": 50,
   "ou25": 45,
   "goalModel": {
    "h": 32.6,
@@ -27061,12 +27064,12 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Fri 11 Dec 19:08",
-   "h": 2.9,
+   "source": "kickoff.co.uk match page (Bet365), Sat 12 Dec 11:23",
+   "h": 2.75,
    "d": 3.25,
-   "a": 2.4,
-   "bttsY": 1.8,
-   "bttsN": 1.91,
+   "a": 2.5,
+   "bttsY": 1.83,
+   "bttsN": 1.83,
    "o25": 2.1,
    "u25": 1.73
   },
@@ -27083,16 +27086,16 @@
   "league": "Championship",
   "fixture": "Sheffield United vs Burnley",
   "kickoff": "2026-12-12T15:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
-   "h": 51,
-   "d": 25,
+   "h": 52,
+   "d": 24,
    "a": 24
   },
-  "btts": 56,
-  "ou25": 53,
+  "btts": 58,
+  "ou25": 57,
   "goalModel": {
    "h": 50.1,
    "d": 25.7,
@@ -27108,14 +27111,14 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Fri 11 Dec 19:08",
-   "h": 1.83,
-   "d": 3.75,
+   "source": "kickoff.co.uk match page (Bet365), Sat 12 Dec 11:23",
+   "h": 1.8,
+   "d": 3.9,
    "a": 4,
-   "bttsY": 1.67,
-   "bttsN": 2.1,
-   "o25": 1.8,
-   "u25": 2
+   "bttsY": 1.62,
+   "bttsN": 2.2,
+   "o25": 1.67,
+   "u25": 2.2
   },
   "inputs": {
    "gfH": 1.459,
@@ -27130,16 +27133,16 @@
   "league": "Championship",
   "fixture": "West Ham United vs Bristol City",
   "kickoff": "2026-12-12T15:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
-   "h": 65,
-   "d": 22,
+   "h": 64,
+   "d": 23,
    "a": 13
   },
-  "btts": 54,
-  "ou25": 59,
+  "btts": 50,
+  "ou25": 55,
   "goalModel": {
    "h": 70.4,
    "d": 18.2,
@@ -27155,14 +27158,14 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Fri 11 Dec 19:08",
-   "h": 1.44,
-   "d": 4.33,
+   "source": "kickoff.co.uk match page (Bet365), Sat 12 Dec 11:23",
+   "h": 1.48,
+   "d": 4.2,
    "a": 7,
-   "bttsY": 1.73,
-   "bttsN": 2,
-   "o25": 1.62,
-   "u25": 2.3
+   "bttsY": 1.83,
+   "bttsN": 1.83,
+   "o25": 1.73,
+   "u25": 2.1
   },
   "inputs": {
    "gfH": 1.709,
@@ -27177,16 +27180,16 @@
   "league": "Championship",
   "fixture": "Wolverhampton Wanderers vs Millwall",
   "kickoff": "2026-12-12T15:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
-   "h": 65,
-   "d": 22,
+   "h": 66,
+   "d": 21,
    "a": 13
   },
-  "btts": 51,
-  "ou25": 57,
+  "btts": 54,
+  "ou25": 60,
   "goalModel": {
    "h": 57.3,
    "d": 24.5,
@@ -27202,14 +27205,14 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Fri 11 Dec 19:08",
-   "h": 1.45,
-   "d": 4.33,
+   "source": "kickoff.co.uk match page (Bet365), Sat 12 Dec 11:23",
+   "h": 1.44,
+   "d": 4.5,
    "a": 7,
-   "bttsY": 1.8,
-   "bttsN": 1.91,
-   "o25": 1.67,
-   "u25": 2.2
+   "bttsY": 1.73,
+   "bttsN": 2,
+   "o25": 1.57,
+   "u25": 2.38
   },
   "inputs": {
    "gfH": 1.609,
@@ -27224,15 +27227,15 @@
   "league": "Ligue 1",
   "fixture": "Paris Saint-Germain vs Paris FC",
   "kickoff": "2026-12-12T16:15:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
-   "h": 67,
-   "d": 20,
-   "a": 13
+   "h": 63,
+   "d": 21,
+   "a": 16
   },
-  "btts": 58,
+  "btts": 61,
   "ou25": 66,
   "goalModel": {
    "h": 66.8,
@@ -27249,12 +27252,12 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Fri 11 Dec 19:08",
-   "h": 1.42,
-   "d": 4.75,
-   "a": 7,
-   "bttsY": 1.62,
-   "bttsN": 2.2,
+   "source": "kickoff.co.uk match page (Bet365), Sat 12 Dec 11:23",
+   "h": 1.5,
+   "d": 4.5,
+   "a": 5.75,
+   "bttsY": 1.53,
+   "bttsN": 2.38,
    "o25": 1.44,
    "u25": 2.75
   },
@@ -27271,16 +27274,16 @@
   "league": "Premier League",
   "fixture": "Manchester City vs Chelsea",
   "kickoff": "2026-12-12T17:30:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
-   "h": 59,
-   "d": 21,
+   "h": 57,
+   "d": 23,
    "a": 20
   },
-  "btts": 63,
-  "ou25": 66,
+  "btts": 61,
+  "ou25": 64,
   "goalModel": {
    "h": 64,
    "d": 20.5,
@@ -27296,14 +27299,14 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Fri 11 Dec 19:08",
-   "h": 1.62,
-   "d": 4.5,
+   "source": "kickoff.co.uk match page (Bet365), Sat 12 Dec 11:23",
+   "h": 1.67,
+   "d": 4.2,
    "a": 4.75,
-   "bttsY": 1.5,
-   "bttsN": 2.5,
-   "o25": 1.44,
-   "u25": 2.75
+   "bttsY": 1.53,
+   "bttsN": 2.38,
+   "o25": 1.5,
+   "u25": 2.63
   },
   "inputs": {
    "gfH": 1.652,
@@ -27318,13 +27321,13 @@
   "league": "Serie A",
   "fixture": "Lazio vs Roma",
   "kickoff": "2026-12-13T11:30:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
-   "h": 26,
-   "d": 26,
-   "a": 48
+   "h": 27,
+   "d": 27,
+   "a": 46
   },
   "btts": 63,
   "ou25": 59,
@@ -27343,10 +27346,10 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Fri 11 Dec 19:08",
-   "h": 3.6,
+   "source": "kickoff.co.uk match page (Bet365), Sat 12 Dec 11:23",
+   "h": 3.5,
    "d": 3.6,
-   "a": 2,
+   "a": 2.05,
    "bttsY": 1.5,
    "bttsN": 2.5,
    "o25": 1.62,
@@ -27365,13 +27368,13 @@
   "league": "Premier League",
   "fixture": "Arsenal vs Bournemouth",
   "kickoff": "2026-12-13T14:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
-   "h": 59,
+   "h": 60,
    "d": 24,
-   "a": 17
+   "a": 16
   },
   "btts": 52,
   "ou25": 53,
@@ -27390,8 +27393,8 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Fri 11 Dec 19:08",
-   "h": 1.62,
+   "source": "kickoff.co.uk match page (Bet365), Sat 12 Dec 11:23",
+   "h": 1.57,
    "d": 3.9,
    "a": 5.75,
    "bttsY": 1.8,
@@ -27412,16 +27415,16 @@
   "league": "Premier League",
   "fixture": "Brighton & Hove Albion vs Everton",
   "kickoff": "2026-12-13T14:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
-   "h": 55,
+   "h": 56,
    "d": 25,
-   "a": 20
+   "a": 19
   },
-  "btts": 56,
-  "ou25": 55,
+  "btts": 55,
+  "ou25": 57,
   "goalModel": {
    "h": 59.6,
    "d": 23.9,
@@ -27437,14 +27440,14 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Fri 11 Dec 19:08",
-   "h": 1.73,
-   "d": 3.8,
-   "a": 4.75,
-   "bttsY": 1.67,
-   "bttsN": 2.1,
-   "o25": 1.73,
-   "u25": 2.1
+   "source": "kickoff.co.uk match page (Bet365), Sat 12 Dec 11:23",
+   "h": 1.7,
+   "d": 3.9,
+   "a": 5,
+   "bttsY": 1.7,
+   "bttsN": 2.05,
+   "o25": 1.67,
+   "u25": 2.2
   },
   "inputs": {
    "gfH": 1.616,
@@ -27459,9 +27462,9 @@
   "league": "Premier League",
   "fixture": "Sunderland vs Nottingham Forest",
   "kickoff": "2026-12-13T14:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
    "h": 25,
    "d": 31,
@@ -27484,7 +27487,7 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Fri 11 Dec 19:08",
+   "source": "kickoff.co.uk match page (Bet365), Sat 12 Dec 11:23",
    "h": 3.8,
    "d": 3.1,
    "a": 2.15,
@@ -27506,16 +27509,16 @@
   "league": "Championship",
   "fixture": "Lincoln City vs Norwich City",
   "kickoff": "2026-12-13T14:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
    "h": 28,
-   "d": 25,
-   "a": 47
+   "d": 26,
+   "a": 46
   },
   "btts": 58,
-  "ou25": 55,
+  "ou25": 53,
   "goalModel": {
    "h": 31.6,
    "d": 26.5,
@@ -27531,14 +27534,14 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Fri 11 Dec 19:08",
-   "h": 3.4,
-   "d": 3.7,
-   "a": 2,
+   "source": "kickoff.co.uk match page (Bet365), Sat 12 Dec 11:23",
+   "h": 3.3,
+   "d": 3.6,
+   "a": 2.05,
    "bttsY": 1.62,
    "bttsN": 2.2,
-   "o25": 1.73,
-   "u25": 2.1
+   "o25": 1.8,
+   "u25": 2
   },
   "inputs": {
    "gfH": 1.184,
@@ -27553,9 +27556,9 @@
   "league": "Serie A",
   "fixture": "Inter Milan vs Torino",
   "kickoff": "2026-12-13T14:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
    "h": 76,
    "d": 15,
@@ -27578,7 +27581,7 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Fri 11 Dec 19:08",
+   "source": "kickoff.co.uk match page (Bet365), Sat 12 Dec 11:23",
    "h": 1.25,
    "d": 6.25,
    "a": 11,
@@ -27600,13 +27603,13 @@
   "league": "Bundesliga",
   "fixture": "Mainz 05 vs Freiburg",
   "kickoff": "2026-12-13T14:30:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
-   "h": 40,
+   "h": 39,
    "d": 27,
-   "a": 33
+   "a": 34
   },
   "btts": 59,
   "ou25": 55,
@@ -27625,10 +27628,10 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Fri 11 Dec 19:08",
-   "h": 2.35,
+   "source": "kickoff.co.uk match page (Bet365), Sat 12 Dec 11:23",
+   "h": 2.4,
    "d": 3.5,
-   "a": 2.9,
+   "a": 2.8,
    "bttsY": 1.57,
    "bttsN": 2.25,
    "o25": 1.73,
@@ -27647,9 +27650,9 @@
   "league": "Premier League",
   "fixture": "Coventry City vs Aston Villa",
   "kickoff": "2026-12-13T16:30:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
    "h": 25,
    "d": 26,
@@ -27672,7 +27675,7 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Fri 11 Dec 19:08",
+   "source": "kickoff.co.uk match page (Bet365), Sat 12 Dec 11:23",
    "h": 3.75,
    "d": 3.6,
    "a": 1.95,
@@ -27694,13 +27697,13 @@
   "league": "Bundesliga",
   "fixture": "Hoffenheim vs Bayern Munich",
   "kickoff": "2026-12-13T16:30:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
-   "h": 25,
-   "d": 23,
-   "a": 52
+   "h": 24,
+   "d": 22,
+   "a": 54
   },
   "btts": 71,
   "ou25": 72,
@@ -27719,10 +27722,10 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Fri 11 Dec 19:08",
-   "h": 3.8,
-   "d": 4,
-   "a": 1.8,
+   "source": "kickoff.co.uk match page (Bet365), Sat 12 Dec 11:23",
+   "h": 4,
+   "d": 4.2,
+   "a": 1.75,
    "bttsY": 1.33,
    "bttsN": 3.25,
    "o25": 1.33,
@@ -27741,15 +27744,15 @@
   "league": "Bundesliga",
   "fixture": "Werder Bremen vs Bayer 04 Leverkusen",
   "kickoff": "2026-12-13T18:30:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
    "h": 25,
-   "d": 22,
-   "a": 53
+   "d": 23,
+   "a": 52
   },
-  "btts": 69,
+  "btts": 66,
   "ou25": 68,
   "goalModel": {
    "h": 27.9,
@@ -27766,12 +27769,12 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Fri 11 Dec 19:08",
-   "h": 3.8,
+   "source": "kickoff.co.uk match page (Bet365), Sat 12 Dec 11:23",
+   "h": 3.75,
    "d": 4.2,
-   "a": 1.8,
-   "bttsY": 1.36,
-   "bttsN": 3,
+   "a": 1.83,
+   "bttsY": 1.4,
+   "bttsN": 2.75,
    "o25": 1.4,
    "u25": 3
   },
@@ -27788,9 +27791,9 @@
   "league": "Premier League",
   "fixture": "Crystal Palace vs Manchester United",
   "kickoff": "2026-12-13T19:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
    "h": 31,
    "d": 25,
@@ -27813,7 +27816,7 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Fri 11 Dec 19:08",
+   "source": "kickoff.co.uk match page (Bet365), Sat 12 Dec 11:23",
    "h": 3.1,
    "d": 3.8,
    "a": 2.15,
@@ -27835,15 +27838,15 @@
   "league": "Serie A",
   "fixture": "Napoli vs AC Milan",
   "kickoff": "2026-12-13T19:45:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
-   "h": 42,
+   "h": 41,
    "d": 28,
-   "a": 30
+   "a": 31
   },
-  "btts": 58,
+  "btts": 56,
   "ou25": 53,
   "goalModel": {
    "h": 43.9,
@@ -27860,12 +27863,12 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Fri 11 Dec 19:08",
-   "h": 2.25,
+   "source": "kickoff.co.uk match page (Bet365), Sat 12 Dec 11:23",
+   "h": 2.3,
    "d": 3.4,
-   "a": 3.2,
-   "bttsY": 1.62,
-   "bttsN": 2.2,
+   "a": 3.1,
+   "bttsY": 1.67,
+   "bttsN": 2.1,
    "o25": 1.8,
    "u25": 2
   },
@@ -27882,9 +27885,9 @@
   "league": "Ligue 1",
   "fixture": "Lyon vs Marseille",
   "kickoff": "2026-12-13T19:45:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
    "h": null,
    "d": null,
@@ -27920,13 +27923,13 @@
   "league": "Premier League",
   "fixture": "Hull City vs Tottenham Hotspur",
   "kickoff": "2026-12-14T20:00:00+00:00",
-  "loggedAt": "2026-12-11T19:10:02.783Z",
+  "loggedAt": "2026-12-12T11:25:24.553Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-11-weekly@Fri 11 Dec 19:08 build 2026-12-11T19:10",
+  "seedVersion": "2026-12-11-weekly@Sat 12 Dec 11:23 build 2026-12-12T11:25",
   "market": {
-   "h": 20,
+   "h": 21,
    "d": 26,
-   "a": 54
+   "a": 53
   },
   "btts": 52,
   "ou25": 50,
@@ -27945,9 +27948,9 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Fri 11 Dec 19:08",
-   "h": 4.75,
-   "d": 3.7,
+   "source": "kickoff.co.uk match page (Bet365), Sat 12 Dec 11:23",
+   "h": 4.5,
+   "d": 3.6,
    "a": 1.8,
    "bttsY": 1.8,
    "bttsN": 1.95,
