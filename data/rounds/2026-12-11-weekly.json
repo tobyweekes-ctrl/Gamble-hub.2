@@ -1,6 +1,6 @@
 {
  "seedVersion": "2026-12-11-weekly",
- "dataUpdated": "Sun 13 Dec 13:08",
+ "dataUpdated": "Sun 13 Dec 15:23",
  "notes": [
   "Fri 11 Dec 08:50 to Fri 18 Dec 08:50. Premier League, Championship and Champions League in full; Bundesliga, Serie A and Ligue 1 games with a top-4 side.",
   "Fixtures and tables: BBC Sport. Prices: Bet365 via kickoff.co.uk match pages. Predictions: our own model (tools/model/).",
@@ -21737,7 +21737,7 @@
    },
    "lineups": {
     "source": "ESPN",
-    "at": "2026-12-13T13:08:03.825Z",
+    "at": "2026-12-13T15:23:45.287Z",
     "home": {
      "team": "Arsenal",
      "formation": "4-2-3-1",
@@ -23480,22 +23480,22 @@
    },
    "lineups": {
     "source": "ESPN",
-    "at": "2026-12-13T13:08:03.825Z",
+    "at": "2026-12-13T15:23:45.287Z",
     "home": {
      "team": "Brighton & Hove Albion",
      "formation": "4-2-3-1",
      "xi": [
       "Bart Verbruggen",
-      "Ferdi Kadioglu",
       "Pascal Struijk",
-      "Olivier Boscagli",
       "Luka Vuskovic",
-      "Maxim De Cuyper",
-      "Diego Gómez",
-      "Mats Wieffer",
-      "Pascal Gross",
+      "Olivier Boscagli",
+      "Ferdi Kadioglu",
       "Jack Hinshelwood",
-      "Charalambos Kostoulas"
+      "Pascal Gross",
+      "Mats Wieffer",
+      "Charalambos Kostoulas",
+      "Maxim De Cuyper",
+      "Diego Gómez"
      ],
      "missing": [
       {
@@ -23518,54 +23518,54 @@
        "pos": "G"
       },
       {
-       "id": "238318",
-       "name": "Ferdi Kadioglu",
-       "pos": "D"
-      },
-      {
        "id": "246771",
        "name": "Pascal Struijk",
-       "pos": "D"
-      },
-      {
-       "id": "216017",
-       "name": "Olivier Boscagli",
-       "pos": "D"
+       "pos": "CD-L"
       },
       {
        "id": "364962",
        "name": "Luka Vuskovic",
-       "pos": "D"
+       "pos": "CD-R"
       },
       {
-       "id": "301327",
-       "name": "Maxim De Cuyper",
-       "pos": "M"
+       "id": "216017",
+       "name": "Olivier Boscagli",
+       "pos": "LB"
       },
       {
-       "id": "192278",
-       "name": "Diego Gómez",
-       "pos": "M"
-      },
-      {
-       "id": "282186",
-       "name": "Mats Wieffer",
-       "pos": "M"
-      },
-      {
-       "id": "132659",
-       "name": "Pascal Gross",
-       "pos": "M"
+       "id": "238318",
+       "name": "Ferdi Kadioglu",
+       "pos": "RB"
       },
       {
        "id": "328011",
        "name": "Jack Hinshelwood",
-       "pos": "M"
+       "pos": "AM"
+      },
+      {
+       "id": "132659",
+       "name": "Pascal Gross",
+       "pos": "LM"
+      },
+      {
+       "id": "282186",
+       "name": "Mats Wieffer",
+       "pos": "RM"
       },
       {
        "id": "387655",
        "name": "Charalambos Kostoulas",
        "pos": "F"
+      },
+      {
+       "id": "301327",
+       "name": "Maxim De Cuyper",
+       "pos": "AM-L"
+      },
+      {
+       "id": "192278",
+       "name": "Diego Gómez",
+       "pos": "AM-R"
       }
      ],
      "bench": [
@@ -23629,8 +23629,8 @@
       ],
       "in": [
        "Boscagli",
-       "Wieffer",
        "Hinshelwood",
+       "Wieffer",
        "Kostoulas"
       ]
      }
@@ -23641,15 +23641,15 @@
      "xi": [
       "Jordan Pickford",
       "Jarrad Branthwaite",
+      "James Tarkowski",
       "Vitaliy Mykolenko",
       "Merlin Röhl",
-      "James Tarkowski",
-      "Hayden Hackney",
-      "James Garner",
-      "Jack Grealish",
       "Kiernan Dewsbury-Hall",
-      "Tyler Dibling",
-      "Thierno Barry"
+      "James Garner",
+      "Hayden Hackney",
+      "Thierno Barry",
+      "Jack Grealish",
+      "Tyler Dibling"
      ],
      "missing": [
       {
@@ -23670,52 +23670,52 @@
       {
        "id": "286965",
        "name": "Jarrad Branthwaite",
-       "pos": "D"
-      },
-      {
-       "id": "262594",
-       "name": "Vitaliy Mykolenko",
-       "pos": "D"
-      },
-      {
-       "id": "311963",
-       "name": "Merlin Röhl",
-       "pos": "D"
+       "pos": "CD-L"
       },
       {
        "id": "155226",
        "name": "James Tarkowski",
-       "pos": "D"
+       "pos": "CD-R"
       },
       {
-       "id": "282978",
-       "name": "Hayden Hackney",
-       "pos": "M"
+       "id": "262594",
+       "name": "Vitaliy Mykolenko",
+       "pos": "LB"
       },
       {
-       "id": "276220",
-       "name": "James Garner",
-       "pos": "M"
-      },
-      {
-       "id": "172850",
-       "name": "Jack Grealish",
-       "pos": "M"
+       "id": "311963",
+       "name": "Merlin Röhl",
+       "pos": "RB"
       },
       {
        "id": "252389",
        "name": "Kiernan Dewsbury-Hall",
-       "pos": "M"
+       "pos": "AM"
       },
       {
-       "id": "340640",
-       "name": "Tyler Dibling",
-       "pos": "M"
+       "id": "276220",
+       "name": "James Garner",
+       "pos": "LM"
+      },
+      {
+       "id": "282978",
+       "name": "Hayden Hackney",
+       "pos": "RM"
       },
       {
        "id": "301166",
        "name": "Thierno Barry",
        "pos": "F"
+      },
+      {
+       "id": "172850",
+       "name": "Jack Grealish",
+       "pos": "AM-L"
+      },
+      {
+       "id": "340640",
+       "name": "Tyler Dibling",
+       "pos": "AM-R"
       }
      ],
      "bench": [
@@ -25140,22 +25140,22 @@
    },
    "lineups": {
     "source": "ESPN",
-    "at": "2026-12-13T13:08:03.825Z",
+    "at": "2026-12-13T15:23:45.287Z",
     "home": {
      "team": "Sunderland",
-     "formation": "4-2-3-1",
+     "formation": "3-4-2-1",
      "xi": [
       "Robin Roefs",
-      "Luke O'Nien",
       "Kevin Danso",
-      "Reinildo Mandava",
+      "Luke O'Nien",
       "Nordi Mukiele",
-      "Nilson Angulo",
       "Chris Rigg",
       "Jules Ahoka",
+      "Reinildo Mandava",
+      "Trai Hume",
       "Wilson Isidor",
       "Chemsdine Talbi",
-      "Trai Hume"
+      "Nilson Angulo"
      ],
      "missing": [
       {
@@ -25178,38 +25178,38 @@
        "pos": "G"
       },
       {
+       "id": "250543",
+       "name": "Kevin Danso",
+       "pos": "CD"
+      },
+      {
        "id": "191574",
        "name": "Luke O'Nien",
        "pos": "CD-L"
       },
       {
-       "id": "250543",
-       "name": "Kevin Danso",
-       "pos": "CD-R"
-      },
-      {
-       "id": "230081",
-       "name": "Reinildo Mandava",
-       "pos": "LB"
-      },
-      {
        "id": "214188",
        "name": "Nordi Mukiele",
-       "pos": "RB"
-      },
-      {
-       "id": "318090",
-       "name": "Nilson Angulo",
-       "pos": "AM"
+       "pos": "CD-R"
       },
       {
        "id": "356295",
        "name": "Chris Rigg",
-       "pos": "LM"
+       "pos": "CM-L"
       },
       {
        "id": "410687",
        "name": "Jules Ahoka",
+       "pos": "CM-R"
+      },
+      {
+       "id": "230081",
+       "name": "Reinildo Mandava",
+       "pos": "LM"
+      },
+      {
+       "id": "290207",
+       "name": "Trai Hume",
        "pos": "RM"
       },
       {
@@ -25220,12 +25220,12 @@
       {
        "id": "360062",
        "name": "Chemsdine Talbi",
-       "pos": "AM-L"
+       "pos": "CF-L"
       },
       {
-       "id": "290207",
-       "name": "Trai Hume",
-       "pos": "AM-R"
+       "id": "318090",
+       "name": "Nilson Angulo",
+       "pos": "CF-R"
       }
      ],
      "bench": [
@@ -25856,239 +25856,303 @@
      }
     ]
    },
-   "probableXI": {
-    "source": "ESPN, most-started players in the last 8 matches",
-    "at": "2026-12-13T13:08:03.825Z",
-    "home": [
-     {
-      "id": "279794",
-      "name": "George Wickens",
-      "pos": "G",
-      "started": "8/8"
-     },
-     {
-      "id": "324580",
-      "name": "Ayodeji Elerewe",
-      "pos": "CD-R",
-      "started": "8/8"
-     },
-     {
-      "id": "154794",
-      "name": "Sonny Bradley",
-      "pos": "CD-L",
-      "started": "7/8"
-     },
-     {
-      "id": "157747",
-      "name": "Adam Reach",
-      "pos": "LB",
-      "started": "7/8"
-     },
-     {
-      "id": "342108",
-      "name": "Andrei Coubis",
-      "pos": "LM",
-      "started": "7/8"
-     },
-     {
-      "id": "263120",
-      "name": "Ben House",
-      "pos": "AM",
-      "started": "7/8"
-     },
-     {
-      "id": "376823",
-      "name": "Ivan Varfolomeev",
-      "pos": "RM",
-      "started": "5/8"
-     },
-     {
-      "id": "366990",
-      "name": "Yunus Konak",
-      "pos": "CM-L",
-      "started": "5/8"
-     },
-     {
-      "id": "386347",
-      "name": "Mikkel Ladefoged",
-      "pos": "CF-R",
-      "started": "5/8"
-     },
-     {
-      "id": "245522",
-      "name": "Recco Hackett-Fairchild",
-      "pos": "AM-R",
-      "started": "5/8"
-     },
-     {
-      "id": "296613",
-      "name": "Daniel Oyegoke",
-      "pos": "RB",
-      "started": "5/8"
+   "lineups": {
+    "source": "ESPN",
+    "at": "2026-12-13T15:23:45.287Z",
+    "home": {
+     "team": "Lincoln City",
+     "formation": "3-4-2-1",
+     "xi": [
+      "George Wickens",
+      "Sonny Bradley",
+      "Andrei Coubis",
+      "Thomas Hamer",
+      "Tom Bayliss",
+      "Ivan Varfolomeev",
+      "Adam Reach",
+      "Daniel Oyegoke",
+      "Freddie Draper",
+      "Ben House",
+      "Recco Hackett-Fairchild"
+     ],
+     "missing": [
+      {
+       "name": "Ayodeji Elerewe",
+       "started": "8/8"
+      },
+      {
+       "name": "Yunus Konak",
+       "started": "5/8"
+      },
+      {
+       "name": "Mikkel Ladefoged",
+       "started": "5/8"
+      }
+     ],
+     "starters": [
+      {
+       "id": "279794",
+       "name": "George Wickens",
+       "pos": "G"
+      },
+      {
+       "id": "154794",
+       "name": "Sonny Bradley",
+       "pos": "CD"
+      },
+      {
+       "id": "342108",
+       "name": "Andrei Coubis",
+       "pos": "CD-L"
+      },
+      {
+       "id": "263103",
+       "name": "Thomas Hamer",
+       "pos": "CD-R"
+      },
+      {
+       "id": "260816",
+       "name": "Tom Bayliss",
+       "pos": "CM-L"
+      },
+      {
+       "id": "376823",
+       "name": "Ivan Varfolomeev",
+       "pos": "CM-R"
+      },
+      {
+       "id": "157747",
+       "name": "Adam Reach",
+       "pos": "LM"
+      },
+      {
+       "id": "296613",
+       "name": "Daniel Oyegoke",
+       "pos": "RM"
+      },
+      {
+       "id": "312600",
+       "name": "Freddie Draper",
+       "pos": "F"
+      },
+      {
+       "id": "263120",
+       "name": "Ben House",
+       "pos": "CF-L"
+      },
+      {
+       "id": "245522",
+       "name": "Recco Hackett-Fairchild",
+       "pos": "CF-R"
+      }
+     ],
+     "bench": [
+      {
+       "id": "366990",
+       "name": "Yunus Konak",
+       "pos": "SUB"
+      },
+      {
+       "id": "294382",
+       "name": "Dom Jefferies",
+       "pos": "SUB"
+      },
+      {
+       "id": "241429",
+       "name": "Joe Gauci",
+       "pos": "SUB"
+      },
+      {
+       "id": "238192",
+       "name": "Chiedozie Ogbene",
+       "pos": "SUB"
+      },
+      {
+       "id": "386347",
+       "name": "Mikkel Ladefoged",
+       "pos": "SUB"
+      },
+      {
+       "id": "312940",
+       "name": "Robert Street",
+       "pos": "SUB"
+      },
+      {
+       "id": "306847",
+       "name": "Ryley Towler",
+       "pos": "SUB"
+      },
+      {
+       "id": "385406",
+       "name": "Joshua Honohan",
+       "pos": "SUB"
+      },
+      {
+       "id": "191425",
+       "name": "Callum Elder",
+       "pos": "SUB"
+      }
+     ],
+     "reg": 0.826,
+     "att": 1,
+     "backupKeeper": false,
+     "history": 8,
+     "changes": {
+      "n": 2,
+      "out": [
+       "Elerewe",
+       "Jefferies"
+      ],
+      "in": [
+       "Hamer",
+       "Bayliss"
+      ]
      }
-    ],
-    "away": [
-     {
-      "id": "259837",
-      "name": "Daniel Grimshaw",
-      "pos": "G",
-      "started": "8/8"
-     },
-     {
-      "id": "267458",
-      "name": "Paris Maghoma",
-      "pos": "AM",
-      "started": "8/8"
-     },
-     {
-      "id": "304073",
-      "name": "Mathias Kvistgaarden",
-      "pos": "F",
-      "started": "8/8"
-     },
-     {
-      "id": "286947",
-      "name": "Anthony Musaba",
-      "pos": "AM-L",
-      "started": "8/8"
-     },
-     {
-      "id": "328008",
-      "name": "Ruairi McConville",
-      "pos": "CD-R",
-      "started": "7/8"
-     },
-     {
-      "id": "350353",
-      "name": "Andre Brooks",
-      "pos": "AM-R",
-      "started": "7/8"
-     },
-     {
-      "id": "246922",
-      "name": "Harry Darling",
-      "pos": "CD-R",
-      "started": "7/8"
-     },
-     {
-      "id": "206219",
-      "name": "Jack Stacey",
-      "pos": "RB",
-      "started": "6/8"
-     },
-     {
-      "id": "236119",
-      "name": "Sam Field",
-      "pos": "LM",
-      "started": "6/8"
-     },
-     {
-      "id": "365340",
-      "name": "Jacob Wright",
-      "pos": "LM",
-      "started": "6/8"
-     },
-     {
-      "id": "292004",
-      "name": "Benjamin Chrisene",
-      "pos": "LB",
-      "started": "5/8"
+    },
+    "away": {
+     "team": "Norwich City",
+     "formation": "4-2-3-1",
+     "xi": [
+      "Daniel Grimshaw",
+      "José Córdoba",
+      "Harry Darling",
+      "Benjamin Chrisene",
+      "Jack Stacey",
+      "Jacob Wright",
+      "Sam Field",
+      "Kenny McLean",
+      "Mathias Kvistgaarden",
+      "Anthony Musaba",
+      "Andre Brooks"
+     ],
+     "missing": [
+      {
+       "name": "Paris Maghoma",
+       "started": "8/8"
+      },
+      {
+       "name": "Ruairi McConville",
+       "started": "7/8"
+      }
+     ],
+     "starters": [
+      {
+       "id": "259837",
+       "name": "Daniel Grimshaw",
+       "pos": "G"
+      },
+      {
+       "id": "286667",
+       "name": "José Córdoba",
+       "pos": "CD-L"
+      },
+      {
+       "id": "246922",
+       "name": "Harry Darling",
+       "pos": "CD-R"
+      },
+      {
+       "id": "292004",
+       "name": "Benjamin Chrisene",
+       "pos": "LB"
+      },
+      {
+       "id": "206219",
+       "name": "Jack Stacey",
+       "pos": "RB"
+      },
+      {
+       "id": "365340",
+       "name": "Jacob Wright",
+       "pos": "AM"
+      },
+      {
+       "id": "236119",
+       "name": "Sam Field",
+       "pos": "LM"
+      },
+      {
+       "id": "141870",
+       "name": "Kenny McLean",
+       "pos": "RM"
+      },
+      {
+       "id": "304073",
+       "name": "Mathias Kvistgaarden",
+       "pos": "F"
+      },
+      {
+       "id": "286947",
+       "name": "Anthony Musaba",
+       "pos": "AM-L"
+      },
+      {
+       "id": "350353",
+       "name": "Andre Brooks",
+       "pos": "AM-R"
+      }
+     ],
+     "bench": [
+      {
+       "id": "324586",
+       "name": "Jovon Makama",
+       "pos": "SUB"
+      },
+      {
+       "id": "296511",
+       "name": "Darlin Yongwa",
+       "pos": "SUB"
+      },
+      {
+       "id": "369980",
+       "name": "Ante Crnac",
+       "pos": "SUB"
+      },
+      {
+       "id": "346906",
+       "name": "Kellen Fisher",
+       "pos": "SUB"
+      },
+      {
+       "id": "306605",
+       "name": "Mirko Topic",
+       "pos": "SUB"
+      },
+      {
+       "id": "302944",
+       "name": "Anis Slimane",
+       "pos": "SUB"
+      },
+      {
+       "id": "383090",
+       "name": "Bruno Alves",
+       "pos": "SUB"
+      },
+      {
+       "id": "257938",
+       "name": "Vladan Kovacevic",
+       "pos": "SUB"
+      },
+      {
+       "id": "267458",
+       "name": "Paris Maghoma",
+       "pos": "SUB"
+      }
+     ],
+     "reg": 0.882,
+     "att": 0.917,
+     "backupKeeper": false,
+     "history": 8,
+     "changes": {
+      "n": 1,
+      "out": [
+       "Maghoma"
+      ],
+      "in": [
+       "Field"
+      ]
      }
-    ],
-    "homeExtra": [
-     {
-      "id": "294382",
-      "name": "Dom Jefferies",
-      "pos": "AM-L",
-      "started": "3/8"
-     },
-     {
-      "id": "312600",
-      "name": "Freddie Draper",
-      "pos": "F",
-      "started": "3/8"
-     },
-     {
-      "id": "238192",
-      "name": "Chiedozie Ogbene",
-      "pos": "LM",
-      "started": "3/8"
-     },
-     {
-      "id": "260816",
-      "name": "Tom Bayliss",
-      "pos": "LM",
-      "started": "2/8"
-     },
-     {
-      "id": "191425",
-      "name": "Callum Elder",
-      "pos": "LB",
-      "started": "2/8"
-     },
-     {
-      "id": "312940",
-      "name": "Robert Street",
-      "pos": "CF-R",
-      "started": "2/8"
-     },
-     {
-      "id": "177166",
-      "name": "Conor McGrandles",
-      "pos": "CM-R",
-      "started": "1/8"
-     },
-     {
-      "id": "368547",
-      "name": "Ethan Wheatley",
-      "pos": "AM-R",
-      "started": "1/8"
-     },
-     {
-      "id": "263103",
-      "name": "Thomas Hamer",
-      "pos": "CD-R",
-      "started": "1/8"
-     },
-     {
-      "id": "306847",
-      "name": "Ryley Towler",
-      "pos": "LB",
-      "started": "1/8"
-     }
-    ],
-    "awayExtra": [
-     {
-      "id": "141870",
-      "name": "Kenny McLean",
-      "pos": "RM",
-      "started": "4/8"
-     },
-     {
-      "id": "296511",
-      "name": "Darlin Yongwa",
-      "pos": "LB",
-      "started": "3/8"
-     },
-     {
-      "id": "286667",
-      "name": "José Córdoba",
-      "pos": "CD-L",
-      "started": "2/8"
-     },
-     {
-      "id": "346906",
-      "name": "Kellen Fisher",
-      "pos": "RB",
-      "started": "2/8"
-     },
-     {
-      "id": "369980",
-      "name": "Ante Crnac",
-      "pos": "AM-R",
-      "started": "1/8"
-     }
-    ]
+    }
    }
   },
   {
@@ -28425,221 +28489,301 @@
      }
     ]
    },
-   "probableXI": {
-    "source": "ESPN, most-started players in the last 8 matches",
-    "at": "2026-12-13T13:08:03.825Z",
-    "home": [
-     {
-      "id": "210818",
-      "name": "Nadiem Amiri",
-      "pos": "CM-L",
-      "started": "8/8"
-     },
-     {
-      "id": "357030",
-      "name": "Kaishu Sano",
-      "pos": "SW",
-      "started": "8/8"
-     },
-     {
-      "id": "241297",
-      "name": "Anthony Caci",
-      "pos": "LM",
-      "started": "8/8"
-     },
-     {
-      "id": "375371",
-      "name": "Kacper Potulski",
-      "pos": "CD-L",
-      "started": "7/8"
-     },
-     {
-      "id": "238906",
-      "name": "Stefan Posch",
-      "pos": "CD-L",
-      "started": "7/8"
-     },
-     {
-      "id": "195027",
-      "name": "Sheraldo Becker",
-      "pos": "CF-R",
-      "started": "7/8"
-     },
-     {
-      "id": "234376",
-      "name": "Phillip Tietz",
-      "pos": "CF-L",
-      "started": "6/8"
-     },
-     {
-      "id": "154603",
-      "name": "Danny da Costa",
-      "pos": "CD-R",
-      "started": "6/8"
-     },
-     {
-      "id": "239574",
-      "name": "Phillipp Mwene",
-      "pos": "LM",
-      "started": "5/8"
-     },
-     {
-      "id": "206114",
-      "name": "Robin Zentner",
-      "pos": "G",
-      "started": "5/8"
-     },
-     {
-      "id": "399746",
-      "name": "Fabio Gruber",
-      "pos": "CD",
-      "started": "4/8"
+   "lineups": {
+    "source": "ESPN",
+    "at": "2026-12-13T15:23:45.287Z",
+    "home": {
+     "team": "Mainz",
+     "formation": "3-5-2",
+     "xi": [
+      "Robin Zentner",
+      "Fabio Gruber",
+      "Stefan Posch",
+      "Danny da Costa",
+      "Nadiem Amiri",
+      "Eric Martel",
+      "Kaishu Sano",
+      "Anthony Caci",
+      "Silvan Widmer",
+      "Phillip Tietz",
+      "Ransford-Yeboah Königsdörffer"
+     ],
+     "missing": [
+      {
+       "name": "Kacper Potulski",
+       "started": "7/8"
+      },
+      {
+       "name": "Sheraldo Becker",
+       "started": "7/8"
+      },
+      {
+       "name": "Phillipp Mwene",
+       "started": "5/8"
+      }
+     ],
+     "starters": [
+      {
+       "id": "206114",
+       "name": "Robin Zentner",
+       "pos": "G"
+      },
+      {
+       "id": "399746",
+       "name": "Fabio Gruber",
+       "pos": "CD"
+      },
+      {
+       "id": "238906",
+       "name": "Stefan Posch",
+       "pos": "CD-L"
+      },
+      {
+       "id": "154603",
+       "name": "Danny da Costa",
+       "pos": "CD-R"
+      },
+      {
+       "id": "210818",
+       "name": "Nadiem Amiri",
+       "pos": "CM-L"
+      },
+      {
+       "id": "290398",
+       "name": "Eric Martel",
+       "pos": "CM-R"
+      },
+      {
+       "id": "357030",
+       "name": "Kaishu Sano",
+       "pos": "AM"
+      },
+      {
+       "id": "241297",
+       "name": "Anthony Caci",
+       "pos": "LM"
+      },
+      {
+       "id": "175905",
+       "name": "Silvan Widmer",
+       "pos": "RM"
+      },
+      {
+       "id": "234376",
+       "name": "Phillip Tietz",
+       "pos": "CF-L"
+      },
+      {
+       "id": "300961",
+       "name": "Ransford-Yeboah Königsdörffer",
+       "pos": "CF-R"
+      }
+     ],
+     "bench": [
+      {
+       "id": "172997",
+       "name": "Dominik Kohr",
+       "pos": "SUB"
+      },
+      {
+       "id": "134103",
+       "name": "Lee Jae-Sung",
+       "pos": "SUB"
+      },
+      {
+       "id": "156416",
+       "name": "Alexander Schwolow",
+       "pos": "SUB"
+      },
+      {
+       "id": "307282",
+       "name": "Paul Nebel",
+       "pos": "SUB"
+      },
+      {
+       "id": "239574",
+       "name": "Phillipp Mwene",
+       "pos": "SUB"
+      },
+      {
+       "id": "307515",
+       "name": "Benedict Hollerbach",
+       "pos": "SUB"
+      },
+      {
+       "id": "267798",
+       "name": "Lennard Maloney",
+       "pos": "SUB"
+      },
+      {
+       "id": "195027",
+       "name": "Sheraldo Becker",
+       "pos": "SUB"
+      },
+      {
+       "id": "144620",
+       "name": "Stefan Bell",
+       "pos": "SUB"
+      }
+     ],
+     "reg": 0.859,
+     "att": 0.941,
+     "backupKeeper": false,
+     "history": 8,
+     "changes": {
+      "n": 0,
+      "out": [],
+      "in": []
      }
-    ],
-    "away": [
-     {
-      "id": "338852",
-      "name": "Mio Backhaus",
-      "pos": "G",
-      "started": "8/8"
-     },
-     {
-      "id": "219316",
-      "name": "Philipp Lienhart",
-      "pos": "CD-L",
-      "started": "8/8"
-     },
-     {
-      "id": "170209",
-      "name": "Matthias Ginter",
-      "pos": "CD-R",
-      "started": "8/8"
-     },
-     {
-      "id": "214203",
-      "name": "Maximilian Eggestein",
-      "pos": "RM",
-      "started": "8/8"
-     },
-     {
-      "id": "367558",
-      "name": "Jordy Makengo",
-      "pos": "LB",
-      "started": "7/8"
-     },
-     {
-      "id": "364596",
-      "name": "Philipp Treu",
-      "pos": "RB",
-      "started": "7/8"
-     },
-     {
-      "id": "337079",
-      "name": "Yannick Engelhardt",
-      "pos": "LM",
-      "started": "7/8"
-     },
-     {
-      "id": "346619",
-      "name": "Derry Scherhant",
-      "pos": "AM-L",
-      "started": "7/8"
-     },
-     {
-      "id": "231190",
-      "name": "Niklas Beste",
-      "pos": "AM-R",
-      "started": "7/8"
-     },
-     {
-      "id": "303031",
-      "name": "Yuito Suzuki",
-      "pos": "AM",
-      "started": "6/8"
-     },
-     {
-      "id": "310883",
-      "name": "Igor Matanovic",
-      "pos": "F",
-      "started": "6/8"
+    },
+    "away": {
+     "team": "SC Freiburg",
+     "formation": "4-2-3-1",
+     "xi": [
+      "Mio Backhaus",
+      "Philipp Lienhart",
+      "Matthias Ginter",
+      "Philipp Treu",
+      "Lukas Kübler",
+      "Yuito Suzuki",
+      "Yannick Engelhardt",
+      "Maximilian Eggestein",
+      "Igor Matanovic",
+      "Lucas Höler",
+      "Niklas Beste"
+     ],
+     "missing": [
+      {
+       "name": "Jordy Makengo",
+       "started": "7/8"
+      },
+      {
+       "name": "Derry Scherhant",
+       "started": "7/8"
+      }
+     ],
+     "starters": [
+      {
+       "id": "338852",
+       "name": "Mio Backhaus",
+       "pos": "G"
+      },
+      {
+       "id": "219316",
+       "name": "Philipp Lienhart",
+       "pos": "CD-L"
+      },
+      {
+       "id": "170209",
+       "name": "Matthias Ginter",
+       "pos": "CD-R"
+      },
+      {
+       "id": "364596",
+       "name": "Philipp Treu",
+       "pos": "LB"
+      },
+      {
+       "id": "171701",
+       "name": "Lukas Kübler",
+       "pos": "RB"
+      },
+      {
+       "id": "303031",
+       "name": "Yuito Suzuki",
+       "pos": "AM"
+      },
+      {
+       "id": "337079",
+       "name": "Yannick Engelhardt",
+       "pos": "LM"
+      },
+      {
+       "id": "214203",
+       "name": "Maximilian Eggestein",
+       "pos": "RM"
+      },
+      {
+       "id": "310883",
+       "name": "Igor Matanovic",
+       "pos": "F"
+      },
+      {
+       "id": "238525",
+       "name": "Lucas Höler",
+       "pos": "AM-L"
+      },
+      {
+       "id": "231190",
+       "name": "Niklas Beste",
+       "pos": "AM-R"
+      }
+     ],
+     "bench": [
+      {
+       "id": "387472",
+       "name": "Berkay Yilmaz",
+       "pos": "SUB"
+      },
+      {
+       "id": "367558",
+       "name": "Jordy Makengo",
+       "pos": "SUB"
+      },
+      {
+       "id": "367557",
+       "name": "Max Rosenfelder",
+       "pos": "SUB"
+      },
+      {
+       "id": "179571",
+       "name": "Vincenzo Grifo",
+       "pos": "SUB"
+      },
+      {
+       "id": "346208",
+       "name": "Keisuke Goto",
+       "pos": "SUB"
+      },
+      {
+       "id": "122292",
+       "name": "Florian Müller",
+       "pos": "SUB"
+      },
+      {
+       "id": "174618",
+       "name": "Christian Günter",
+       "pos": "SUB"
+      },
+      {
+       "id": "390031",
+       "name": "Cyriaque Irié",
+       "pos": "SUB"
+      },
+      {
+       "id": "347980",
+       "name": "Rihito Yamamoto",
+       "pos": "SUB"
+      }
+     ],
+     "reg": 0.886,
+     "att": 0.852,
+     "backupKeeper": false,
+     "history": 8,
+     "changes": {
+      "n": 3,
+      "out": [
+       "Makengo",
+       "Grifo",
+       "Irié"
+      ],
+      "in": [
+       "Kübler",
+       "Höler",
+       "Beste"
+      ]
      }
-    ],
-    "homeExtra": [
-     {
-      "id": "156416",
-      "name": "Alexander Schwolow",
-      "pos": "G",
-      "started": "3/8"
-     },
-     {
-      "id": "290398",
-      "name": "Eric Martel",
-      "pos": "CM-R",
-      "started": "3/8"
-     },
-     {
-      "id": "134103",
-      "name": "Lee Jae-Sung",
-      "pos": "CM-L",
-      "started": "3/8"
-     },
-     {
-      "id": "175905",
-      "name": "Silvan Widmer",
-      "pos": "RM",
-      "started": "3/8"
-     },
-     {
-      "id": "300961",
-      "name": "Ransford-Yeboah Königsdörffer",
-      "pos": "CF-R",
-      "started": "3/8"
-     },
-     {
-      "id": "307282",
-      "name": "Paul Nebel",
-      "pos": "CM-R",
-      "started": "2/8"
-     }
-    ],
-    "awayExtra": [
-     {
-      "id": "238525",
-      "name": "Lucas Höler",
-      "pos": "AM",
-      "started": "3/8"
-     },
-     {
-      "id": "171701",
-      "name": "Lukas Kübler",
-      "pos": "RB",
-      "started": "2/8"
-     },
-     {
-      "id": "346208",
-      "name": "Keisuke Goto",
-      "pos": "AM",
-      "started": "1/8"
-     },
-     {
-      "id": "291203",
-      "name": "Patrick Osterhage",
-      "pos": "LM",
-      "started": "1/8"
-     },
-     {
-      "id": "179571",
-      "name": "Vincenzo Grifo",
-      "pos": "AM-L",
-      "started": "1/8"
-     },
-     {
-      "id": "390031",
-      "name": "Cyriaque Irié",
-      "pos": "AM-R",
-      "started": "1/8"
-     }
-    ]
+    }
    }
   },
   {
@@ -28649,31 +28793,31 @@
    "kickoff": "2026-12-13T16:30:00+00:00",
    "odds1x2": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 13:08",
-     "h": 3.9,
+     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 15:23",
+     "h": 3.8,
      "d": 3.6,
-     "a": 1.9
+     "a": 1.95
     }
    ],
    "oddsBtts": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 13:08",
-     "yes": 1.53,
-     "no": 2.38
+     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 15:23",
+     "yes": 1.57,
+     "no": 2.25
     }
    ],
    "oddsOu25": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 13:08",
-     "over": 1.62,
-     "under": 2.3
+     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 15:23",
+     "over": 1.67,
+     "under": 2.2
     }
    ],
    "kickoffUrl": "https://www.kickoff.co.uk/english-premier-league-predictions-stats-odds/coventry-vs-aston-villa/",
    "form": "Fixture and kick-off from BBC Sport, date matched on kickoff.co.uk. Prices are a single source (Bet365).",
    "props": {
     "source": "Unibet (Kambi feed)",
-    "at": "2026-12-13T13:09:02.230Z",
+    "at": "2026-12-13T15:24:29.240Z",
     "eventId": 1028072825,
     "homeName": "Coventry City",
     "awayName": "Aston Villa",
@@ -30296,7 +30440,7 @@
    },
    "probableXI": {
     "source": "ESPN, most-started players in the last 8 matches",
-    "at": "2026-12-13T13:08:03.825Z",
+    "at": "2026-12-13T15:23:45.287Z",
     "home": [
      {
       "id": "307069",
@@ -30518,7 +30662,7 @@
    "kickoff": "2026-12-13T16:30:00+00:00",
    "odds1x2": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 13:08",
+     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 15:23",
      "h": 3.4,
      "d": 4.2,
      "a": 1.91
@@ -30526,23 +30670,23 @@
    ],
    "oddsBtts": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 13:08",
-     "yes": 1.3,
-     "no": 3.4
+     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 15:23",
+     "yes": 1.29,
+     "no": 3.5
     }
    ],
    "oddsOu25": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 13:08",
-     "over": 1.29,
-     "under": 3.75
+     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 15:23",
+     "over": 1.3,
+     "under": 3.5
     }
    ],
    "kickoffUrl": "https://www.kickoff.co.uk/german-bundesliga-predictions-stats-odds/hoffenheim-vs-bayern-munich/",
    "form": "Included because Bayern Munich is in the Bundesliga top 4. Fixture and kick-off from ESPN (single source: BBC does not list it), date matched on kickoff.co.uk. Prices are a single source (Bet365).",
    "props": {
     "source": "Unibet (Kambi feed)",
-    "at": "2026-12-13T13:09:02.230Z",
+    "at": "2026-12-13T15:24:29.240Z",
     "eventId": 1028230636,
     "homeName": "TSG Hoffenheim",
     "awayName": "Bayern Munich",
@@ -30551,19 +30695,19 @@
       "name": "Wouter Burger",
       "mk": "sh",
       "k": 1,
-      "odds": 1.4
+      "odds": 1.42
      },
      {
       "name": "Tom Bischof",
       "mk": "sh",
       "k": 2,
-      "odds": 1.75
+      "odds": 1.7
      },
      {
       "name": "Tom Bischof",
       "mk": "sh",
       "k": 3,
-      "odds": 2.9
+      "odds": 2.8
      },
      {
       "name": "Patrick Wimmer",
@@ -30581,7 +30725,7 @@
       "name": "Nathaniel Brown",
       "mk": "sh",
       "k": 1,
-      "odds": 1.18
+      "odds": 1.17
      },
      {
       "name": "Leon Avdullahu",
@@ -30599,19 +30743,19 @@
       "name": "Fisnik Asllani",
       "mk": "sh",
       "k": 4,
-      "odds": 2.55
+      "odds": 2.6
      },
      {
       "name": "Alexander Prass",
       "mk": "sh",
       "k": 2,
-      "odds": 1.42
+      "odds": 1.43
      },
      {
       "name": "Luis Díaz",
       "mk": "sh",
       "k": 5,
-      "odds": 2.7
+      "odds": 2.6
      },
      {
       "name": "Mats Rots",
@@ -30629,13 +30773,13 @@
       "name": "Luis Díaz",
       "mk": "sh",
       "k": 4,
-      "odds": 1.9
+      "odds": 1.85
      },
      {
       "name": "Adam Daghim",
       "mk": "sh",
       "k": 2,
-      "odds": 1.6
+      "odds": 1.62
      },
      {
       "name": "Wouter Burger",
@@ -30647,25 +30791,25 @@
       "name": "Noah Codjo-Evora",
       "mk": "sh",
       "k": 4,
-      "odds": 1.62
+      "odds": 1.55
      },
      {
       "name": "Noah Codjo-Evora",
       "mk": "sh",
       "k": 2,
-      "odds": 1.02
+      "odds": 1.01
      },
      {
       "name": "Noah Codjo-Evora",
       "mk": "sh",
       "k": 5,
-      "odds": 2.2
+      "odds": 2.1
      },
      {
       "name": "Noah Codjo-Evora",
       "mk": "sh",
       "k": 7,
-      "odds": 4.6
+      "odds": 4.3
      },
      {
       "name": "Fisnik Asllani",
@@ -30677,7 +30821,7 @@
       "name": "Noah Codjo-Evora",
       "mk": "sot",
       "k": 4,
-      "odds": 6.75
+      "odds": 6.5
      },
      {
       "name": "Adam Hlozek",
@@ -30689,7 +30833,7 @@
       "name": "Alexander Prass",
       "mk": "sot",
       "k": 1,
-      "odds": 1.8
+      "odds": 1.82
      },
      {
       "name": "Leon Avdullahu",
@@ -30713,7 +30857,7 @@
       "name": "Aleksandar Pavlovic",
       "mk": "sh",
       "k": 1,
-      "odds": 1.4
+      "odds": 1.38
      },
      {
       "name": "Vladimir Coufal",
@@ -30725,19 +30869,19 @@
       "name": "Aleksandar Pavlovic",
       "mk": "sh",
       "k": 2,
-      "odds": 2.65
+      "odds": 2.6
      },
      {
       "name": "Bara Sapoko Ndiaye",
       "mk": "sot",
       "k": 1,
-      "odds": 1.7
+      "odds": 1.68
      },
      {
       "name": "Sacha Boey",
       "mk": "sot",
       "k": 1,
-      "odds": 3.15
+      "odds": 3.1
      },
      {
       "name": "Vladimir Coufal",
@@ -30779,13 +30923,13 @@
       "name": "Lennart Karl",
       "mk": "sot",
       "k": 2,
-      "odds": 2.75
+      "odds": 2.7
      },
      {
       "name": "Nathaniel Brown",
       "mk": "sot",
       "k": 2,
-      "odds": 4.9
+      "odds": 4.7
      },
      {
       "name": "Kim Min-jae",
@@ -30809,13 +30953,13 @@
       "name": "Tom Bischof",
       "mk": "sh",
       "k": 1,
-      "odds": 1.16
+      "odds": 1.15
      },
      {
       "name": "Luis Díaz",
       "mk": "sh",
       "k": 2,
-      "odds": 1.12
+      "odds": 1.11
      },
      {
       "name": "Sacha Boey",
@@ -30827,7 +30971,7 @@
       "name": "Aleksandar Pavlovic",
       "mk": "sot",
       "k": 1,
-      "odds": 3.35
+      "odds": 3.3
      },
      {
       "name": "Wouter Burger",
@@ -30845,7 +30989,7 @@
       "name": "Hiroki Ito",
       "mk": "sh",
       "k": 2,
-      "odds": 4.8
+      "odds": 4.7
      },
      {
       "name": "Jonathan Tah",
@@ -30863,25 +31007,25 @@
       "name": "Alexander Prass",
       "mk": "sh",
       "k": 1,
-      "odds": 1.02
+      "odds": 1.03
      },
      {
       "name": "Bara Sapoko Ndiaye",
       "mk": "sh",
       "k": 3,
-      "odds": 2.8
+      "odds": 2.7
      },
      {
       "name": "Bara Sapoko Ndiaye",
       "mk": "sh",
       "k": 1,
-      "odds": 1.15
+      "odds": 1.14
      },
      {
       "name": "Leon Avdullahu",
       "mk": "sh",
       "k": 1,
-      "odds": 1.47
+      "odds": 1.46
      },
      {
       "name": "Tim Lemperle",
@@ -30917,7 +31061,7 @@
       "name": "Noah Codjo-Evora",
       "mk": "sh",
       "k": 3,
-      "odds": 1.25
+      "odds": 1.23
      },
      {
       "name": "Tom Bischof",
@@ -30953,13 +31097,13 @@
       "name": "Alexander Prass",
       "mk": "sot",
       "k": 2,
-      "odds": 4.4
+      "odds": 4.5
      },
      {
       "name": "Noah Codjo-Evora",
       "mk": "sot",
       "k": 2,
-      "odds": 1.89
+      "odds": 1.83
      },
      {
       "name": "Tim Lemperle",
@@ -30971,7 +31115,7 @@
       "name": "Noah Codjo-Evora",
       "mk": "sot",
       "k": 3,
-      "odds": 3.4
+      "odds": 3.3
      },
      {
       "name": "Noah Codjo-Evora",
@@ -30989,7 +31133,7 @@
       "name": "Luis Díaz",
       "mk": "sot",
       "k": 2,
-      "odds": 2.1
+      "odds": 2.02
      },
      {
       "name": "Hiroki Ito",
@@ -31001,7 +31145,7 @@
       "name": "Luis Díaz",
       "mk": "sot",
       "k": 1,
-      "odds": 1.24
+      "odds": 1.23
      },
      {
       "name": "Koki Machida",
@@ -31013,31 +31157,31 @@
       "name": "Hiroki Ito",
       "mk": "sot",
       "k": 1,
-      "odds": 3.3
+      "odds": 3.2
      },
      {
       "name": "Josip Stanisic",
       "mk": "sot",
       "k": 1,
-      "odds": 3.4
+      "odds": 3.3
      },
      {
       "name": "Lennart Karl",
       "mk": "sot",
       "k": 3,
-      "odds": 6
+      "odds": 5.8
      },
      {
       "name": "Nathaniel Brown",
       "mk": "sot",
       "k": 1,
-      "odds": 1.9
+      "odds": 1.87
      },
      {
       "name": "Tom Bischof",
       "mk": "sot",
       "k": 1,
-      "odds": 2.1
+      "odds": 2.05
      },
      {
       "name": "Jonathan Tah",
@@ -31061,37 +31205,37 @@
       "name": "Nathaniel Brown",
       "mk": "sh",
       "k": 2,
-      "odds": 1.8
+      "odds": 1.75
      },
      {
       "name": "Patrick Wimmer",
       "mk": "sh",
       "k": 2,
-      "odds": 1.8
+      "odds": 1.82
      },
      {
       "name": "Nathaniel Brown",
       "mk": "sh",
       "k": 3,
-      "odds": 3.2
+      "odds": 3.05
      },
      {
       "name": "Lennart Karl",
       "mk": "sh",
       "k": 2,
-      "odds": 1.3
+      "odds": 1.28
      },
      {
       "name": "Fisnik Asllani",
       "mk": "sh",
       "k": 3,
-      "odds": 1.73
+      "odds": 1.75
      },
      {
       "name": "Lennart Karl",
       "mk": "sh",
       "k": 3,
-      "odds": 1.85
+      "odds": 1.8
      },
      {
       "name": "Hiroki Ito",
@@ -31109,19 +31253,19 @@
       "name": "Bara Sapoko Ndiaye",
       "mk": "sh",
       "k": 2,
-      "odds": 1.68
+      "odds": 1.65
      },
      {
       "name": "Lennart Karl",
       "mk": "sh",
       "k": 4,
-      "odds": 2.85
+      "odds": 2.7
      },
      {
       "name": "Luis Díaz",
       "mk": "sh",
       "k": 3,
-      "odds": 1.4
+      "odds": 1.36
      },
      {
       "name": "Bambasé Conté",
@@ -31139,7 +31283,7 @@
       "name": "Bambasé Conté",
       "mk": "sot",
       "k": 1,
-      "odds": 1.92
+      "odds": 1.95
      },
      {
       "name": "Tim Lemperle",
@@ -31163,25 +31307,25 @@
       "name": "Bambasé Conté",
       "mk": "sh",
       "k": 2,
-      "odds": 1.58
+      "odds": 1.6
      },
      {
       "name": "Dayot Upamecano",
       "mk": "sh",
       "k": 2,
-      "odds": 2.6
+      "odds": 2.55
      },
      {
       "name": "Noah Codjo-Evora",
       "mk": "sh",
       "k": 6,
-      "odds": 3.1
+      "odds": 2.9
      },
      {
       "name": "Kim Min-jae",
       "mk": "sh",
       "k": 1,
-      "odds": 1.92
+      "odds": 1.9
      },
      {
       "name": "Adam Daghim",
@@ -31193,13 +31337,13 @@
       "name": "Noah Codjo-Evora",
       "mk": "sot",
       "k": 1,
-      "odds": 1.19
+      "odds": 1.17
      },
      {
       "name": "Adam Hlozek",
       "mk": "sh",
       "k": 2,
-      "odds": 1.23
+      "odds": 1.24
      },
      {
       "name": "Mats Rots",
@@ -31211,19 +31355,19 @@
       "name": "Luis Díaz",
       "mk": "sot",
       "k": 3,
-      "odds": 3.9
+      "odds": 3.7
      },
      {
       "name": "Adam Daghim",
       "mk": "sot",
       "k": 1,
-      "odds": 2.02
+      "odds": 2.05
      },
      {
       "name": "Bara Sapoko Ndiaye",
       "mk": "sot",
       "k": 2,
-      "odds": 3.9
+      "odds": 3.8
      },
      {
       "name": "Alexander Prass",
@@ -31247,7 +31391,7 @@
       "name": "Tom Bischof",
       "mk": "sot",
       "k": 2,
-      "odds": 6
+      "odds": 5.75
      },
      {
       "name": "Adam Hlozek",
@@ -31259,31 +31403,31 @@
       "name": "Lennart Karl",
       "mk": "sot",
       "k": 1,
-      "odds": 1.4
+      "odds": 1.38
      },
      {
       "name": "Mats Rots",
       "mk": "sh",
       "k": 2,
-      "odds": 2.6
+      "odds": 2.65
      },
      {
       "name": "Nathaniel Brown",
       "mk": "sh",
       "k": 4,
-      "odds": 6.25
+      "odds": 6
      },
      {
       "name": "Tom Bischof",
       "mk": "sh",
       "k": 4,
-      "odds": 5.5
+      "odds": 5.3
      },
      {
       "name": "Lennart Karl",
       "mk": "sh",
       "k": 5,
-      "odds": 4.8
+      "odds": 4.5
      },
      {
       "name": "Mats Rots",
@@ -31301,7 +31445,7 @@
       "name": "Kim Min-jae",
       "mk": "rc",
       "k": 1,
-      "odds": 31
+      "odds": 30
      },
      {
       "name": "Luis Díaz",
@@ -31709,7 +31853,7 @@
       "name": "Hiroki Ito",
       "mk": "fc",
       "k": 1,
-      "odds": 1.28
+      "odds": 1.27
      },
      {
       "name": "Jonathan Tah",
@@ -31775,19 +31919,19 @@
       "name": "Tim Lemperle",
       "mk": "sh",
       "k": 4,
-      "odds": 3.1
+      "odds": 3.2
      },
      {
       "name": "Fisnik Asllani",
       "mk": "sot",
       "k": 3,
-      "odds": 9
+      "odds": 9.5
      },
      {
       "name": "Adam Hlozek",
       "mk": "sh",
       "k": 5,
-      "odds": 3.9
+      "odds": 4
      },
      {
       "name": "Adam Hlozek",
@@ -31799,13 +31943,13 @@
       "name": "Tim Lemperle",
       "mk": "sh",
       "k": 5,
-      "odds": 5.3
+      "odds": 5.5
      },
      {
       "name": "Adam Hlozek",
       "mk": "sh",
       "k": 4,
-      "odds": 2.5
+      "odds": 2.55
      },
      {
       "name": "Fisnik Asllani",
@@ -31829,13 +31973,13 @@
       "name": "Luis Díaz",
       "mk": "sot",
       "k": 4,
-      "odds": 8.5
+      "odds": 8
      },
      {
       "name": "Luis Díaz",
       "mk": "sh",
       "k": 7,
-      "odds": 6.75
+      "odds": 6.25
      },
      {
       "name": "Vladimir Coufal",
@@ -31847,13 +31991,13 @@
       "name": "Luis Díaz",
       "mk": "sh",
       "k": 6,
-      "odds": 4.2
+      "odds": 3.9
      },
      {
       "name": "Patrick Wimmer",
       "mk": "sot",
       "k": 2,
-      "odds": 6.75
+      "odds": 7
      },
      {
       "name": "Robin Hranác",
@@ -31883,7 +32027,7 @@
       "name": "Robin Hranác",
       "mk": "sot",
       "k": 1,
-      "odds": 4.9
+      "odds": 5
      },
      {
       "name": "Patrick Wimmer",
@@ -31924,50 +32068,50 @@
       "scope": "match",
       "mk": "shots",
       "line": 32.5,
-      "over": 1.96,
-      "under": 1.67
+      "over": 1.85,
+      "under": 1.76
      },
      {
       "scope": "match",
       "mk": "shots",
       "line": 31.5,
-      "over": 1.74,
-      "under": 1.87
+      "over": 1.64,
+      "under": 1.98
      },
      {
       "scope": "home",
       "mk": "sot",
       "line": 4.5,
-      "over": 1.92,
-      "under": 1.7
+      "over": 1.93,
+      "under": 1.68
      },
      {
       "scope": "away",
       "mk": "sot",
       "line": 6.5,
-      "over": 1.7,
-      "under": 1.92
+      "over": 1.61,
+      "under": 2.04
      },
      {
       "scope": "away",
       "mk": "sot",
       "line": 8.5,
-      "over": 3.05,
-      "under": 1.28
+      "over": 2.8,
+      "under": 1.32
      },
      {
       "scope": "match",
       "mk": "sot",
       "line": 9.5,
-      "over": 1.3,
-      "under": 2.88
+      "over": 1.28,
+      "under": 3.05
      },
      {
       "scope": "match",
       "mk": "shots",
       "line": 30.5,
-      "over": 1.57,
-      "under": 2.12
+      "over": 1.49,
+      "under": 2.28
      },
      {
       "scope": "home",
@@ -31980,29 +32124,29 @@
       "scope": "away",
       "mk": "sot",
       "line": 5.5,
-      "over": 1.36,
-      "under": 2.65
+      "over": 1.32,
+      "under": 2.85
      },
      {
       "scope": "match",
       "mk": "sot",
       "line": 11.5,
-      "over": 1.87,
-      "under": 1.74
+      "over": 1.79,
+      "under": 1.81
      },
      {
       "scope": "match",
       "mk": "sot",
       "line": 12.5,
-      "over": 2.38,
-      "under": 1.45
+      "over": 2.25,
+      "under": 1.5
      },
      {
       "scope": "match",
       "mk": "shots",
       "line": 28.5,
-      "over": 1.32,
-      "under": 2.8
+      "over": 1.27,
+      "under": 3.05
      },
      {
       "scope": "home",
@@ -32022,15 +32166,15 @@
       "scope": "match",
       "mk": "shots",
       "line": 29.5,
-      "over": 1.43,
-      "under": 2.43
+      "over": 1.37,
+      "under": 2.6
      },
      {
       "scope": "away",
       "mk": "cards",
       "line": 1.5,
       "over": 1.89,
-      "under": 1.79
+      "under": 1.78
      },
      {
       "scope": "away",
@@ -32043,50 +32187,50 @@
       "scope": "home",
       "mk": "sot",
       "line": 3.5,
-      "over": 1.41,
+      "over": 1.42,
       "under": 2.48
      },
      {
       "scope": "away",
       "mk": "shots",
       "line": 18.5,
-      "over": 2.23,
-      "under": 1.5
+      "over": 2.02,
+      "under": 1.6
      },
      {
       "scope": "away",
       "mk": "sot",
       "line": 7.5,
-      "over": 2.23,
-      "under": 1.5
+      "over": 2.08,
+      "under": 1.58
      },
      {
       "scope": "match",
       "mk": "sot",
       "line": 13.5,
-      "over": 3.05,
-      "under": 1.27
+      "over": 2.9,
+      "under": 1.3
      },
      {
       "scope": "match",
       "mk": "sot",
       "line": 10.5,
-      "over": 1.54,
-      "under": 2.17
+      "over": 1.49,
+      "under": 2.28
      },
      {
       "scope": "away",
       "mk": "shots",
       "line": 17.5,
-      "over": 1.93,
-      "under": 1.68
+      "over": 1.79,
+      "under": 1.8
      },
      {
       "scope": "away",
       "mk": "shots",
       "line": 16.5,
-      "over": 1.7,
-      "under": 1.9
+      "over": 1.58,
+      "under": 2.07
      },
      {
       "scope": "match",
@@ -32099,22 +32243,22 @@
       "scope": "away",
       "mk": "sot",
       "line": 4.5,
-      "over": 1.15,
-      "under": 3.95
+      "over": 1.13,
+      "under": 4.3
      },
      {
       "scope": "match",
       "mk": "sot",
       "line": 14.5,
-      "over": 4,
-      "under": 1.15
+      "over": 3.8,
+      "under": 1.17
      },
      {
       "scope": "match",
       "mk": "sot",
       "line": 8.5,
-      "over": 1.16,
-      "under": 3.9
+      "over": 1.14,
+      "under": 4.1
      },
      {
       "scope": "home",
@@ -32127,21 +32271,21 @@
       "scope": "away",
       "mk": "sot",
       "line": 9.5,
-      "over": 4.2,
-      "under": 1.13
+      "over": 3.9,
+      "under": 1.16
      },
      {
       "scope": "home",
       "mk": "shots",
       "line": 13.5,
-      "over": 1.63,
-      "under": 2
+      "over": 1.65,
+      "under": 1.97
      },
      {
       "scope": "home",
       "mk": "cards",
       "line": 3.5,
-      "over": 4.6,
+      "over": 4.7,
       "under": 1.14
      },
      {
@@ -32155,8 +32299,8 @@
       "scope": "match",
       "mk": "shots",
       "line": 33.5,
-      "over": 2.23,
-      "under": 1.52
+      "over": 2.08,
+      "under": 1.58
      },
      {
       "scope": "home",
@@ -32176,42 +32320,42 @@
       "scope": "match",
       "mk": "shots",
       "line": 34.5,
-      "over": 2.55,
-      "under": 1.4
+      "over": 2.35,
+      "under": 1.46
      },
      {
       "scope": "home",
       "mk": "shots",
       "line": 14.5,
-      "over": 1.87,
-      "under": 1.72
+      "over": 1.9,
+      "under": 1.7
      },
      {
       "scope": "home",
       "mk": "shots",
       "line": 15.5,
-      "over": 2.18,
-      "under": 1.52
+      "over": 2.2,
+      "under": 1.5
      },
      {
       "scope": "home",
       "mk": "sot",
       "line": 6.5,
-      "over": 4.2,
+      "over": 4.25,
       "under": 1.13
      },
      {
       "scope": "match",
       "mk": "shots",
       "line": 35.5,
-      "over": 2.95,
-      "under": 1.29
+      "over": 2.7,
+      "under": 1.35
      }
     ]
    },
    "probableXI": {
     "source": "ESPN, most-started players in the last 8 matches",
-    "at": "2026-12-13T13:08:03.825Z",
+    "at": "2026-12-13T15:23:45.287Z",
     "home": [
      {
       "id": "138213",
@@ -32475,22 +32619,22 @@
    "kickoff": "2026-12-13T18:30:00+00:00",
    "odds1x2": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 13:08",
-     "h": 3.75,
+     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 15:23",
+     "h": 3.7,
      "d": 4,
      "a": 1.85
     }
    ],
    "oddsBtts": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 13:08",
+     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 15:23",
      "yes": 1.36,
      "no": 3
     }
    ],
    "oddsOu25": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 13:08",
+     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 15:23",
      "over": 1.36,
      "under": 3.2
     }
@@ -32499,7 +32643,7 @@
    "form": "Included because Bayer 04 Leverkusen is in the Bundesliga top 4. Fixture and kick-off from ESPN (single source: BBC does not list it), date matched on kickoff.co.uk. Prices are a single source (Bet365).",
    "props": {
     "source": "Unibet (Kambi feed)",
-    "at": "2026-12-13T13:09:02.230Z",
+    "at": "2026-12-13T15:24:29.240Z",
     "eventId": 1028230647,
     "homeName": "Werder Bremen",
     "awayName": "Bayer Leverkusen",
@@ -32508,7 +32652,7 @@
       "name": "Loïc Badé",
       "mk": "sh",
       "k": 1,
-      "odds": 1.73
+      "odds": 1.75
      },
      {
       "name": "Miguel Gutiérrez",
@@ -32676,7 +32820,7 @@
       "name": "Niclas Füllkrug",
       "mk": "sh",
       "k": 3,
-      "odds": 1.33
+      "odds": 1.34
      },
      {
       "name": "Niclas Füllkrug",
@@ -32718,7 +32862,7 @@
       "name": "Youri Regeer",
       "mk": "yc",
       "k": 1,
-      "odds": 3.1
+      "odds": 3.2
      },
      {
       "name": "Malik Tillman",
@@ -32736,7 +32880,7 @@
       "name": "Jarell Quansah",
       "mk": "sh",
       "k": 1,
-      "odds": 1.63
+      "odds": 1.62
      },
      {
       "name": "Jarell Quansah",
@@ -32761,6 +32905,12 @@
       "mk": "sot",
       "k": 1,
       "odds": 4
+     },
+     {
+      "name": "Justin Njinmah",
+      "mk": "sh",
+      "k": 1,
+      "odds": 1.01
      },
      {
       "name": "Facundo Medina",
@@ -32802,13 +32952,13 @@
       "name": "Patrik Schick",
       "mk": "sh",
       "k": 5,
-      "odds": 1.58
+      "odds": 1.57
      },
      {
       "name": "Nathan Tella",
       "mk": "sh",
       "k": 2,
-      "odds": 1.48
+      "odds": 1.49
      },
      {
       "name": "Marco Friedl",
@@ -32820,7 +32970,7 @@
       "name": "Ezequiel Fernández",
       "mk": "yc",
       "k": 1,
-      "odds": 3.2
+      "odds": 3.3
      },
      {
       "name": "Facundo Medina",
@@ -32880,13 +33030,13 @@
       "name": "Marco Grull",
       "mk": "sh",
       "k": 2,
-      "odds": 1.43
+      "odds": 1.45
      },
      {
       "name": "Facundo Medina",
       "mk": "yc",
       "k": 1,
-      "odds": 3.5
+      "odds": 3.6
      },
      {
       "name": "Ivan Cantalejo",
@@ -32904,7 +33054,7 @@
       "name": "Jarell Quansah",
       "mk": "yc",
       "k": 1,
-      "odds": 3.6
+      "odds": 3.7
      },
      {
       "name": "Aleix Garcia",
@@ -32922,7 +33072,7 @@
       "name": "Justin Njinmah",
       "mk": "sot",
       "k": 1,
-      "odds": 1.7
+      "odds": 1.72
      },
      {
       "name": "Ibrahim Maza",
@@ -32940,19 +33090,19 @@
       "name": "Afonso Bastardo Moreira",
       "mk": "sot",
       "k": 2,
-      "odds": 3.5
+      "odds": 3.4
      },
      {
       "name": "Moussa Diaby",
       "mk": "sh",
       "k": 3,
-      "odds": 1.92
+      "odds": 1.93
      },
      {
       "name": "Moussa Diaby",
       "mk": "sh",
       "k": 2,
-      "odds": 1.32
+      "odds": 1.33
      },
      {
       "name": "Amos Pieper",
@@ -32982,13 +33132,13 @@
       "name": "Patrik Schick",
       "mk": "sot",
       "k": 2,
-      "odds": 1.56
+      "odds": 1.57
      },
      {
       "name": "Jarell Quansah",
       "mk": "sot",
       "k": 1,
-      "odds": 3.7
+      "odds": 3.6
      },
      {
       "name": "Aleix Garcia",
@@ -33006,19 +33156,19 @@
       "name": "Ivan Cantalejo",
       "mk": "sh",
       "k": 2,
-      "odds": 1.55
+      "odds": 1.56
      },
      {
       "name": "Justin Njinmah",
       "mk": "sh",
       "k": 2,
-      "odds": 1.33
+      "odds": 1.34
      },
      {
       "name": "Senne Lynen",
       "mk": "sh",
       "k": 1,
-      "odds": 1.6
+      "odds": 1.61
      },
      {
       "name": "Ezequiel Fernández",
@@ -33042,7 +33192,7 @@
       "name": "Arthur de Matos Soares",
       "mk": "sot",
       "k": 1,
-      "odds": 2.95
+      "odds": 3
      },
      {
       "name": "Afonso Bastardo Moreira",
@@ -33084,7 +33234,7 @@
       "name": "Arthur de Matos Soares",
       "mk": "sh",
       "k": 1,
-      "odds": 1.55
+      "odds": 1.56
      },
      {
       "name": "Marco Friedl",
@@ -33114,7 +33264,7 @@
       "name": "Marco Grull",
       "mk": "sh",
       "k": 1,
-      "odds": 1.09
+      "odds": 1.04
      },
      {
       "name": "Eren Dinkçi",
@@ -33126,7 +33276,7 @@
       "name": "Eren Dinkçi",
       "mk": "sh",
       "k": 3,
-      "odds": 2.4
+      "odds": 2.45
      },
      {
       "name": "Senne Lynen",
@@ -33162,13 +33312,13 @@
       "name": "Ivan Cantalejo",
       "mk": "yc",
       "k": 1,
-      "odds": 3.2
+      "odds": 3.1
      },
      {
       "name": "Ibrahim Maza",
       "mk": "sot",
       "k": 1,
-      "odds": 1.53
+      "odds": 1.54
      },
      {
       "name": "Youri Regeer",
@@ -33198,7 +33348,7 @@
       "name": "Aleix Garcia",
       "mk": "sot",
       "k": 1,
-      "odds": 2.2
+      "odds": 2.15
      },
      {
       "name": "Ibrahim Maza",
@@ -33216,13 +33366,13 @@
       "name": "Patrik Schick",
       "mk": "sot",
       "k": 4,
-      "odds": 4.8
+      "odds": 4.7
      },
      {
       "name": "Loïc Badé",
       "mk": "yc",
       "k": 1,
-      "odds": 3.5
+      "odds": 3.6
      },
      {
       "name": "Niclas Füllkrug",
@@ -33246,13 +33396,13 @@
       "name": "Niclas Füllkrug",
       "mk": "sh",
       "k": 5,
-      "odds": 2.45
+      "odds": 2.5
      },
      {
       "name": "Arthur de Matos Soares",
       "mk": "yc",
       "k": 1,
-      "odds": 3.4
+      "odds": 3.5
      },
      {
       "name": "Niclas Füllkrug",
@@ -33271,6 +33421,12 @@
       "mk": "sh",
       "k": 4,
       "odds": 3
+     },
+     {
+      "name": "Patrik Schick",
+      "mk": "sot",
+      "k": 5,
+      "odds": 9.5
      },
      {
       "name": "Afonso Bastardo Moreira",
@@ -33303,7 +33459,7 @@
       "scope": "match",
       "mk": "cards",
       "line": 3.5,
-      "over": 1.56,
+      "over": 1.57,
       "under": 2.23
      },
      {
@@ -33339,13 +33495,13 @@
       "mk": "shots",
       "line": 30.5,
       "over": 1.61,
-      "under": 2.05
+      "under": 2.04
      },
      {
       "scope": "away",
       "mk": "cards",
       "line": 2.5,
-      "over": 2.85,
+      "over": 2.88,
       "under": 1.35
      },
      {
@@ -33353,7 +33509,7 @@
       "mk": "cards",
       "line": 2.5,
       "over": 2.1,
-      "under": 1.63
+      "under": 1.62
      },
      {
       "scope": "away",
@@ -33366,15 +33522,15 @@
       "scope": "match",
       "mk": "cards",
       "line": 4.5,
-      "over": 2.12,
+      "over": 2.14,
       "under": 1.61
      },
      {
       "scope": "away",
       "mk": "cards",
       "line": 1.5,
-      "over": 1.66,
-      "under": 2.05
+      "over": 1.67,
+      "under": 2.02
      },
      {
       "scope": "away",
@@ -33457,7 +33613,7 @@
    },
    "probableXI": {
     "source": "ESPN, most-started players in the last 8 matches",
-    "at": "2026-12-13T13:08:03.825Z",
+    "at": "2026-12-13T15:23:45.287Z",
     "home": [
      {
       "id": "282646",
@@ -33673,31 +33829,31 @@
    "kickoff": "2026-12-13T19:00:00+00:00",
    "odds1x2": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 13:08",
-     "h": 3.2,
+     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 15:23",
+     "h": 3.1,
      "d": 3.8,
-     "a": 2.1
+     "a": 2.15
     }
    ],
    "oddsBtts": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 13:08",
+     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 15:23",
      "yes": 1.44,
      "no": 2.63
     }
    ],
    "oddsOu25": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 13:08",
-     "over": 1.53,
-     "under": 2.5
+     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 15:23",
+     "over": 1.5,
+     "under": 2.63
     }
    ],
    "kickoffUrl": "https://www.kickoff.co.uk/english-premier-league-predictions-stats-odds/crystal-palace-vs-man-united/",
    "form": "Fixture and kick-off from BBC Sport, date matched on kickoff.co.uk. Prices are a single source (Bet365).",
    "props": {
     "source": "Unibet (Kambi feed)",
-    "at": "2026-12-13T13:09:02.230Z",
+    "at": "2026-12-13T15:24:29.240Z",
     "eventId": 1028072830,
     "homeName": "Crystal Palace",
     "awayName": "Manchester United",
@@ -33916,7 +34072,7 @@
       "name": "Jean-Philippe Mateta",
       "mk": "sot",
       "k": 2,
-      "odds": 2.3
+      "odds": 2.32
      },
      {
       "name": "Kobbie Mainoo",
@@ -35492,7 +35648,7 @@
    },
    "probableXI": {
     "source": "ESPN, most-started players in the last 8 matches",
-    "at": "2026-12-13T13:08:03.825Z",
+    "at": "2026-12-13T15:23:45.287Z",
     "home": [
      {
       "id": "272585",
@@ -35750,22 +35906,22 @@
    "kickoff": "2026-12-13T19:45:00+00:00",
    "odds1x2": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 13:08",
-     "h": 2.2,
+     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 15:23",
+     "h": 2.15,
      "d": 3.5,
-     "a": 3.2
+     "a": 3.25
     }
    ],
    "oddsBtts": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 13:08",
-     "yes": 1.57,
-     "no": 2.25
+     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 15:23",
+     "yes": 1.62,
+     "no": 2.2
     }
    ],
    "oddsOu25": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 13:08",
+     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 15:23",
      "over": 1.73,
      "under": 2.1
     }
@@ -35774,7 +35930,7 @@
    "form": "Included because AC Milan is in the Serie A top 4. Fixture and kick-off from ESPN (single source: BBC does not list it), date matched on kickoff.co.uk. Prices are a single source (Bet365).",
    "props": {
     "source": "Unibet (Kambi feed)",
-    "at": "2026-12-13T13:09:02.230Z",
+    "at": "2026-12-13T15:24:29.240Z",
     "eventId": 1027911639,
     "homeName": "Napoli",
     "awayName": "AC Milan",
@@ -35801,7 +35957,7 @@
       "name": "Gonçalo Ramos",
       "mk": "sot",
       "k": 2,
-      "odds": 2.43
+      "odds": 2.35
      },
      {
       "name": "Pervis Estupiñán",
@@ -35831,37 +35987,37 @@
       "name": "Scott McTominay",
       "mk": "sot",
       "k": 2,
-      "odds": 3.3
+      "odds": 3.2
      },
      {
       "name": "Frank Anguissa",
       "mk": "yc",
       "k": 1,
-      "odds": 4.7
+      "odds": 4.8
      },
      {
       "name": "Leonardo Spinazzola",
       "mk": "sot",
       "k": 1,
-      "odds": 4.2
+      "odds": 4.1
      },
      {
       "name": "Matteo Politano",
       "mk": "sot",
       "k": 1,
-      "odds": 2.07
+      "odds": 2.02
      },
      {
       "name": "Amir Rrahmani",
       "mk": "sot",
       "k": 1,
-      "odds": 4.4
+      "odds": 4.3
      },
      {
       "name": "Yunus Musah",
       "mk": "sot",
       "k": 1,
-      "odds": 3.5
+      "odds": 3.4
      },
      {
       "name": "Davide Bartesaghi",
@@ -35873,13 +36029,13 @@
       "name": "Alphadjo Cissè",
       "mk": "sot",
       "k": 1,
-      "odds": 1.7
+      "odds": 1.67
      },
      {
       "name": "Scott McTominay",
       "mk": "sot",
       "k": 1,
-      "odds": 1.56
+      "odds": 1.53
      },
      {
       "name": "Matteo Politano",
@@ -35897,25 +36053,25 @@
       "name": "Billy Gilmour",
       "mk": "sot",
       "k": 1,
-      "odds": 4.3
+      "odds": 4.2
      },
      {
       "name": "Noa Lang",
       "mk": "sot",
       "k": 1,
-      "odds": 1.84
+      "odds": 1.8
      },
      {
       "name": "Alphadjo Cissè",
       "mk": "sot",
       "k": 2,
-      "odds": 3.9
+      "odds": 3.7
      },
      {
       "name": "Luka Modric",
       "mk": "sot",
       "k": 1,
-      "odds": 3.1
+      "odds": 3.05
      },
      {
       "name": "Christian Pulisic",
@@ -35927,7 +36083,7 @@
       "name": "Koni De Winter",
       "mk": "sot",
       "k": 1,
-      "odds": 4.7
+      "odds": 4.5
      },
      {
       "name": "Noa Lang",
@@ -35939,25 +36095,25 @@
       "name": "Sankhoun Diawara",
       "mk": "sot",
       "k": 1,
-      "odds": 4.8
+      "odds": 4.7
      },
      {
       "name": "Rasmus Højlund",
       "mk": "sot",
       "k": 2,
-      "odds": 2.55
+      "odds": 2.45
      },
      {
       "name": "Diego Moreira",
       "mk": "sot",
       "k": 1,
-      "odds": 2.75
+      "odds": 2.65
      },
      {
       "name": "Frank Anguissa",
       "mk": "sot",
       "k": 1,
-      "odds": 2.17
+      "odds": 2.1
      },
      {
       "name": "Gonçalo Ramos",
@@ -35969,7 +36125,7 @@
       "name": "Christian Pulisic",
       "mk": "sot",
       "k": 1,
-      "odds": 1.58
+      "odds": 1.56
      },
      {
       "name": "Scott McTominay",
@@ -35993,7 +36149,7 @@
       "name": "Kevin De Bruyne",
       "mk": "sot",
       "k": 2,
-      "odds": 4.1
+      "odds": 4
      },
      {
       "name": "Kevin De Bruyne",
@@ -36005,7 +36161,7 @@
       "name": "Gonçalo Ramos",
       "mk": "sot",
       "k": 1,
-      "odds": 1.33
+      "odds": 1.3
      },
      {
       "name": "Ardon Jashari",
@@ -36017,13 +36173,13 @@
       "name": "Omari Hutchinson",
       "mk": "sot",
       "k": 1,
-      "odds": 2.25
+      "odds": 2.23
      },
      {
       "name": "Kevin De Bruyne",
       "mk": "sot",
       "k": 1,
-      "odds": 1.75
+      "odds": 1.72
      },
      {
       "name": "Amir Rrahmani",
@@ -36035,19 +36191,19 @@
       "name": "Christian Pulisic",
       "mk": "sot",
       "k": 2,
-      "odds": 3.5
+      "odds": 3.4
      },
      {
       "name": "Rasmus Højlund",
       "mk": "sot",
       "k": 1,
-      "odds": 1.35
+      "odds": 1.33
      },
      {
       "name": "Sam Beukema",
       "mk": "sot",
       "k": 1,
-      "odds": 4.4
+      "odds": 4.3
      },
      {
       "name": "Yunus Musah",
@@ -36077,13 +36233,13 @@
       "name": "Noa Lang",
       "mk": "sot",
       "k": 2,
-      "odds": 4.6
+      "odds": 4.4
      },
      {
       "name": "Scott McTominay",
       "mk": "sh",
       "k": 3,
-      "odds": 1.68
+      "odds": 1.64
      },
      {
       "name": "Rafa Marín",
@@ -36095,55 +36251,55 @@
       "name": "Frank Anguissa",
       "mk": "sh",
       "k": 2,
-      "odds": 1.95
+      "odds": 1.9
      },
      {
       "name": "Rasmus Højlund",
       "mk": "sh",
       "k": 3,
-      "odds": 1.4
+      "odds": 1.38
      },
      {
       "name": "Matteo Politano",
       "mk": "sh",
       "k": 1,
-      "odds": 1.18
+      "odds": 1.17
      },
      {
       "name": "Diego Moreira",
       "mk": "sh",
       "k": 1,
-      "odds": 1.15
+      "odds": 1.14
      },
      {
       "name": "Frank Anguissa",
       "mk": "sh",
       "k": 1,
-      "odds": 1.2
+      "odds": 1.19
      },
      {
       "name": "Rasmus Højlund",
       "mk": "sh",
       "k": 2,
-      "odds": 1.13
+      "odds": 1.12
      },
      {
       "name": "Mathías Olivera",
       "mk": "sot",
       "k": 1,
-      "odds": 4.5
+      "odds": 4.3
      },
      {
       "name": "Rasmus Højlund",
       "mk": "sh",
       "k": 4,
-      "odds": 1.9
+      "odds": 1.85
      },
      {
       "name": "Frank Anguissa",
       "mk": "sot",
       "k": 2,
-      "odds": 6.4
+      "odds": 6
      },
      {
       "name": "Billy Gilmour",
@@ -36161,13 +36317,13 @@
       "name": "Noa Lang",
       "mk": "sh",
       "k": 3,
-      "odds": 2.4
+      "odds": 2.3
      },
      {
       "name": "Alphadjo Cissè",
       "mk": "sh",
       "k": 3,
-      "odds": 2.25
+      "odds": 2.2
      },
      {
       "name": "Matteo Politano",
@@ -36179,25 +36335,25 @@
       "name": "Alphadjo Cissè",
       "mk": "sh",
       "k": 2,
-      "odds": 1.47
+      "odds": 1.44
      },
      {
       "name": "Gonçalo Ramos",
       "mk": "sh",
       "k": 4,
-      "odds": 1.97
+      "odds": 1.9
      },
      {
       "name": "Noa Lang",
       "mk": "sh",
       "k": 4,
-      "odds": 4
+      "odds": 3.9
      },
      {
       "name": "Christian Pulisic",
       "mk": "sh",
       "k": 3,
-      "odds": 1.95
+      "odds": 1.9
      },
      {
       "name": "Christian Pulisic",
@@ -36209,7 +36365,7 @@
       "name": "Gonçalo Ramos",
       "mk": "sh",
       "k": 3,
-      "odds": 1.43
+      "odds": 1.4
      },
      {
       "name": "Ardon Jashari",
@@ -36221,19 +36377,19 @@
       "name": "Gonçalo Ramos",
       "mk": "sh",
       "k": 5,
-      "odds": 2.8
+      "odds": 2.7
      },
      {
       "name": "Diego Moreira",
       "mk": "rc",
       "k": 1,
-      "odds": 26
+      "odds": 29
      },
      {
       "name": "Mathías Olivera",
       "mk": "rc",
       "k": 1,
-      "odds": 35
+      "odds": 36
      },
      {
       "name": "Luka Modric",
@@ -36245,7 +36401,7 @@
       "name": "Kevin De Bruyne",
       "mk": "sh",
       "k": 2,
-      "odds": 1.43
+      "odds": 1.41
      },
      {
       "name": "Gonçalo Ramos",
@@ -36263,7 +36419,7 @@
       "name": "Pervis Estupiñán",
       "mk": "rc",
       "k": 1,
-      "odds": 34
+      "odds": 35
      },
      {
       "name": "Kevin De Bruyne",
@@ -36365,67 +36521,67 @@
       "name": "Scott McTominay",
       "mk": "sh",
       "k": 6,
-      "odds": 6.25
+      "odds": 6
      },
      {
       "name": "Yunus Musah",
       "mk": "sh",
       "k": 2,
-      "odds": 4.2
+      "odds": 4
      },
      {
       "name": "Scott McTominay",
       "mk": "sh",
       "k": 2,
-      "odds": 1.23
+      "odds": 1.21
      },
      {
       "name": "Frank Anguissa",
       "mk": "sh",
       "k": 3,
-      "odds": 3.5
+      "odds": 3.4
      },
      {
       "name": "Scott McTominay",
       "mk": "sh",
       "k": 5,
-      "odds": 3.8
+      "odds": 3.6
      },
      {
       "name": "Amir Rrahmani",
       "mk": "sh",
       "k": 1,
-      "odds": 1.7
+      "odds": 1.68
      },
      {
       "name": "Rasmus Højlund",
       "mk": "sh",
       "k": 5,
-      "odds": 2.7
+      "odds": 2.6
      },
      {
       "name": "Matteo Politano",
       "mk": "sh",
       "k": 3,
-      "odds": 3.1
+      "odds": 3
      },
      {
       "name": "Ardon Jashari",
       "mk": "sh",
       "k": 2,
-      "odds": 3.2
+      "odds": 3.1
      },
      {
       "name": "Rasmus Højlund",
       "mk": "sh",
       "k": 6,
-      "odds": 4.1
+      "odds": 3.9
      },
      {
       "name": "Leonardo Spinazzola",
       "mk": "sh",
       "k": 1,
-      "odds": 1.85
+      "odds": 1.83
      },
      {
       "name": "Ardon Jashari",
@@ -36437,31 +36593,31 @@
       "name": "Diego Moreira",
       "mk": "sh",
       "k": 2,
-      "odds": 1.7
+      "odds": 1.65
      },
      {
       "name": "Rafa Marín",
       "mk": "sot",
       "k": 1,
-      "odds": 4.1
+      "odds": 4
      },
      {
       "name": "Amir Rrahmani",
       "mk": "sh",
       "k": 2,
-      "odds": 3.9
+      "odds": 3.8
      },
      {
       "name": "Luka Modric",
       "mk": "sh",
       "k": 1,
-      "odds": 1.55
+      "odds": 1.53
      },
      {
       "name": "Christian Pulisic",
       "mk": "sh",
       "k": 4,
-      "odds": 3
+      "odds": 2.9
      },
      {
       "name": "Omari Hutchinson",
@@ -36479,7 +36635,7 @@
       "name": "Luka Modric",
       "mk": "sh",
       "k": 2,
-      "odds": 3.3
+      "odds": 3.1
      },
      {
       "name": "Gonçalo Ramos",
@@ -36491,7 +36647,7 @@
       "name": "Alphadjo Cissè",
       "mk": "sh",
       "k": 4,
-      "odds": 3.7
+      "odds": 3.5
      },
      {
       "name": "Alphadjo Cissè",
@@ -36515,13 +36671,13 @@
       "name": "Christian Pulisic",
       "mk": "sot",
       "k": 3,
-      "odds": 9
+      "odds": 8.5
      },
      {
       "name": "Kevin De Bruyne",
       "mk": "sh",
       "k": 4,
-      "odds": 3.5
+      "odds": 3.4
      },
      {
       "name": "Rafa Marín",
@@ -36617,7 +36773,7 @@
       "name": "Matteo Politano",
       "mk": "fc",
       "k": 1,
-      "odds": 1.42
+      "odds": 1.43
      },
      {
       "name": "Alphadjo Cissè",
@@ -36641,49 +36797,49 @@
       "name": "Ardon Jashari",
       "mk": "sot",
       "k": 1,
-      "odds": 3
+      "odds": 2.9
      },
      {
       "name": "Scott McTominay",
       "mk": "sh",
       "k": 4,
-      "odds": 2.45
+      "odds": 2.4
      },
      {
       "name": "Leonardo Spinazzola",
       "mk": "sh",
       "k": 2,
-      "odds": 4.7
+      "odds": 4.5
      },
      {
       "name": "Gonçalo Ramos",
       "mk": "sot",
       "k": 3,
-      "odds": 4.9
+      "odds": 4.6
      },
      {
       "name": "Yunus Musah",
       "mk": "sh",
       "k": 1,
-      "odds": 1.75
+      "odds": 1.73
      },
      {
       "name": "Matteo Politano",
       "mk": "sh",
       "k": 4,
-      "odds": 6.25
+      "odds": 6
      },
      {
       "name": "Matteo Politano",
       "mk": "sh",
       "k": 2,
-      "odds": 1.82
+      "odds": 1.78
      },
      {
       "name": "Noa Lang",
       "mk": "sh",
       "k": 1,
-      "odds": 1.11
+      "odds": 1.1
      },
      {
       "name": "Leonardo Spinazzola",
@@ -36701,13 +36857,13 @@
       "name": "Christian Pulisic",
       "mk": "sh",
       "k": 2,
-      "odds": 1.34
+      "odds": 1.32
      },
      {
       "name": "Matteo Politano",
       "mk": "sot",
       "k": 2,
-      "odds": 5.8
+      "odds": 5.5
      },
      {
       "name": "Pervis Estupiñán",
@@ -36725,7 +36881,7 @@
       "name": "Billy Gilmour",
       "mk": "sh",
       "k": 1,
-      "odds": 1.8
+      "odds": 1.75
      },
      {
       "name": "Billy Gilmour",
@@ -36737,7 +36893,7 @@
       "name": "Noa Lang",
       "mk": "sh",
       "k": 2,
-      "odds": 1.5
+      "odds": 1.48
      },
      {
       "name": "Pervis Estupiñán",
@@ -36761,19 +36917,19 @@
       "name": "Scott McTominay",
       "mk": "sot",
       "k": 3,
-      "odds": 8.5
+      "odds": 8
      },
      {
       "name": "Gonçalo Ramos",
       "mk": "sh",
       "k": 6,
-      "odds": 4.3
+      "odds": 4
      },
      {
       "name": "Rasmus Højlund",
       "mk": "sot",
       "k": 3,
-      "odds": 5.3
+      "odds": 5
      },
      {
       "name": "Rasmus Højlund",
@@ -36785,7 +36941,7 @@
       "name": "Kevin De Bruyne",
       "mk": "sh",
       "k": 3,
-      "odds": 2.17
+      "odds": 2.1
      },
      {
       "name": "Frank Anguissa",
@@ -36839,13 +36995,13 @@
       "name": "Christian Pulisic",
       "mk": "fc",
       "k": 2,
-      "odds": 2.75
+      "odds": 2.8
      },
      {
       "name": "Christian Pulisic",
       "mk": "fc",
       "k": 1,
-      "odds": 1.42
+      "odds": 1.43
      },
      {
       "name": "Noa Lang",
@@ -36923,13 +37079,13 @@
       "name": "Diego Moreira",
       "mk": "sh",
       "k": 3,
-      "odds": 2.8
+      "odds": 2.7
      },
      {
       "name": "Rasmus Højlund",
       "mk": "sh",
       "k": 7,
-      "odds": 6.5
+      "odds": 6.25
      },
      {
       "name": "Diego Moreira",
@@ -36941,7 +37097,7 @@
       "name": "Christian Pulisic",
       "mk": "sh",
       "k": 5,
-      "odds": 5.2
+      "odds": 5
      }
     ],
     "totals": [
@@ -36949,8 +37105,8 @@
       "scope": "home",
       "mk": "sot",
       "line": 4.5,
-      "over": 1.66,
-      "under": 1.96
+      "over": 1.58,
+      "under": 2.08
      },
      {
       "scope": "home",
@@ -36963,78 +37119,78 @@
       "scope": "match",
       "mk": "sot",
       "line": 9.5,
-      "over": 2.12,
-      "under": 1.56
+      "over": 1.94,
+      "under": 1.68
      },
      {
       "scope": "home",
       "mk": "sot",
       "line": 5.5,
-      "over": 2.3,
-      "under": 1.48
+      "over": 2.15,
+      "under": 1.55
      },
      {
       "scope": "away",
       "mk": "cards",
       "line": 1.5,
-      "over": 1.55,
+      "over": 1.56,
       "under": 2.23
      },
      {
       "scope": "match",
       "mk": "sot",
       "line": 7.5,
-      "over": 1.37,
-      "under": 2.63
+      "over": 1.3,
+      "under": 2.9
      },
      {
       "scope": "away",
       "mk": "sot",
       "line": 4.5,
-      "over": 2.3,
-      "under": 1.48
+      "over": 2.15,
+      "under": 1.55
      },
      {
       "scope": "match",
       "mk": "sot",
       "line": 8.5,
-      "over": 1.67,
-      "under": 1.95
+      "over": 1.55,
+      "under": 2.15
      },
      {
       "scope": "match",
       "mk": "cards",
       "line": 4.5,
-      "over": 2.75,
-      "under": 1.38
+      "over": 2.8,
+      "under": 1.36
      },
      {
       "scope": "match",
       "mk": "cards",
       "line": 3.5,
-      "over": 1.88,
-      "under": 1.79
+      "over": 1.91,
+      "under": 1.76
      },
      {
       "scope": "away",
       "mk": "sot",
       "line": 3.5,
-      "over": 1.6,
-      "under": 2.06
+      "over": 1.52,
+      "under": 2.2
      },
      {
       "scope": "home",
       "mk": "sot",
       "line": 3.5,
-      "over": 1.29,
-      "under": 3
+      "over": 1.25,
+      "under": 3.2
      },
      {
       "scope": "match",
       "mk": "cards",
       "line": 1.5,
       "over": 1.12,
-      "under": 5.1
+      "under": 5
      },
      {
       "scope": "home",
@@ -37054,43 +37210,43 @@
       "scope": "match",
       "mk": "cards",
       "line": 5.5,
-      "over": 4.2,
+      "over": 4.3,
       "under": 1.17
      },
      {
       "scope": "away",
       "mk": "cards",
       "line": 3.5,
-      "over": 4.6,
+      "over": 4.7,
       "under": 1.14
      },
      {
       "scope": "match",
       "mk": "shots",
       "line": 26.5,
-      "over": 1.68,
-      "under": 1.94
+      "over": 1.56,
+      "under": 2.12
      },
      {
       "scope": "away",
       "mk": "sot",
       "line": 5.5,
-      "over": 3.5,
-      "under": 1.2
+      "over": 3.25,
+      "under": 1.24
      },
      {
       "scope": "match",
       "mk": "shots",
       "line": 24.5,
-      "over": 1.37,
-      "under": 2.63
+      "over": 1.3,
+      "under": 2.95
      },
      {
       "scope": "away",
       "mk": "shots",
       "line": 11.5,
-      "over": 1.76,
-      "under": 1.83
+      "over": 1.68,
+      "under": 1.93
      },
      {
       "scope": "match",
@@ -37103,126 +37259,126 @@
       "scope": "match",
       "mk": "sot",
       "line": 10.5,
-      "over": 2.8,
-      "under": 1.32
+      "over": 2.5,
+      "under": 1.4
      },
      {
       "scope": "match",
       "mk": "sot",
       "line": 6.5,
-      "over": 1.18,
-      "under": 3.7
+      "over": 1.14,
+      "under": 4.2
      },
      {
       "scope": "home",
       "mk": "cards",
       "line": 2.5,
-      "over": 3.6,
-      "under": 1.23
+      "over": 3.7,
+      "under": 1.22
      },
      {
       "scope": "home",
       "mk": "shots",
       "line": 13.5,
-      "over": 1.49,
-      "under": 2.25
+      "over": 1.44,
+      "under": 2.38
      },
      {
       "scope": "match",
       "mk": "shots",
       "line": 27.5,
-      "over": 1.89,
-      "under": 1.72
+      "over": 1.74,
+      "under": 1.87
      },
      {
       "scope": "home",
       "mk": "sot",
       "line": 6.5,
-      "over": 3.35,
-      "under": 1.22
+      "over": 3.1,
+      "under": 1.26
      },
      {
       "scope": "match",
       "mk": "shots",
       "line": 29.5,
-      "over": 2.5,
-      "under": 1.41
+      "over": 2.25,
+      "under": 1.5
      },
      {
       "scope": "match",
       "mk": "shots",
       "line": 25.5,
-      "over": 1.5,
-      "under": 2.25
+      "over": 1.41,
+      "under": 2.48
      },
      {
       "scope": "away",
       "mk": "cards",
       "line": 2.5,
-      "over": 2.55,
-      "under": 1.42
+      "over": 2.6,
+      "under": 1.41
      },
      {
       "scope": "match",
       "mk": "sot",
       "line": 11.5,
-      "over": 3.75,
-      "under": 1.18
+      "over": 3.35,
+      "under": 1.23
      },
      {
       "scope": "home",
       "mk": "shots",
       "line": 15.5,
-      "over": 1.95,
-      "under": 1.67
+      "over": 1.85,
+      "under": 1.75
      },
      {
       "scope": "away",
       "mk": "sot",
       "line": 2.5,
-      "over": 1.22,
-      "under": 3.35
+      "over": 1.19,
+      "under": 3.6
      },
      {
       "scope": "match",
       "mk": "shots",
       "line": 28.5,
-      "over": 2.15,
-      "under": 1.55
+      "over": 1.96,
+      "under": 1.66
      },
      {
       "scope": "home",
       "mk": "shots",
       "line": 14.5,
-      "over": 1.68,
-      "under": 1.92
+      "over": 1.62,
+      "under": 2.02
      },
      {
       "scope": "away",
       "mk": "shots",
       "line": 12.5,
-      "over": 2.08,
-      "under": 1.58
+      "over": 1.97,
+      "under": 1.65
      },
      {
       "scope": "match",
       "mk": "shots",
       "line": 30.5,
-      "over": 2.9,
-      "under": 1.3
+      "over": 2.6,
+      "under": 1.38
      },
      {
       "scope": "away",
       "mk": "shots",
       "line": 13.5,
-      "over": 2.48,
-      "under": 1.41
+      "over": 2.33,
+      "under": 1.46
      }
     ]
    },
    "probableXI": {
     "source": "ESPN, most-started players in the last 8 matches",
-    "at": "2026-12-13T13:08:03.825Z",
+    "at": "2026-12-13T15:23:45.287Z",
     "home": [
      {
       "id": "255850",
@@ -37473,7 +37629,7 @@
    "form": "Included because Marseille is in the Ligue 1 top 4. Fixture and kick-off from ESPN (single source: BBC does not list it).",
    "props": {
     "source": "Unibet (Kambi feed)",
-    "at": "2026-12-13T13:09:02.230Z",
+    "at": "2026-12-13T15:24:29.240Z",
     "eventId": 1027973781,
     "homeName": "Lyon",
     "awayName": "Marseille",
@@ -37500,13 +37656,13 @@
       "name": "Geoffrey Kondogbia",
       "mk": "yc",
       "k": 1,
-      "odds": 3.4
+      "odds": 3.6
      },
      {
       "name": "Pierre-Emile Højbjerg",
       "mk": "yc",
       "k": 1,
-      "odds": 4.5
+      "odds": 4.8
      },
      {
       "name": "Zachary Athekame",
@@ -37548,7 +37704,7 @@
       "name": "Abner Vinicius da Silva Santos",
       "mk": "yc",
       "k": 1,
-      "odds": 3.6
+      "odds": 3.5
      },
      {
       "name": "Angel Gomes",
@@ -37560,7 +37716,7 @@
       "name": "Amine Harit",
       "mk": "yc",
       "k": 1,
-      "odds": 3.5
+      "odds": 3.9
      },
      {
       "name": "Igor Paixão",
@@ -37590,13 +37746,13 @@
       "name": "Amine Harit",
       "mk": "sh",
       "k": 2,
-      "odds": 2.3
+      "odds": 2.25
      },
      {
       "name": "Amine Gouiri",
       "mk": "yc",
       "k": 1,
-      "odds": 4.5
+      "odds": 4.8
      },
      {
       "name": "Khalis Merah",
@@ -37608,13 +37764,13 @@
       "name": "Tochukwu Nnadi",
       "mk": "yc",
       "k": 1,
-      "odds": 2.65
+      "odds": 2.9
      },
      {
       "name": "Corentin Tolisso",
       "mk": "yc",
       "k": 1,
-      "odds": 4.3
+      "odds": 4.2
      },
      {
       "name": "Tochukwu Nnadi",
@@ -37644,7 +37800,7 @@
       "name": "Keito Nakamura",
       "mk": "sh",
       "k": 4,
-      "odds": 2.75
+      "odds": 2.7
      },
      {
       "name": "CJ Egan-Riley",
@@ -37680,7 +37836,7 @@
       "name": "Pierre-Emile Højbjerg",
       "mk": "sh",
       "k": 2,
-      "odds": 2.85
+      "odds": 2.8
      },
      {
       "name": "Angel Gomes",
@@ -37698,7 +37854,7 @@
       "name": "Khalis Merah",
       "mk": "sh",
       "k": 2,
-      "odds": 1.57
+      "odds": 1.56
      },
      {
       "name": "Nicolás Tagliafico",
@@ -37716,13 +37872,13 @@
       "name": "Timothy Weah",
       "mk": "yc",
       "k": 1,
-      "odds": 3.4
+      "odds": 3.7
      },
      {
       "name": "Ernest Nuamah",
       "mk": "yc",
       "k": 1,
-      "odds": 4
+      "odds": 3.9
      },
      {
       "name": "Ruben Kluivert",
@@ -37734,7 +37890,7 @@
       "name": "Felix Bacher",
       "mk": "yc",
       "k": 1,
-      "odds": 4.1
+      "odds": 4
      },
      {
       "name": "Ernest Nuamah",
@@ -37758,7 +37914,7 @@
       "name": "Abner Vinicius da Silva Santos",
       "mk": "sh",
       "k": 1,
-      "odds": 1.56
+      "odds": 1.55
      },
      {
       "name": "Steeve Kango",
@@ -37800,13 +37956,13 @@
       "name": "Moussa Niakhaté",
       "mk": "sot",
       "k": 1,
-      "odds": 4
+      "odds": 3.9
      },
      {
       "name": "Igor Paixão",
       "mk": "yc",
       "k": 1,
-      "odds": 3.1
+      "odds": 3.4
      },
      {
       "name": "Amine Gouiri",
@@ -37824,7 +37980,7 @@
       "name": "Rémi Stéphane Himbert",
       "mk": "yc",
       "k": 1,
-      "odds": 3.5
+      "odds": 3.4
      },
      {
       "name": "Himad Abdelli",
@@ -37842,7 +37998,7 @@
       "name": "Keyliane Abdallah",
       "mk": "yc",
       "k": 1,
-      "odds": 4
+      "odds": 4.4
      },
      {
       "name": "Amine Harit",
@@ -37896,7 +38052,7 @@
       "name": "Ulisses Garcia",
       "mk": "yc",
       "k": 1,
-      "odds": 3.8
+      "odds": 4.2
      },
      {
       "name": "Keito Nakamura",
@@ -37920,13 +38076,13 @@
       "name": "Himad Abdelli",
       "mk": "yc",
       "k": 1,
-      "odds": 3.2
+      "odds": 3.5
      },
      {
       "name": "Angel Gomes",
       "mk": "yc",
       "k": 1,
-      "odds": 3.3
+      "odds": 3.6
      },
      {
       "name": "Amine Harit",
@@ -37962,19 +38118,19 @@
       "name": "CJ Egan-Riley",
       "mk": "yc",
       "k": 1,
-      "odds": 2.95
+      "odds": 3.2
      },
      {
       "name": "Kail Boudache",
       "mk": "sh",
       "k": 3,
-      "odds": 2.6
+      "odds": 2.55
      },
      {
       "name": "Rémi Stéphane Himbert",
       "mk": "sot",
       "k": 2,
-      "odds": 2.8
+      "odds": 2.75
      },
      {
       "name": "Tanner Tessmann",
@@ -37992,7 +38148,7 @@
       "name": "Nayef Aguerd",
       "mk": "sot",
       "k": 1,
-      "odds": 5
+      "odds": 4.9
      },
      {
       "name": "Moussa Niakhaté",
@@ -38040,7 +38196,7 @@
       "name": "Keito Nakamura",
       "mk": "yc",
       "k": 1,
-      "odds": 4.8
+      "odds": 4.7
      },
      {
       "name": "Angel Gomes",
@@ -38052,7 +38208,7 @@
       "name": "Kelyann Bezahaf",
       "mk": "yc",
       "k": 1,
-      "odds": 3.4
+      "odds": 3.7
      },
      {
       "name": "Khalis Merah",
@@ -38064,7 +38220,7 @@
       "name": "Tanner Tessmann",
       "mk": "yc",
       "k": 1,
-      "odds": 4.2
+      "odds": 4.1
      },
      {
       "name": "Rémi Stéphane Himbert",
@@ -38082,7 +38238,7 @@
       "name": "Amine Harit",
       "mk": "sot",
       "k": 2,
-      "odds": 7.5
+      "odds": 8
      },
      {
       "name": "Himad Abdelli",
@@ -38142,7 +38298,7 @@
       "name": "Kelyann Bezahaf",
       "mk": "sh",
       "k": 1,
-      "odds": 1.95
+      "odds": 1.93
      },
      {
       "name": "Kelyann Bezahaf",
@@ -38154,7 +38310,7 @@
       "name": "Nayef Aguerd",
       "mk": "yc",
       "k": 1,
-      "odds": 2.9
+      "odds": 3.1
      },
      {
       "name": "Moussa Niakhaté",
@@ -38250,7 +38406,7 @@
       "name": "Tanner Tessmann",
       "mk": "sot",
       "k": 1,
-      "odds": 3.2
+      "odds": 3.25
      },
      {
       "name": "Abner Vinicius da Silva Santos",
@@ -38328,7 +38484,7 @@
       "name": "Amine Gouiri",
       "mk": "fc",
       "k": 1,
-      "odds": 1.35
+      "odds": 1.36
      },
      {
       "name": "Khalis Merah",
@@ -38340,13 +38496,13 @@
       "name": "Rémi Stéphane Himbert",
       "mk": "fc",
       "k": 1,
-      "odds": 1.1
+      "odds": 1.11
      },
      {
       "name": "Kail Boudache",
       "mk": "fc",
       "k": 3,
-      "odds": 3.8
+      "odds": 3.7
      },
      {
       "name": "Steeve Kango",
@@ -38394,13 +38550,13 @@
       "name": "Keyliane Abdallah",
       "mk": "fc",
       "k": 2,
-      "odds": 2
+      "odds": 2.05
      },
      {
       "name": "Keito Nakamura",
       "mk": "fc",
       "k": 1,
-      "odds": 1.34
+      "odds": 1.33
      },
      {
       "name": "CJ Egan-Riley",
@@ -38424,7 +38580,7 @@
       "name": "Noah Nartey",
       "mk": "fc",
       "k": 1,
-      "odds": 1.26
+      "odds": 1.25
      },
      {
       "name": "Kelyann Bezahaf",
@@ -38568,7 +38724,7 @@
       "name": "Kail Boudache",
       "mk": "fc",
       "k": 2,
-      "odds": 2.05
+      "odds": 2.02
      },
      {
       "name": "Steeve Kango",
@@ -38616,13 +38772,13 @@
       "name": "Nayef Aguerd",
       "mk": "fc",
       "k": 1,
-      "odds": 1.04
+      "odds": 1.05
      },
      {
       "name": "Angel Gomes",
       "mk": "fc",
       "k": 1,
-      "odds": 1.12
+      "odds": 1.18
      },
      {
       "name": "Angel Gomes",
@@ -38634,7 +38790,7 @@
       "name": "Angel Gomes",
       "mk": "fc",
       "k": 3,
-      "odds": 3.2
+      "odds": 3.3
      },
      {
       "name": "Felix Bacher",
@@ -38646,7 +38802,7 @@
       "name": "Khalis Merah",
       "mk": "rc",
       "k": 1,
-      "odds": 36
+      "odds": 41
      },
      {
       "name": "Felix Bacher",
@@ -38682,7 +38838,7 @@
       "name": "Noah Nartey",
       "mk": "rc",
       "k": 1,
-      "odds": 26
+      "odds": 25
      },
      {
       "name": "Keito Nakamura",
@@ -38694,7 +38850,7 @@
       "name": "Igor Paixão",
       "mk": "rc",
       "k": 1,
-      "odds": 21
+      "odds": 23
      },
      {
       "name": "Amine Harit",
@@ -38724,13 +38880,13 @@
       "name": "Rémi Stéphane Himbert",
       "mk": "rc",
       "k": 1,
-      "odds": 26
+      "odds": 25
      },
      {
       "name": "Geoffrey Kondogbia",
       "mk": "fc",
       "k": 1,
-      "odds": 1.17
+      "odds": 1.11
      },
      {
       "name": "Abner Vinicius da Silva Santos",
@@ -38832,19 +38988,19 @@
       "name": "Keyliane Abdallah",
       "mk": "fc",
       "k": 3,
-      "odds": 3.7
+      "odds": 3.8
      },
      {
       "name": "Keito Nakamura",
       "mk": "fc",
       "k": 2,
-      "odds": 2.45
+      "odds": 2.4
      },
      {
       "name": "Nicolás Tagliafico",
       "mk": "fc",
       "k": 3,
-      "odds": 3.3
+      "odds": 3.2
      },
      {
       "name": "Ruben Kluivert",
@@ -38918,8 +39074,8 @@
       "scope": "home",
       "mk": "cards",
       "line": 2.5,
-      "over": 2.9,
-      "under": 1.34
+      "over": 2.85,
+      "under": 1.35
      },
      {
       "scope": "match",
@@ -38940,7 +39096,7 @@
       "mk": "sot",
       "line": 4.5,
       "over": 1.61,
-      "under": 2.04
+      "under": 2.05
      },
      {
       "scope": "home",
@@ -38960,15 +39116,15 @@
       "scope": "match",
       "mk": "cards",
       "line": 4.5,
-      "over": 2.1,
-      "under": 1.63
+      "over": 2.3,
+      "under": 1.53
      },
      {
       "scope": "away",
       "mk": "cards",
       "line": 1.5,
-      "over": 1.37,
-      "under": 2.75
+      "over": 1.5,
+      "under": 2.35
      },
      {
       "scope": "away",
@@ -39023,22 +39179,22 @@
       "scope": "match",
       "mk": "cards",
       "line": 3.5,
-      "over": 1.54,
-      "under": 2.28
+      "over": 1.64,
+      "under": 2.08
      },
      {
       "scope": "away",
       "mk": "cards",
       "line": 2.5,
-      "over": 2.05,
-      "under": 1.66
+      "over": 2.4,
+      "under": 1.48
      },
      {
       "scope": "home",
       "mk": "cards",
       "line": 1.5,
-      "over": 1.68,
-      "under": 2
+      "over": 1.66,
+      "under": 2.05
      },
      {
       "scope": "away",
@@ -39058,8 +39214,8 @@
       "scope": "match",
       "mk": "cards",
       "line": 5.5,
-      "over": 2.95,
-      "under": 1.33
+      "over": 3.3,
+      "under": 1.27
      },
      {
       "scope": "away",
@@ -39108,14 +39264,14 @@
       "mk": "sot",
       "line": 6.5,
       "over": 1.13,
-      "under": 4.25
+      "under": 4.3
      },
      {
       "scope": "away",
       "mk": "cards",
       "line": 0.5,
-      "over": 1.07,
-      "under": 6.5
+      "over": 1.1,
+      "under": 5.4
      },
      {
       "scope": "home",
@@ -39135,8 +39291,8 @@
       "scope": "match",
       "mk": "cards",
       "line": 2.5,
-      "over": 1.22,
-      "under": 3.65
+      "over": 1.28,
+      "under": 3.25
      },
      {
       "scope": "home",
@@ -39149,22 +39305,15 @@
       "scope": "match",
       "mk": "cards",
       "line": 6.5,
-      "over": 4.3,
-      "under": 1.16
-     },
-     {
-      "scope": "away",
-      "mk": "cards",
-      "line": 4.5,
-      "over": 5.75,
-      "under": 1.09
+      "over": 4.9,
+      "under": 1.13
      },
      {
       "scope": "away",
       "mk": "cards",
       "line": 3.5,
-      "over": 3.4,
-      "under": 1.26
+      "over": 4.1,
+      "under": 1.18
      },
      {
       "scope": "home",
@@ -39191,8 +39340,8 @@
       "scope": "home",
       "mk": "cards",
       "line": 0.5,
-      "over": 1.15,
-      "under": 4.6
+      "over": 1.14,
+      "under": 4.7
      },
      {
       "scope": "match",
@@ -39205,7 +39354,7 @@
       "scope": "home",
       "mk": "cards",
       "line": 3.5,
-      "over": 5.3,
+      "over": 5.2,
       "under": 1.11
      },
      {
@@ -39213,13 +39362,13 @@
       "mk": "shots",
       "line": 13.5,
       "over": 2.35,
-      "under": 1.46
+      "under": 1.45
      }
     ]
    },
    "probableXI": {
     "source": "ESPN, most-started players in the last 8 matches",
-    "at": "2026-12-13T13:08:03.825Z",
+    "at": "2026-12-13T15:23:45.287Z",
     "home": [
      {
       "id": "370758",
@@ -39465,7 +39614,7 @@
    "kickoff": "2026-12-14T20:00:00+00:00",
    "odds1x2": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 13:08",
+     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 15:23",
      "h": 4.5,
      "d": 3.6,
      "a": 1.8
@@ -39473,14 +39622,14 @@
    ],
    "oddsBtts": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 13:08",
+     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 15:23",
      "yes": 1.8,
      "no": 1.95
     }
    ],
    "oddsOu25": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 13:08",
+     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 15:23",
      "over": 1.91,
      "under": 1.91
     }
@@ -39489,7 +39638,7 @@
    "form": "Fixture and kick-off from BBC Sport, date matched on kickoff.co.uk. Prices are a single source (Bet365).",
    "props": {
     "source": "Unibet (Kambi feed)",
-    "at": "2026-12-13T13:09:02.230Z",
+    "at": "2026-12-13T15:24:29.240Z",
     "eventId": 1029562050,
     "homeName": "Hull City",
     "awayName": "Tottenham",
@@ -41052,7 +41201,7 @@
    },
    "probableXI": {
     "source": "ESPN, most-started players in the last 8 matches",
-    "at": "2026-12-13T13:08:03.825Z",
+    "at": "2026-12-13T15:23:45.287Z",
     "home": [
      {
       "id": "284199",
@@ -41528,7 +41677,7 @@
    "form": "Fixture and kick-off from ESPN, confirmed by BBC Sport. Prices are a single source (Bet365) when found.",
    "odds1x2": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 13:08",
+     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 15:23",
      "h": 1.11,
      "d": 10,
      "a": 17
@@ -41536,14 +41685,14 @@
    ],
    "oddsBtts": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 13:08",
+     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 15:23",
      "yes": 1.95,
      "no": 1.8
     }
    ],
    "oddsOu25": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 13:08",
+     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 15:23",
      "over": 1.25,
      "under": 4
     }
@@ -41565,7 +41714,7 @@
    "form": "Fixture and kick-off from ESPN, confirmed by BBC Sport. Prices are a single source (Bet365) when found.",
    "odds1x2": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 13:08",
+     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 15:23",
      "h": 2.05,
      "d": 3.5,
      "a": 3.5
@@ -41573,14 +41722,14 @@
    ],
    "oddsBtts": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 13:08",
+     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 15:23",
      "yes": 1.75,
      "no": 2
     }
    ],
    "oddsOu25": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 13:08",
+     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 15:23",
      "over": 1.95,
      "under": 1.85
     }
@@ -41602,22 +41751,22 @@
    "form": "Fixture and kick-off from ESPN, confirmed by BBC Sport. Prices are a single source (Bet365) when found.",
    "odds1x2": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 13:08",
-     "h": 1.75,
+     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 15:23",
+     "h": 1.8,
      "d": 3.9,
-     "a": 4.33
+     "a": 4.2
     }
    ],
    "oddsBtts": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 13:08",
+     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 15:23",
      "yes": 1.67,
      "no": 2.1
     }
    ],
    "oddsOu25": [
     {
-     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 13:08",
+     "source": "kickoff.co.uk match page (Bet365), Sun 13 Dec 15:23",
      "over": 1.7,
      "under": 2.1
     }
@@ -41625,5 +41774,5 @@
    "kickoffUrl": "https://www.kickoff.co.uk/english-league-cup-predictions-stats-odds/liverpool-vs-bournemouth/"
   }
  ],
- "updateTag": "Sun 13 Dec 13:08"
+ "updateTag": "Sun 13 Dec 15:23"
 }
