@@ -5697,5 +5697,17 @@
    "ESPN"
   ],
   "note": ""
+ },
+ "sa-20261213-lazi-roma": {
+  "kickoff": "2026-12-13T11:30:00+00:00",
+  "score": [
+   2,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
  }
 }
