@@ -303,6 +303,16 @@ The owner asked for any route to an edge, unorthodox ones included. Each idea wa
   - That margin is far larger than any gap the model finds, so prop value flags are not a betting signal.
 - **Conclusion:** nothing tested gives an edge a UK punter can act on. The model stays as a forecast, not a betting tool.
 
+- **Batch 2** (`tools/model/edge-lab-2.mjs`, `data/model/edge-lab-2.json`): 15 more ideas, all fixed before the run.
+  - **Consensus reference:** a UK book's Friday price more than 2% above the margin-free market average. This can be computed live.
+    - It beat the closing average on development (t 7.5–14) and on the holdout (t 3.5–8.6).
+    - Profit was negative on the holdout: -12%, t -1.2, over 571 bets.
+    - Next step: check whether proportional de-margining flatters longshots.
+  - **Recency and luck:** backing teams after heavy defeats, on losing runs, "unlucky" on shots, promoted early, or bottom three in the run-in.
+    - All lost: -5% to -24%, several with t below -2.
+    - The reverses, judged on the holdout only, lost too (-3% to -8%).
+    - The market does not overreact in a way a bettor can beat after margin.
+
 ## Pending
 
 - **Round 2026-10-21-weekly:** 36 fixtures, Thu 22 to Wed 28 Oct. Grade them at the next weekly run.
