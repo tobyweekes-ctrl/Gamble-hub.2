@@ -1,0 +1,123 @@
+{
+ "generatedAt": "2026-12-14T23:17:01.076Z",
+ "validation": 3848,
+ "test": 970,
+ "weight1x2": 0,
+ "weightOU": 0,
+ "logloss": {
+  "validation": {
+   "model": 0.9924,
+   "pinnacleFriday": 0.9789,
+   "hybrid": 0.9789,
+   "pinnacleClose": 0.9757
+  },
+  "test": {
+   "model": 1.007,
+   "pinnacleFriday": 0.9913,
+   "hybrid": 0.9913,
+   "pinnacleClose": 0.9913
+  }
+ },
+ "bets": {
+  "validation": {
+   "hybrid, B365 Fri +2%": {
+    "profit": {
+     "n": 174,
+     "mean": -0.0035,
+     "t": -0.02
+    },
+    "clv": {
+     "n": 174,
+     "mean": 0.0024,
+     "t": 1.8
+    }
+   },
+   "hybrid, best Fri +2%": {
+    "profit": {
+     "n": 1436,
+     "mean": -0.0715,
+     "t": -1.27
+    },
+    "clv": {
+     "n": 1436,
+     "mean": 0.0069,
+     "t": 15.11
+    }
+   },
+   "hybrid O/U, best Fri +2%": {
+    "profit": {
+     "n": 133,
+     "mean": 0.0137,
+     "t": 0.12
+    },
+    "clv": {
+     "n": 133,
+     "mean": 0.0148,
+     "t": 6.12
+    }
+   },
+   "market only (w=0), best Fri +2%": {
+    "profit": {
+     "n": 1436,
+     "mean": -0.0715,
+     "t": -1.27
+    },
+    "clv": {
+     "n": 1436,
+     "mean": 0.0069,
+     "t": 15.11
+    }
+   }
+  },
+  "test": {
+   "hybrid, B365 Fri +2%": {
+    "profit": {
+     "n": 40,
+     "mean": -0.5767,
+     "t": -2.22
+    },
+    "clv": {
+     "n": 40,
+     "mean": 0.0023,
+     "t": 0.99
+    }
+   },
+   "hybrid, best Fri +2%": {
+    "profit": {
+     "n": 235,
+     "mean": -0.1562,
+     "t": -1.23
+    },
+    "clv": {
+     "n": 235,
+     "mean": 0.0062,
+     "t": 5.78
+    }
+   },
+   "hybrid O/U, best Fri +2%": {
+    "profit": {
+     "n": 21,
+     "mean": -0.081,
+     "t": -0.3
+    },
+    "clv": {
+     "n": 21,
+     "mean": 0.0226,
+     "t": 4.14
+    }
+   },
+   "market only (w=0), best Fri +2%": {
+    "profit": {
+     "n": 235,
+     "mean": -0.1562,
+     "t": -1.23
+    },
+    "clv": {
+     "n": 235,
+     "mean": 0.0062,
+     "t": 5.78
+    }
+   }
+  }
+ }
+}
