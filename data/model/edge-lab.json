@@ -1,0 +1,385 @@
+{
+ "generatedAt": "2026-12-14T23:17:01.472Z",
+ "strategies": 21,
+ "tBar": 2.82,
+ "results": {
+  "B365 Fri > Pinnacle fair +2%": {
+   "dev": {
+    "n": 539,
+    "roi": 0.0555,
+    "t": 0.59,
+    "clv": 0.0038,
+    "clvT": 4.7
+   },
+   "holdout": {
+    "n": 209,
+    "roi": -0.0413,
+    "t": -0.27,
+    "clv": 0.0022,
+    "clvT": 1.76
+   },
+   "passesDev": false,
+   "clvCandidate": true
+  },
+  "B365 Fri > Pinnacle fair +4%": {
+   "dev": {
+    "n": 212,
+    "roi": 0.1947,
+    "t": 1.09,
+    "clv": 0.0056,
+    "clvT": 4.44
+   },
+   "holdout": {
+    "n": 104,
+    "roi": -0.3468,
+    "t": -2,
+    "clv": 0.0025,
+    "clvT": 1.35
+   },
+   "passesDev": false,
+   "clvCandidate": true
+  },
+  "Best price Fri > Pinnacle fair +2%": {
+   "dev": {
+    "n": 4060,
+    "roi": 0.0036,
+    "t": 0.11,
+    "clv": 0.0077,
+    "clvT": 24.96
+   },
+   "holdout": {
+    "n": 1302,
+    "roi": -0.0212,
+    "t": -0.37,
+    "clv": 0.0061,
+    "clvT": 12.04
+   },
+   "passesDev": false,
+   "clvCandidate": true
+  },
+  "Best price Fri > Pinnacle fair +4%": {
+   "dev": {
+    "n": 1753,
+    "roi": -0.0455,
+    "t": -0.84,
+    "clv": 0.0091,
+    "clvT": 19.18
+   },
+   "holdout": {
+    "n": 630,
+    "roi": -0.0642,
+    "t": -0.68,
+    "clv": 0.0071,
+    "clvT": 9.6
+   },
+   "passesDev": false,
+   "clvCandidate": true
+  },
+  "Betfair Fri (2% comm) > Pinnacle fair +1%": {
+   "dev": {
+    "n": 0,
+    "roi": null,
+    "t": null,
+    "clv": null,
+    "clvT": null
+   },
+   "holdout": {
+    "n": 1616,
+    "roi": -0.0854,
+    "t": -1.67,
+    "clv": 0.0051,
+    "clvT": 10.22
+   },
+   "passesDev": false,
+   "clvCandidate": false
+  },
+  "B365 close > Pinnacle close fair +2%": {
+   "dev": {
+    "n": 485,
+    "roi": -0.0793,
+    "t": -0.92,
+    "clv": null,
+    "clvT": null
+   },
+   "holdout": {
+    "n": 250,
+    "roi": -0.0148,
+    "t": -0.14,
+    "clv": null,
+    "clvT": null
+   },
+   "passesDev": false,
+   "clvCandidate": false
+  },
+  "Best price close > Pinnacle close fair +2%": {
+   "dev": {
+    "n": 7974,
+    "roi": 0.0086,
+    "t": 0.41,
+    "clv": null,
+    "clvT": null
+   },
+   "holdout": {
+    "n": 2046,
+    "roi": -0.049,
+    "t": -1.23,
+    "clv": null,
+    "clvT": null
+   },
+   "passesDev": false,
+   "clvCandidate": false
+  },
+  "O/U 2.5 best Fri > Pinnacle fair +2%": {
+   "dev": {
+    "n": 569,
+    "roi": 0.0489,
+    "t": 1.01,
+    "clv": 0.0136,
+    "clvT": 10.91
+   },
+   "holdout": {
+    "n": 133,
+    "roi": 0.0691,
+    "t": 0.63,
+    "clv": 0.0141,
+    "clvT": 5.16
+   },
+   "passesDev": false,
+   "clvCandidate": true
+  },
+  "Asian handicap best Fri > Pinnacle fair +2%": {
+   "dev": {
+    "n": 483,
+    "roi": 0.042,
+    "t": 1.03,
+    "clv": null,
+    "clvT": null
+   },
+   "holdout": {
+    "n": 98,
+    "roi": 0.1252,
+    "t": 1.33,
+    "clv": null,
+    "clvT": null
+   },
+   "passesDev": false,
+   "clvCandidate": false
+  },
+  "Heavy favourites < 1.40": {
+   "dev": {
+    "n": 755,
+    "roi": -0.0302,
+    "t": -1.55,
+    "clv": -0.0336,
+    "clvT": -78.3
+   },
+   "holdout": {
+    "n": 579,
+    "roi": -0.0181,
+    "t": -0.8,
+    "clv": -0.0331,
+    "clvT": -50.51
+   },
+   "passesDev": false,
+   "clvCandidate": false
+  },
+  "Draws, all": {
+   "dev": {
+    "n": 10773,
+    "roi": -0.0565,
+    "t": -3.62,
+    "clv": -0.0118,
+    "clvT": -139.4
+   },
+   "holdout": {
+    "n": 8296,
+    "roi": -0.0414,
+    "t": -2.3,
+    "clv": -0.0138,
+    "clvT": -99.28
+   },
+   "passesDev": false,
+   "clvCandidate": false
+  },
+  "Longshots > 7.0": {
+   "dev": {
+    "n": 1094,
+    "roi": -0.1595,
+    "t": -1.9,
+    "clv": -0.0106,
+    "clvT": -38.38
+   },
+   "holdout": {
+    "n": 758,
+    "roi": -0.3245,
+    "t": -3.85,
+    "clv": -0.0122,
+    "clvT": -28.83
+   },
+   "passesDev": false,
+   "clvCandidate": false
+  },
+  "Home underdogs 3.0-6.0": {
+   "dev": {
+    "n": 2269,
+    "roi": -0.148,
+    "t": -4.49,
+    "clv": -0.0179,
+    "clvT": -83.21
+   },
+   "holdout": {
+    "n": 1761,
+    "roi": -0.07,
+    "t": -1.8,
+    "clv": -0.0195,
+    "clvT": -48.39
+   },
+   "passesDev": false,
+   "clvCandidate": false
+  },
+  "Away favourites < 2.0": {
+   "dev": {
+    "n": 1231,
+    "roi": -0.0095,
+    "t": -0.4,
+    "clv": -0.0303,
+    "clvT": -98.4
+   },
+   "holdout": {
+    "n": 1029,
+    "roi": -0.0776,
+    "t": -2.95,
+    "clv": -0.0322,
+    "clvT": -59.06
+   },
+   "passesDev": false,
+   "clvCandidate": false
+  },
+  "Back opponents of big clubs": {
+   "dev": {
+    "n": 1112,
+    "roi": -0.1195,
+    "t": -1.67,
+    "clv": -0.0144,
+    "clvT": -49.72
+   },
+   "holdout": {
+    "n": 871,
+    "roi": -0.2073,
+    "t": -3.17,
+    "clv": -0.0167,
+    "clvT": -40.65
+   },
+   "passesDev": false,
+   "clvCandidate": false
+  },
+  "Follow Pinnacle steam, B365 close": {
+   "dev": {
+    "n": 365,
+    "roi": -0.0683,
+    "t": -0.72,
+    "clv": 0.0049,
+    "clvT": 20.09
+   },
+   "holdout": {
+    "n": 126,
+    "roi": 0.0417,
+    "t": 0.27,
+    "clv": 0.0074,
+    "clvT": 8.19
+   },
+   "passesDev": false,
+   "clvCandidate": false
+  },
+  "CONTROL: back sides that later drift (hindsight)": {
+   "dev": {
+    "n": 7823,
+    "roi": -0.1748,
+    "t": -10.13,
+    "clv": -0.0484,
+    "clvT": -173.6
+   },
+   "holdout": {
+    "n": 3711,
+    "roi": -0.1638,
+    "t": -6.79,
+    "clv": -0.0488,
+    "clvT": -124.77
+   },
+   "passesDev": false,
+   "clvCandidate": false
+  },
+  "Lower leagues: best Fri > Pinnacle fair +2%": {
+   "dev": {
+    "n": 1721,
+    "roi": -0.0125,
+    "t": -0.3,
+    "clv": 0.0068,
+    "clvT": 13.77
+   },
+   "holdout": {
+    "n": 561,
+    "roi": 0.0363,
+    "t": 0.47,
+    "clv": 0.0053,
+    "clvT": 6.3
+   },
+   "passesDev": false,
+   "clvCandidate": true
+  },
+  "UK best Fri > Betfair fair +2%": {
+   "dev": {
+    "n": 84,
+    "roi": 0.054,
+    "t": 0.29,
+    "clv": -0.0036,
+    "clvT": -1.26
+   },
+   "holdout": {
+    "n": 135,
+    "roi": 0.0555,
+    "t": 0.38,
+    "clv": 0.0005,
+    "clvT": 0.22
+   },
+   "passesDev": false,
+   "clvCandidate": false
+  },
+  "UK best Fri > Betfair fair +4%": {
+   "dev": {
+    "n": 31,
+    "roi": -0.2287,
+    "t": -0.84,
+    "clv": -0.0104,
+    "clvT": -1.79
+   },
+   "holdout": {
+    "n": 48,
+    "roi": 0.1683,
+    "t": 0.67,
+    "clv": 0.0038,
+    "clvT": 0.79
+   },
+   "passesDev": false,
+   "clvCandidate": false
+  },
+  "O/U 2.5 B365 Fri > Betfair fair +2%": {
+   "dev": {
+    "n": 15,
+    "roi": -0.064,
+    "t": -0.24,
+    "clv": -0.0132,
+    "clvT": -1.29
+   },
+   "holdout": {
+    "n": 3,
+    "roi": -0.3667,
+    "t": -0.58,
+    "clv": 0.0071,
+    "clvT": 0.23
+   },
+   "passesDev": false,
+   "clvCandidate": false
+  }
+ }
+}

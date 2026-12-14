@@ -277,6 +277,32 @@ League Cup (Carabao Cup) ties are now on the site, predicted by the cross-league
 - **Fix:** `make-round.mjs` matched ESPN's "Paris FC" to Paris Saint-Germain, because "FC" was ignored. It now keeps "FC" when matching names.
 - **Gap:** no Bet365 price yet for Lyon v Marseille.
 
+## Edge lab, 14 Dec 2026 (tools/model/edge-lab.mjs, edge-lab-model.mjs)
+
+The owner asked for any route to an edge, unorthodox ones included. Each idea was written down before it was run, on a development period with a separate holdout looked at once. The holdout was re-run once more after a feed error was found: football-data's best-price column contains junk quotes such as 22.0 on Asian handicaps. Prices more than 25% above the sharp reference are now dropped. Results are in `data/model/edge-lab.json` and `data/model/edge-lab-model.json`.
+
+- **21 market strategies** were tested on 2021/22–2023/24, with a holdout of 2024/25 onwards. The Bonferroni bar was t > 2.8.
+  - **None made a proven profit.** The strategies were:
+    - soft bookmaker v Pinnacle
+    - best price, Betfair, over/under, Asian handicap
+    - favourites, draws, longshots, home underdogs, away favourites
+    - fading big clubs, following Pinnacle's steam
+    - lower leagues
+    - UK books v Betfair
+  - **Systematic losers:** all draws (-5.7% development, -4.1% holdout), longshots over 7.0 (-16% / -33%), home underdogs, and backing opponents of big clubs (-12% / -21%).
+  - **Positive closing-line value on the holdout:** Friday best prices more than 2% above Pinnacle's margin-free price had CLV +0.6 points (t 12), and over/under +1.4 points (t 5). Bet365 alone: +0.2 points (t 1.8). Profit stayed within noise.
+  - **Not usable now:** Pinnacle prices stop partway through 2025/26, and the "best price" includes bookmakers a UK punter can't use.
+  - **Betfair as the reference:** with Betfair Exchange in its place, the best of six UK books (Bet365, Betfred, BetVictor, bwin, Paddy Power, Sky Bet) showed no CLV. Development t was -1.3 (84 bets) and holdout t 0.2 (135 bets).
+- **Model v market:** pooling our model with Pinnacle's Friday price was fitted on 2023/24–2024/25.
+  - The best weight on our model was 0, overall, in top divisions and in the first six weeks of a season.
+  - The Championship chose 0.34 but did worse on test.
+  - Test log-loss: model 1.007, Pinnacle Friday 0.991.
+  - **The model adds no information to a sharp price.** It is left unchanged.
+- **Player props:** ESPN's player totals match football-data exactly: 28.3 shots, 9.4 on target and 22.7 fouls per game in 2026/27. So the grading is sound.
+  - Unibet's one-sided props ("1+ shots on target", "to be booked") are priced at about 38% implied against 25% actual.
+  - That margin is far larger than any gap the model finds, so prop value flags are not a betting signal.
+- **Conclusion:** nothing tested gives an edge a UK punter can act on. The model stays as a forecast, not a betting tool.
+
 ## Pending
 
 - **Round 2026-10-21-weekly:** 36 fixtures, Thu 22 to Wed 28 Oct. Grade them at the next weekly run.
