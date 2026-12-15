@@ -329,6 +329,17 @@ The owner asked for any route to an edge, unorthodox ones included. Each idea wa
     - expected profit from the close (up to +20% in the top quartile) far exceeded realised profit (+4% and +9%).
     - Against a soft-book average close, "beat the close" is a weak proxy. A sharp close (Pinnacle) would be needed, and it is no longer in the data.
 
+- **Batch 4** (`tools/model/edge-lab-4.mjs`, `data/model/edge-lab-4.json`): power de-margining throughout.
+  - **Totals and Asian handicap consensus:** Bet365's Friday price is rarely 2%+ above the margin-free average.
+    - Over/under: 5 development bets and 1 holdout bet.
+    - Asian handicap: 14 and 46 bets, -35% and -13%.
+    - When Bet365 does stand out on a handicap, the market moves against it. Holdout CLV was -2.2 points, t -4.8. These are stale lines, not value.
+  - **Lag** (the average shortened 5%+ but Bet365's closing price had not followed): 53 and 12 bets, -17% and -42%.
+  - **Fouls-committed props** (confirmed starters, 5%+ model edge): 10 development bets +39%, 13 holdout bets +6%. Far too few to judge.
+    - Not declared an edge. A forward test now runs in `grade-props.mjs` as `summary.fcStarters`, counting games from 16 Dec 2026 only.
+    - It is judged at t > 2 after 200+ bets.
+- **Running total:** 42 pre-registered strategies, plus the model-v-market test. No proven edge.
+
 ## Pending
 
 - **Round 2026-10-21-weekly:** 36 fixtures, Thu 22 to Wed 28 Oct. Grade them at the next weekly run.
