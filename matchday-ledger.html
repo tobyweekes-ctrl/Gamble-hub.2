@@ -208,6 +208,17 @@
   .replay-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;margin-top:8px;}
   .replay-grid div{background:var(--surface-2);border:1px solid var(--line);border-radius:10px;padding:7px 3px;text-align:center;font-size:10.5px;line-height:1.3;color:var(--ink-2);min-width:0;overflow-wrap:anywhere;}
   .replay-grid b{display:block;font-family:var(--font-head);font-size:16px;font-weight:800;color:var(--ink);margin-bottom:1px;}
+  .ip-in{display:grid;grid-template-columns:1fr auto;gap:8px 12px;align-items:center;margin:12px 0;font-size:14px;}
+  .ip-in input{width:58px;padding:6px;font-size:16px;}
+  .ip-in .pair{display:flex;gap:6px;align-items:center;}
+  .ip-in select{max-width:100%;}
+  .ip-tab{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0;}
+  .ip-tab td{padding:6px 4px;border-bottom:1px solid var(--line);}
+  .ip-tab td:nth-child(2),.ip-tab td:nth-child(3){text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;}
+  .ip-tab td:nth-child(3){color:var(--ink-2);}
+  .ip-check{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px;}
+  .ip-check select{flex:1 1 180px;min-width:0;}
+  .ip-check input{width:110px;font-size:16px;padding:6px;}
   .tr-note{font-size:12.5px;color:var(--ink-2);margin-top:10px;line-height:1.6;}
   .tr-note:first-child{margin-top:0;}
   .tr-note b{color:var(--ink);}
@@ -440,6 +451,7 @@
 
 
   <div id="liveRecord"></div>
+  <div id="inplayCalc"></div>
   <div id="trackRecord"></div>
 
   <div id="leagues"></div>
@@ -1306,6 +1318,7 @@ function render(){
   renderPropBoard();
   renderDisparities();
   renderLiveRecord();
+  renderInPlay();
   renderTrackRecord();
   renderLeagues();
   renderSlip();
@@ -1541,6 +1554,121 @@ function renderLiveRecord(){
       ${games.length>10 ? `<details class="edit-toggle"><summary>All ${games.length} graded games</summary><div class="lr-games">${games.slice(10).join('')}</div></details>` : ''}
     </div>
   </details>`;
+}
+
+// In-play calculator: fair prices from the current score and minute, using the
+// model's pre-match expected goals (the means of its scoreline grid). Remaining
+// goals are Poisson with the pre-match rate scaled by the share of goals still to
+// come: 45% of goals fall in the first half (about 47 minutes with stoppage time)
+// and 55% in the second (about 50). A red card is a rough adjustment: the team
+// down to ten scores at 0.75x its rate and the other side at 1.2x, per card.
+// Ignores game state (a trailing side attacking more), injuries and momentum.
+const inplay = { id:null, expH:null, expA:null, minute:60, hg:0, ag:0, redH:0, redA:0, sel:'h', odds:'' };
+function inplayGoalsShare(t){
+  t = Math.max(0, Math.min(95, t));
+  return t <= 45 ? 0.55 + 0.45 * Math.max(0, 47 - t) / 47 : 0.55 * Math.max(0, 95 - t) / 50;
+}
+function inplayDist(lambda, max){ const p=[]; let s=0; for(let k=0;k<max;k++){ p.push(poissonP(k, lambda)); s+=p[k]; } p.push(Math.max(0,1-s)); return p; }
+function inplayCalc(s){
+  const f = inplayGoalsShare(s.minute);
+  const lh = s.expH * f * Math.pow(0.75, s.redH) * Math.pow(1.2, s.redA);
+  const la = s.expA * f * Math.pow(0.75, s.redA) * Math.pow(1.2, s.redH);
+  const N = 12, ph = inplayDist(lh, N), pa = inplayDist(la, N);
+  const out = { lh, la, share:f, h:0, d:0, a:0, over:{}, btts:0, scores:[] };
+  for(let x=0;x<=N;x++) for(let y=0;y<=N;y++){
+    const p = ph[x]*pa[y], H = s.hg+x, A = s.ag+y;
+    if(H>A) out.h+=p; else if(H===A) out.d+=p; else out.a+=p;
+    if(H>0 && A>0) out.btts+=p;
+    out.scores.push({ H, A, p });
+  }
+  const tot = s.hg + s.ag;
+  for(let line = tot + 0.5; line <= tot + 3.5; line++){
+    let p = 0; for(let x=0;x<=N;x++) for(let y=0;y<=N;y++) if(tot+x+y>line) p += ph[x]*pa[y];
+    out.over[line] = p;
+  }
+  const L = lh + la;
+  out.nextH = L>0 ? lh/L*(1-Math.exp(-L)) : 0; out.nextA = L>0 ? la/L*(1-Math.exp(-L)) : 0; out.noMore = Math.exp(-L);
+  out.scores.sort((u,v)=>v.p-u.p); out.scores = out.scores.slice(0,6);
+  return out;
+}
+function inplayFixtures(){
+  return matches.filter(m=>!isFinished(m)).slice().sort((u,v)=>(u.kickoff<v.kickoff?-1:1)).map(m=>{
+    const mp = computeModelProbs(m);
+    if(!mp || !mp.grid) return null;
+    let eh=0, ea=0; mp.grid.forEach((row,x)=>row.forEach((p,y)=>{ eh+=x*p; ea+=y*p; }));
+    return { m, expH:+eh.toFixed(2), expA:+ea.toFixed(2) };
+  }).filter(Boolean);
+}
+const INPLAY_SELS = ['h','d','a','nh','na','none','btts','o0','u0','o1','u1','o2','u2','o3','u3'];
+function inplaySelections(r, H, A){
+  const lines = Object.keys(r.over).map(Number);
+  const lab = { h:[`${H} win`, r.h], d:['Draw', r.d], a:[`${A} win`, r.a], nh:[`${H} next goal`, r.nextH], na:[`${A} next goal`, r.nextA], none:['No more goals', r.noMore], btts:['Both teams to score', r.btts] };
+  lines.forEach((l,i)=>{ lab['o'+i] = [`Over ${l} goals`, r.over[l]]; lab['u'+i] = [`Under ${l} goals`, 1-r.over[l]]; });
+  return lab;
+}
+function inplayUpdate(box, list){
+  const cur = list.find(x=>x.m.id===inplay.id), m = cur.m;
+  const H = abbrev(m.home), A = abbrev(m.away);
+  const r = inplayCalc(inplay);
+  const pct = p => (p*100).toFixed(1)+'%';
+  const fair = p => p>0.001 ? (1/p).toFixed(2) : '–';
+  const row = (label, p) => `<tr><td>${escapeHTML(label)}</td><td><b>${pct(p)}</b></td><td>${fair(p)}</td></tr>`;
+  const lab = inplaySelections(r, H, A);
+  box.querySelectorAll('#ipSel option').forEach(o=>{ o.textContent = lab[o.value][0]; });
+  box.querySelectorAll('[data-team="h"]').forEach(e=>{ e.textContent = H; });
+  box.querySelectorAll('[data-team="a"]').forEach(e=>{ e.textContent = A; });
+  const sel = lab[inplay.sel], odds = parseFloat(inplay.odds), edge = odds>1 ? sel[1]*odds - 1 : null;
+  box.querySelector('#ipOut').innerHTML = `
+      <div class="tr-note">Goals still expected: ${escapeHTML(H)} ${r.lh.toFixed(2)}, ${escapeHTML(A)} ${r.la.toFixed(2)} (${Math.round(r.share*100)}% of a match's goals left).</div>
+      <table class="ip-tab"><tr><td><small>Selection</small></td><td><small>Chance</small></td><td><small>Fair odds</small></td></tr>
+        ${row(`${H} win`, r.h)}${row('Draw', r.d)}${row(`${A} win`, r.a)}
+        ${row(`${H} next goal`, r.nextH)}${row(`${A} next goal`, r.nextA)}${row('No more goals', r.noMore)}
+        ${Object.entries(r.over).map(([l,p])=>row(`Over ${l} goals`, p)).join('')}
+        ${row('Both teams to score', r.btts)}
+      </table>
+      <div class="scorelines-top3">Most likely final scores: ${r.scores.map(s=>`<span class="scoreline-chip">${s.H}-${s.A} <b>${Math.round(s.p*100)}%</b></span>`).join('')}</div>`;
+  box.querySelector('#ipEdge').innerHTML = edge==null ? '' : `<b>${escapeHTML(sel[0])} at ${odds.toFixed(2)}:</b> fair price ${fair(sel[1])}. ${edge>=0 ? `About ${(edge*100).toFixed(1)}% above fair, if the model's pre-match rates are right.` : `About ${(-edge*100).toFixed(1)}% below fair: the bookmaker's margin and more.`}`;
+}
+function renderInPlay(){
+  const box = document.getElementById('inplayCalc');
+  if(!box) return;
+  const list = inplayFixtures();
+  if(!list.length){ box.innerHTML=''; return; }
+  const ids = list.map(x=>x.m.id).join(',');
+  if(box.dataset.ids === ids && box.querySelector('#ipOut')){ inplayUpdate(box, list); return; }
+  box.dataset.ids = ids;
+  if(!list.some(x=>x.m.id===inplay.id)){ inplay.id = list[0].m.id; inplay.expH = list[0].expH; inplay.expA = list[0].expA; }
+  const num = (k, v, min, max, step) => `<input type="number" data-ip="${k}" value="${v}" min="${min}" max="${max}" step="${step||1}" inputmode="decimal" style="width:64px">`;
+  box.innerHTML = `<details class="track-record">
+    <summary>⏱️ In-play calculator: fair prices from the score and minute</summary>
+    <div class="tr-body">
+      <div class="ip-in"><label for="ipFixture" style="grid-column:1/-1">Game</label>
+        <select id="ipFixture" style="grid-column:1/-1">${list.map(x=>`<option value="${x.m.id}"${x.m.id===inplay.id?' selected':''}>${escapeHTML(x.m.home)} v ${escapeHTML(x.m.away)} · ${escapeHTML(formatKickoff(x.m.kickoff))}</option>`).join('')}</select>
+        <span>Minute <small>(46 = half-time)</small></span><span class="pair">${num('minute', inplay.minute, 0, 95)}</span>
+        <span>Score <span data-team="h"></span> – <span data-team="a"></span></span><span class="pair">${num('hg', inplay.hg, 0, 15)} – ${num('ag', inplay.ag, 0, 15)}</span>
+        <span>Red cards</span><span class="pair">${num('redH', inplay.redH, 0, 3)} – ${num('redA', inplay.redA, 0, 3)}</span>
+        <span>Pre-match expected goals</span><span class="pair">${num('expH', inplay.expH, 0, 6, 0.05)} – ${num('expA', inplay.expA, 0, 6, 0.05)}</span>
+      </div>
+      <div id="ipOut"></div>
+      <div class="ip-check"><label for="ipSel" style="flex-basis:100%">Check a price you're offered</label>
+        <select id="ipSel">${INPLAY_SELS.map(k=>`<option value="${k}"${k===inplay.sel?' selected':''}></option>`).join('')}</select>
+        <input id="ipOdds" type="number" step="0.01" min="1.01" inputmode="decimal" placeholder="decimal odds" value="${escapeHTML(inplay.odds)}" style="width:110px">
+      </div>
+      <div class="tr-note" id="ipEdge"></div>
+      <div class="tr-note">How it works: the model's pre-match expected goals, scaled by the share of goals still to come (45% fall in the first half, 55% in the second, stoppage time included), with goals arriving at random (Poisson). A red card is a rough adjustment (the side down to ten scores 25% less, the other side 20% more). It ignores game state (a team chasing the game attacks more), injuries and momentum, and the pre-match rates come from a model that has not beaten Bet365. In-play prices move within seconds and bookmakers suspend or delay bets, so treat this as a guide to what a price should be, not a proven edge.</div>
+    </div>
+  </details>`;
+  const upd = () => inplayUpdate(box, inplayFixtures());
+  box.querySelector('#ipFixture').addEventListener('change', e => {
+    const x = list.find(y=>y.m.id===e.target.value);
+    Object.assign(inplay, { id:x.m.id, expH:x.expH, expA:x.expA, hg:0, ag:0, redH:0, redA:0 });
+    box.querySelectorAll('input[data-ip]').forEach(i=>{ i.value = inplay[i.dataset.ip]; });
+    upd();
+  });
+  box.querySelectorAll('input[data-ip]').forEach(inp=>inp.addEventListener('input', e => { const v = parseFloat(e.target.value); if(!isNaN(v) && v>=0){ inplay[e.target.dataset.ip] = v; upd(); } }));
+  box.querySelector('#ipSel').addEventListener('change', e => { inplay.sel = e.target.value; upd(); });
+  box.querySelector('#ipOdds').addEventListener('input', e => { inplay.odds = e.target.value; upd(); });
+  upd();
 }
 
 function backtestNoteHTML(){
