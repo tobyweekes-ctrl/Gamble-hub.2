@@ -313,6 +313,22 @@ The owner asked for any route to an edge, unorthodox ones included. Each idea wa
     - The reverses, judged on the holdout only, lost too (-3% to -8%).
     - The market does not overreact in a way a bettor can beat after margin.
 
+- **Batch 3** (`tools/model/edge-lab-3.mjs`, `data/model/edge-lab-3.json`): the consensus strategy, re-tested with three ways of taking out the margin.
+  - **Benchmark calibration:**
+    - Proportional de-margining of the closing average is biased: favourites under 1.5 won 2.3–2.6 points more often than it says, and longshots less often.
+    - The power method is the best calibrated (every band within about 1.5 points, none with |t| above 1.7). Shin is close behind.
+    - So batch 2's "value" was partly a de-margining artefact.
+  - **With power de-margining:**
+    - Bets: 309 on development and 57 on the holdout.
+    - CLV is positive: t 5.9 and t 4.4.
+    - Profit: -14.5% on development, +23.6% on the holdout, so about -8% overall. Not proven.
+  - **Odds under 3.0:** clean CLV (+3.5 to +4.9 points), but only 11–18 holdout bets. That is about 5 a season, too few ever to prove.
+  - **Does CLV predict profit?** Only weakly. Pooled bets were split into quartiles by CLV:
+    - the lowest quartile lost most in both periods (-8%, then -36%);
+    - higher quartiles did not rank in order;
+    - expected profit from the close (up to +20% in the top quartile) far exceeded realised profit (+4% and +9%).
+    - Against a soft-book average close, "beat the close" is a weak proxy. A sharp close (Pinnacle) would be needed, and it is no longer in the data.
+
 ## Pending
 
 - **Round 2026-10-21-weekly:** 36 fixtures, Thu 22 to Wed 28 Oct. Grade them at the next weekly run.
