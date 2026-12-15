@@ -39,7 +39,7 @@ for (const e of latest.values()) {
     if (!p || !(p.start || p.subIn)) continue;
     const lu = e.lineups === 'confirmed' ? 'confirmed' : 'preLineups';
     if (r.mk === 'yc' && p.rc) { graded.push({ ...r, lu, won: true }); continue; } // "to get a card" includes reds
-    graded.push({ ...r, lu, won: (p[STAT[r.mk]] || 0) >= r.k, started: p.start });
+    graded.push({ ...r, lu, won: (p[STAT[r.mk]] || 0) >= r.k, started: p.start, ko: e.kickoff });
   }
 }
 const summary = {};
@@ -53,6 +53,15 @@ for (const mk of ['fc', 'sh', 'sot', 'yc', 'rc', 'all', 'confirmed', 'preLineups
   summary[mk] = { n: rows.length, logloss: +ll.toFixed(4), modelAvg: +(rows.reduce((s, r) => s + r.prob, 0) / rows.length).toFixed(3),
     actualRate: +(rows.filter(r => r.won).length / rows.length).toFixed(3), unibetAvg: +(rows.reduce((s, r) => s + 1 / r.odds, 0) / rows.length).toFixed(3),
     value5: value(0.05), value10: value(0.1) };
+}
+// Forward test registered 15 Dec 2026 (tools/model/edge-lab-4.mjs): fouls committed,
+// confirmed starters, model edge >= 5%, games from 16 Dec 2026 only. Judged at t > 2
+// after 200+ bets; until then it is not an edge.
+{
+  const b = graded.filter(r => r.mk === 'fc' && r.lu === 'confirmed' && r.started && Date.parse(r.ko) >= Date.parse('2026-12-16') && r.prob * r.odds - 1 >= 0.05);
+  const pnl = b.map(r => (r.won ? r.odds - 1 : -1)), n = pnl.length, m = n ? pnl.reduce((a, x) => a + x, 0) / n : null;
+  const sd = n > 1 ? Math.sqrt(pnl.reduce((a, x) => a + (x - m) ** 2, 0) / (n - 1)) : null;
+  summary.fcStarters = { from: '2026-12-16', bets: n, profit: +(m * n || 0).toFixed(2), roi: m != null ? +m.toFixed(3) : null, t: sd ? +(m / (sd / Math.sqrt(n))).toFixed(2) : null };
 }
 writeFileSync(path.join(root, 'data/props/graded.json'), JSON.stringify({ generatedAt: new Date().toISOString(), fixtures: latest.size, graded: graded.length, summary }, null, 1) + '\n');
 console.log(`graded ${graded.length} prop prices from ${latest.size} fixtures`);

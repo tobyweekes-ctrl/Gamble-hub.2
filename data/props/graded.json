@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T15:24:47.218Z",
+ "generatedAt": "2026-12-15T03:31:20.775Z",
  "fixtures": 412,
  "graded": 32935,
  "summary": {
@@ -138,6 +138,13 @@
     "profit": -15.61,
     "roi": -0.173
    }
+  },
+  "fcStarters": {
+   "from": "2026-12-16",
+   "bets": 0,
+   "profit": 0,
+   "roi": null,
+   "t": null
   }
  }
 }

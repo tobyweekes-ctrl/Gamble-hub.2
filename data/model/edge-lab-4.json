@@ -1,0 +1,95 @@
+{
+ "generatedAt": "2026-12-15T03:31:10.257Z",
+ "note": "batch 4; Bonferroni over 38 + 4 = 42 strategies, bar t > 3.0",
+ "strategies": {
+  "1a O/U 2.5: B365 Fri > avg fair +2%": {
+   "dev": {
+    "profit": {
+     "n": 5,
+     "mean": -0.23,
+     "t": -0.49
+    },
+    "clv": {
+     "n": 5,
+     "mean": -0.0089,
+     "t": -0.3
+    }
+   },
+   "holdout": {
+    "profit": {
+     "n": 1
+    },
+    "clv": {
+     "n": 1
+    }
+   }
+  },
+  "1b Asian handicap: B365 Fri > avg fair +2%": {
+   "dev": {
+    "profit": {
+     "n": 14,
+     "mean": -0.3464,
+     "t": -1.52
+    },
+    "clv": {
+     "n": 6,
+     "mean": 0.0042,
+     "t": 0.32
+    }
+   },
+   "holdout": {
+    "profit": {
+     "n": 46,
+     "mean": -0.1295,
+     "t": -0.97
+    },
+    "clv": {
+     "n": 29,
+     "mean": -0.0222,
+     "t": -4.82
+    }
+   }
+  },
+  "2 lag: avg shortened 5%+, B365 close > avg close fair": {
+   "dev": {
+    "profit": {
+     "n": 53,
+     "mean": -0.1696,
+     "t": -0.81
+    },
+    "clv": {
+     "n": 0
+    }
+   },
+   "holdout": {
+    "profit": {
+     "n": 12,
+     "mean": -0.4217,
+     "t": -1.54
+    },
+    "clv": {
+     "n": 0
+    }
+   }
+  }
+ },
+ "foulsProps": {
+  "dev": {
+   "profit": {
+    "n": 10,
+    "mean": 0.389,
+    "t": 1.18
+   },
+   "avgOdds": 2.27
+  },
+  "holdout": {
+   "profit": {
+    "n": 13,
+    "mean": 0.0615,
+    "t": 0.2
+   },
+   "avgOdds": 2.19
+  },
+  "forwardRule": "fouls committed, confirmed starters, model edge >= 5% at the last Unibet price before kick-off; tracked in data/props/graded.json summary.fcStarters; judged only on bets logged after 2026-12-15, at t > 2 after 200+ bets"
+ }
+}
