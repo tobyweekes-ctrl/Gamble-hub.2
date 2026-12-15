@@ -5709,5 +5709,160 @@
    "ESPN"
   ],
   "note": ""
+ },
+ "pl-20261213-arse-bour": {
+  "kickoff": "2026-12-13T14:00:00+00:00",
+  "score": [
+   4,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "pl-20261213-brig-ever": {
+  "kickoff": "2026-12-13T14:00:00+00:00",
+  "score": [
+   2,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "pl-20261213-sund-nott": {
+  "kickoff": "2026-12-13T14:00:00+00:00",
+  "score": [
+   2,
+   2
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261213-linc-norw": {
+  "kickoff": "2026-12-13T14:00:00+00:00",
+  "score": [
+   2,
+   2
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "sa-20261213-inte-tori": {
+  "kickoff": "2026-12-13T14:00:00+00:00",
+  "score": [
+   3,
+   3
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures"
+  ],
+  "note": "single source"
+ },
+ "bl-20261213-main-frei": {
+  "kickoff": "2026-12-13T14:30:00+00:00",
+  "score": [
+   1,
+   4
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "pl-20261213-cove-asto": {
+  "kickoff": "2026-12-13T16:30:00+00:00",
+  "score": [
+   0,
+   6
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "bl-20261213-hoff-baye": {
+  "kickoff": "2026-12-13T16:30:00+00:00",
+  "score": [
+   3,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "bl-20261213-werd-baye": {
+  "kickoff": "2026-12-13T18:30:00+00:00",
+  "score": [
+   0,
+   3
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "pl-20261213-crys-manc": {
+  "kickoff": "2026-12-13T19:00:00+00:00",
+  "score": [
+   2,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "sa-20261213-napo-acmi": {
+  "kickoff": "2026-12-13T19:45:00+00:00",
+  "score": [
+   1,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "l1-20261213-lyon-mars": {
+  "kickoff": "2026-12-13T19:45:00+00:00",
+  "score": [
+   1,
+   2
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "pl-20261214-hull-tott": {
+  "kickoff": "2026-12-14T20:00:00+00:00",
+  "score": [
+   2,
+   0
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
  }
 }
