@@ -5864,5 +5864,17 @@
    "ESPN"
   ],
   "note": ""
+ },
+ "elc-20261215-manc-brad": {
+  "kickoff": "2026-12-15T20:00:00+00:00",
+  "score": [
+   5,
+   0
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
  }
 }
