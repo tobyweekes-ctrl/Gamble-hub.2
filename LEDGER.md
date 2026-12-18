@@ -340,6 +340,25 @@ The owner asked for any route to an edge, unorthodox ones included. Each idea wa
     - It is judged at t > 2 after 200+ bets.
 - **Running total:** 42 pre-registered strategies, plus the model-v-market test. No proven edge.
 
+## Weekly build 18 Dec 2026 (round 2026-12-18-weekly)
+
+- **Missed runs:** the Thursday 17 Dec European-night updates (17:05 and 19:05) did not run. Their notifications reached the session only on Friday morning, so they were skipped as stale. This weekly run picked up their results.
+- **Results graded:** 20, all confirmed by BBC/ESPN or UEFA/ESPN.
+  - 18 Conference League ties (17 Dec). Notable: Atalanta 4-0 Mjällby, Monaco 6-0 Lincoln Red Imps, Panathinaikos 1-1 Brighton, Ajax 1-2 Getafe, Kauno Žalgiris 0-3 Freiburg.
+  - League Cup quarter-finals (16 Dec, 90-minute scores): Palace 1-0 Sunderland, Liverpool 4-2 Bournemouth.
+  - Man City 5-0 Bradford (15 Dec) was added on 16 Dec.
+- **Live record:** 610 graded games. Our favourite won 52.3%; Brier 0.586.
+  - On the 445 games with Bet365 prices logged, Bet365 was more accurate: 0.582 v 0.596.
+  - The blend fitter's verdict: no clear hold-out gain, so the weight is kept.
+- **Player props (34,859 graded):** value picks on confirmed starters, 520 bets, -16.9%.
+  - The fouls-committed forward test (from 16 Dec) has no bets yet.
+- **This round:** 30 fixtures.
+  - Premier League 10, Championship 12, Bundesliga 4, Serie A 4.
+  - Ligue 1 is on its winter break; there are no European games until February.
+- **Gaps:** none. Every fixture has a Bet365 price.
+- **Single source:** Inter 3-3 Torino (13 Dec) is still single source.
+- **Source conflicts:** none.
+
 ## Pending
 
 - **Round 2026-10-21-weekly:** 36 fixtures, Thu 22 to Wed 28 Oct. Grade them at the next weekly run.
