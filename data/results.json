@@ -5876,5 +5876,245 @@
    "ESPN"
   ],
   "note": ""
+ },
+ "uecl-20261217-atal-mjal": {
+  "kickoff": "2026-12-17T20:00:00+00:00",
+  "score": [
+   4,
+   0
+  ],
+  "sources": [
+   "match.uefa.com",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "uecl-20261217-brag-egna": {
+  "kickoff": "2026-12-17T20:00:00+00:00",
+  "score": [
+   4,
+   2
+  ],
+  "sources": [
+   "match.uefa.com",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "uecl-20261217-ajax-geta": {
+  "kickoff": "2026-12-17T20:00:00+00:00",
+  "score": [
+   1,
+   2
+  ],
+  "sources": [
+   "match.uefa.com",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "uecl-20261217-mona-lred": {
+  "kickoff": "2026-12-17T20:00:00+00:00",
+  "score": [
+   6,
+   0
+  ],
+  "sources": [
+   "match.uefa.com",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "uecl-20261217-midt-hajd": {
+  "kickoff": "2026-12-17T20:00:00+00:00",
+  "score": [
+   0,
+   0
+  ],
+  "sources": [
+   "match.uefa.com",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "uecl-20261217-crve-trab": {
+  "kickoff": "2026-12-17T20:00:00+00:00",
+  "score": [
+   2,
+   1
+  ],
+  "sources": [
+   "match.uefa.com",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "uecl-20261217-gent-bran": {
+  "kickoff": "2026-12-17T20:00:00+00:00",
+  "score": [
+   2,
+   0
+  ],
+  "sources": [
+   "match.uefa.com",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "uecl-20261217-pana-brig": {
+  "kickoff": "2026-12-17T20:00:00+00:00",
+  "score": [
+   1,
+   1
+  ],
+  "sources": [
+   "match.uefa.com",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "uecl-20261217-pafo-hear": {
+  "kickoff": "2026-12-17T20:00:00+00:00",
+  "score": [
+   0,
+   2
+  ],
+  "sources": [
+   "match.uefa.com",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "uecl-20261217-luga-sint": {
+  "kickoff": "2026-12-17T20:00:00+00:00",
+  "score": [
+   2,
+   0
+  ],
+  "sources": [
+   "match.uefa.com",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "uecl-20261217-twen-kair": {
+  "kickoff": "2026-12-17T20:00:00+00:00",
+  "score": [
+   1,
+   0
+  ],
+  "sources": [
+   "match.uefa.com",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "uecl-20261217-bora-riga": {
+  "kickoff": "2026-12-17T20:00:00+00:00",
+  "score": [
+   0,
+   6
+  ],
+  "sources": [
+   "match.uefa.com",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "uecl-20261217-univ-cope": {
+  "kickoff": "2026-12-17T20:00:00+00:00",
+  "score": [
+   0,
+   3
+  ],
+  "sources": [
+   "match.uefa.com",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "uecl-20261217-jabl-iber": {
+  "kickoff": "2026-12-17T20:00:00+00:00",
+  "score": [
+   1,
+   0
+  ],
+  "sources": [
+   "match.uefa.com",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "uecl-20261217-nord-kups": {
+  "kickoff": "2026-12-17T20:00:00+00:00",
+  "score": [
+   5,
+   1
+  ],
+  "sources": [
+   "match.uefa.com",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "uecl-20261217-inte-aarh": {
+  "kickoff": "2026-12-17T20:00:00+00:00",
+  "score": [
+   0,
+   0
+  ],
+  "sources": [
+   "match.uefa.com",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "uecl-20261217-cska-thun": {
+  "kickoff": "2026-12-17T20:00:00+00:00",
+  "score": [
+   4,
+   1
+  ],
+  "sources": [
+   "match.uefa.com",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "uecl-20261217-kaun-frei": {
+  "kickoff": "2026-12-17T20:00:00+00:00",
+  "score": [
+   0,
+   3
+  ],
+  "sources": [
+   "match.uefa.com",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "elc-20261216-crys-sund": {
+  "kickoff": "2026-12-16T19:30:00+00:00",
+  "score": [
+   1,
+   0
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "elc-20261216-live-afcb": {
+  "kickoff": "2026-12-16T20:00:00+00:00",
+  "score": [
+   4,
+   2
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
  }
 }
