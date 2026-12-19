@@ -6116,5 +6116,52 @@
    "ESPN"
   ],
   "note": ""
+ },
+ "sa-20261218-fros-lazi": {
+  "kickoff": "2026-12-18T17:30:00+00:00",
+  "score": [
+   2,
+   6
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "bl-20261218-baye-werd": {
+  "kickoff": "2026-12-18T19:30:00+00:00",
+  "score": [
+   2,
+   0
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "sa-20261218-lecc-inte": {
+  "kickoff": "2026-12-18T19:45:00+00:00",
+  "score": [
+   1,
+   5
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures"
+  ],
+  "note": "single source"
+ },
+ "ch-20261218-west-shef": {
+  "kickoff": "2026-12-18T20:00:00+00:00",
+  "score": [
+   2,
+   0
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
  }
 }
