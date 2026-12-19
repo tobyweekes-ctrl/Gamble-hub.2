@@ -6163,5 +6163,89 @@
    "ESPN"
   ],
   "note": ""
+ },
+ "pl-20261219-bren-newc": {
+  "kickoff": "2026-12-19T12:30:00+00:00",
+  "score": [
+   1,
+   4
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261219-birm-west": {
+  "kickoff": "2026-12-19T12:30:00+00:00",
+  "score": [
+   0,
+   2
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261219-bris-card": {
+  "kickoff": "2026-12-19T12:30:00+00:00",
+  "score": [
+   1,
+   4
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261219-mill-char": {
+  "kickoff": "2026-12-19T12:30:00+00:00",
+  "score": [
+   1,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261219-swan-pres": {
+  "kickoff": "2026-12-19T12:30:00+00:00",
+  "score": [
+   1,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261219-watf-bolt": {
+  "kickoff": "2026-12-19T12:30:00+00:00",
+  "score": [
+   3,
+   2
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "bl-20261219-baye-eint": {
+  "kickoff": "2026-12-19T14:30:00+00:00",
+  "score": [
+   4,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
  }
 }
