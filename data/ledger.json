@@ -29511,15 +29511,15 @@
   "league": "Premier League",
   "fixture": "Arsenal vs Manchester United",
   "kickoff": "2026-12-20T16:30:00+00:00",
-  "loggedAt": "2026-12-20T13:08:17.975Z",
+  "loggedAt": "2026-12-20T15:24:00.197Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-18-weekly@Sun 20 Dec 13:07 build 2026-12-20T13:08",
+  "seedVersion": "2026-12-18-weekly@Sun 20 Dec 15:23 build 2026-12-20T15:24",
   "market": {
    "h": 69,
-   "d": 17,
-   "a": 14
+   "d": 16,
+   "a": 15
   },
-  "btts": 55,
+  "btts": 56,
   "ou25": 66,
   "goalModel": {
    "h": 72.1,
@@ -29536,12 +29536,12 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Sun 20 Dec 13:07",
+   "source": "kickoff.co.uk match page (Bet365), Sun 20 Dec 15:23",
    "h": 1.38,
-   "d": 5.5,
-   "a": 7,
-   "bttsY": 1.7,
-   "bttsN": 2.05,
+   "d": 5.75,
+   "a": 6.5,
+   "bttsY": 1.67,
+   "bttsN": 2.1,
    "o25": 1.44,
    "u25": 2.75
   },
@@ -29558,9 +29558,9 @@
   "league": "Premier League",
   "fixture": "Chelsea vs Aston Villa",
   "kickoff": "2026-12-21T20:00:00+00:00",
-  "loggedAt": "2026-12-20T13:08:17.975Z",
+  "loggedAt": "2026-12-20T15:24:00.197Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-18-weekly@Sun 20 Dec 13:07 build 2026-12-20T13:08",
+  "seedVersion": "2026-12-18-weekly@Sun 20 Dec 15:23 build 2026-12-20T15:24",
   "market": {
    "h": 47,
    "d": 25,
@@ -29583,7 +29583,7 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Sun 20 Dec 13:07",
+   "source": "kickoff.co.uk match page (Bet365), Sun 20 Dec 15:23",
    "h": 2,
    "d": 3.8,
    "a": 3.4,
