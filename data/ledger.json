@@ -29363,7 +29363,10 @@
    "gfA": 1.298,
    "gaA": 1.732
   },
-  "result": null
+  "result": {
+   "home": 4,
+   "away": 0
+  }
  },
  {
   "id": "pl-20261220-nott-ever",
@@ -29410,7 +29413,10 @@
    "gfA": 1.265,
    "gaA": 1.398
   },
-  "result": null
+  "result": {
+   "home": 2,
+   "away": 1
+  }
  },
  {
   "id": "pl-20261220-sund-crys",
@@ -29457,7 +29463,10 @@
    "gfA": 1.365,
    "gaA": 1.898
   },
-  "result": null
+  "result": {
+   "home": 2,
+   "away": 2
+  }
  },
  {
   "id": "bl-20261220-frei-stut",
@@ -29504,7 +29513,10 @@
    "gfA": 1.682,
    "gaA": 1.759
   },
-  "result": null
+  "result": {
+   "home": 2,
+   "away": 1
+  }
  },
  {
   "id": "pl-20261220-arse-manc",
@@ -29551,7 +29563,10 @@
    "gfA": 1.332,
    "gaA": 1.765
   },
-  "result": null
+  "result": {
+   "home": 3,
+   "away": 2
+  }
  },
  {
   "id": "pl-20261221-chel-asto",
@@ -29598,6 +29613,9 @@
    "gfA": 1.598,
    "gaA": 1.465
   },
-  "result": null
+  "result": {
+   "home": 0,
+   "away": 2
+  }
  }
 ]
