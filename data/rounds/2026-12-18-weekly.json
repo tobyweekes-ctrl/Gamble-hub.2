@@ -1,6 +1,6 @@
 {
  "seedVersion": "2026-12-18-weekly",
- "dataUpdated": "Sun 20 Dec 15:23",
+ "dataUpdated": "Tue 22 Dec 17:09",
  "notes": [
   "Fri 18 Dec 08:49 to Fri 25 Dec 08:49. Premier League, Championship and Champions League in full; Bundesliga, Serie A and Ligue 1 games with a top-4 side.",
   "Fixtures and tables: BBC Sport. Prices: Bet365 via kickoff.co.uk match pages. Predictions: our own model (tools/model/)."
@@ -40311,5 +40311,5 @@
    }
   }
  ],
- "updateTag": "Sun 20 Dec 15:23"
+ "updateTag": "Tue 22 Dec 17:09"
 }

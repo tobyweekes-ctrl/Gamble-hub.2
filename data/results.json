@@ -6403,5 +6403,77 @@
    "ESPN"
   ],
   "note": ""
+ },
+ "pl-20261220-brig-ipsw": {
+  "kickoff": "2026-12-20T14:00:00+00:00",
+  "score": [
+   4,
+   0
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "pl-20261220-nott-ever": {
+  "kickoff": "2026-12-20T14:00:00+00:00",
+  "score": [
+   2,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "pl-20261220-sund-crys": {
+  "kickoff": "2026-12-20T14:00:00+00:00",
+  "score": [
+   2,
+   2
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "bl-20261220-frei-stut": {
+  "kickoff": "2026-12-20T14:30:00+00:00",
+  "score": [
+   2,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "pl-20261220-arse-manc": {
+  "kickoff": "2026-12-20T16:30:00+00:00",
+  "score": [
+   3,
+   2
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "pl-20261221-chel-asto": {
+  "kickoff": "2026-12-21T20:00:00+00:00",
+  "score": [
+   0,
+   2
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
  }
 }
