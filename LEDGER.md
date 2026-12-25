@@ -359,6 +359,24 @@ The owner asked for any route to an edge, unorthodox ones included. Each idea wa
 - **Single source:** Inter 3-3 Torino (13 Dec) is still single source.
 - **Source conflicts:** none.
 
+## Weekly build 25 Dec 2026 (round 2026-12-25-weekly)
+
+- **Results graded this run:** none new. The weekend's 32 results (19-21 Dec) were graded by the lineup-time and Tuesday runs, ending with Chelsea 0-2 Aston Villa. results.mjs: 0 added, 0 not found, 0 conflicts.
+- **Live record:** 532 graded games. Our favourite won 53.4%; Brier 0.584.
+  - On the 367 games with Bet365 prices logged, Bet365 was more accurate: 0.582 v 0.595.
+  - Counting note: earlier entries (e.g. 610 on 18 Dec) counted ledger entries, and a game logged more than once counted twice. From now on the count is unique games, as the site shows. There are 640 graded entries.
+  - fit-blend on 475 entries with a market price: market 0.578, current blend 0.580, goal model 0.590. Hold-out best market weight 1.00; no clear gain over 0.7, so the weight is kept.
+- **Player props:** 4,044 Unibet prices loaded for 42 fixtures. No new grading (no games since 21 Dec). The fouls-committed forward test still has no bets.
+- **This round:** 44 fixtures, 26-30 Dec.
+  - Premier League 20, Championship 24.
+  - Bundesliga, Serie A and Ligue 1 are on their winter breaks. There are no European or League Cup games in the window.
+- **Gaps:** 12 Championship games on 29 Dec have no Bet365 price yet: Wrexham v Blackburn, Bristol City v Stoke, Burnley v Lincoln, Derby v Sheffield United, Middlesbrough v Bolton, Millwall v Portsmouth, Norwich v Charlton, Swansea v QPR, Watford v Wolves, West Brom v Preston, Birmingham v Cardiff, Southampton v West Ham. Two Championship fixtures have no Unibet player prices.
+- **Biggest model-v-Bet365 gaps** (bets to check, not value: the edge lab found no proven edge, and the fitted model weight against the market is 1.00 market):
+  - Coventry v Chelsea (27 Dec): Coventry 4.5, model 28% v market 21%.
+  - Blackburn v Birmingham (26 Dec): Blackburn 3.6, model 32% v 26%.
+  - Aston Villa v Leeds (26 Dec): Leeds 3.4, model 33% v 28%.
+- **Source conflicts:** none.
+
 ## Pending
 
 - **Round 2026-10-21-weekly:** 36 fixtures, Thu 22 to Wed 28 Oct. Grade them at the next weekly run.
