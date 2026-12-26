@@ -6475,5 +6475,41 @@
    "ESPN"
   ],
   "note": ""
+ },
+ "pl-20261226-asto-leed": {
+  "kickoff": "2026-12-26T12:30:00+00:00",
+  "score": [
+   2,
+   0
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261226-bolt-burn": {
+  "kickoff": "2026-12-26T12:30:00+00:00",
+  "score": [
+   2,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261226-shef-midd": {
+  "kickoff": "2026-12-26T12:30:00+00:00",
+  "score": [
+   1,
+   0
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
  }
 }
