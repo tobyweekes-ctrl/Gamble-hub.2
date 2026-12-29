@@ -377,6 +377,30 @@ The owner asked for any route to an edge, unorthodox ones included. Each idea wa
   - Aston Villa v Leeds (26 Dec): Leeds 3.4, model 33% v 28%.
 - **Source conflicts:** none.
 
+## Draw lab, 29 Dec 2026 (tools/model/draw-lab.mjs, data/model/draw-lab.json)
+
+The owner asked whether the model should lean towards draws. On the live record (554 games) the model gave draws 23.0% against 24.2% actual, which is too few games to decide. So this was a pre-registered test on the walk-forward backtest instead: fitted on 2023/24-2024/25 (3,848 games), scored on 2025/26 and 2026/27 to date (2,782 games).
+
+- **Variants:** V0 is the current calibration (temperature 1.06, draw multiplier 1.12). V1 adds a draw shift by closeness and expected total goals. V2 adds a draw multiplier per league. V3 combines V1 and V2. The adoption rule was: test log-loss must beat V0 with a 95% bootstrap interval clear of zero.
+- **Result: no variant passed, so V0 is kept.**
+  - V1 came closest: -0.0005, with an interval from -0.0012 to +0.0003.
+  - The per-league versions did better on validation and worse on test. That is overfitting.
+- **What the test shows about draws:** over the test seasons the model already gives draws slightly *more* than they happen (26.1% predicted v 25.6% actual; Bet365 25.1%). It is too spread out rather than too low:
+  - When the model rated a draw above 30%, 28.8% were draws.
+  - When it rated a draw under 22%, 20.8% were draws.
+  - The live shortfall comes from that low end: games with a clear favourite draw a little more often than the model says.
+- **Betting check:** backing the draw at Bet365 whenever the model said it was value (model chance × odds > 1.05) lost 14.5% per bet over 590 bets (V0). Under V1 it still lost 5.8%. So "lean draw" is not an edge. Favourite-or-draw double chances remain fine as likely-to-land picks, but not as value.
+- **Next (research queue):** squeezing the draw chance towards the average was not pre-registered, so it can't be adopted from this test. It goes into the queue as a forward test on 2027 games.
+
+## Research queue
+
+The owner gave free rein to try changes (29 Dec 2026). Each item is pre-registered before it runs, fitted on validation seasons and adopted only on a clear test-season gain. Results go in this file.
+
+1. **Draw compression:** squeeze the draw chance towards the league average (one parameter). Fit on 2023/24-2025/26 and score on 2026/27 games from January 2027.
+2. **Home advantage drift:** is home advantage this season lower than the model's fixed Elo home bonus of 80 and the goals-model home factor? Test a season-to-date home factor fitted walk-forward.
+3. **Referee cards:** add the referee's card rate to the player yellow-card model, if the referee is known at lineup time. Graded against Unibet card props.
+4. **Fouls forward test** (running since 16 Dec): judge at t > 2 after 200 or more bets.
+
 ## Pending
 
 - **Round 2026-10-21-weekly:** 36 fixtures, Thu 22 to Wed 28 Oct. Grade them at the next weekly run.
