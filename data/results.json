@@ -6703,5 +6703,41 @@
    "ESPN"
   ],
   "note": ""
+ },
+ "pl-20261227-cove-chel": {
+  "kickoff": "2026-12-27T14:00:00+00:00",
+  "score": [
+   1,
+   3
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "pl-20261227-manc-nott": {
+  "kickoff": "2026-12-27T16:30:00+00:00",
+  "score": [
+   2,
+   0
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "pl-20261227-crys-arse": {
+  "kickoff": "2026-12-27T19:00:00+00:00",
+  "score": [
+   1,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
  }
 }
