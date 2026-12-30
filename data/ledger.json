@@ -31473,13 +31473,13 @@
   "league": "Premier League",
   "fixture": "Coventry City vs Brentford",
   "kickoff": "2026-12-30T19:30:00+00:00",
-  "loggedAt": "2026-12-30T17:08:49.081Z",
+  "loggedAt": "2026-12-30T19:08:57.115Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-25-weekly@Wed 30 Dec 17:08 build 2026-12-30T17:08",
+  "seedVersion": "2026-12-25-weekly@Wed 30 Dec 19:08 build 2026-12-30T19:08",
   "market": {
-   "h": 21,
-   "d": 23,
-   "a": 56
+   "h": 22,
+   "d": 24,
+   "a": 54
   },
   "btts": 58,
   "ou25": 59,
@@ -31494,14 +31494,14 @@
    "expH": 1.271,
    "expA": 1.787
   },
-  "confidence": "medium",
+  "confidence": "high",
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Wed 30 Dec 17:08",
-   "h": 4.5,
-   "d": 4.1,
-   "a": 1.7,
+   "source": "kickoff.co.uk match page (Bet365), Wed 30 Dec 19:08",
+   "h": 4.33,
+   "d": 4,
+   "a": 1.75,
    "bttsY": 1.62,
    "bttsN": 2.2,
    "o25": 1.62,
@@ -31520,16 +31520,16 @@
   "league": "Premier League",
   "fixture": "Crystal Palace vs Bournemouth",
   "kickoff": "2026-12-30T19:30:00+00:00",
-  "loggedAt": "2026-12-30T17:08:49.081Z",
+  "loggedAt": "2026-12-30T19:08:57.115Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-25-weekly@Wed 30 Dec 17:08 build 2026-12-30T17:08",
+  "seedVersion": "2026-12-25-weekly@Wed 30 Dec 19:08 build 2026-12-30T19:08",
   "market": {
    "h": 27,
-   "d": 27,
-   "a": 46
+   "d": 26,
+   "a": 47
   },
-  "btts": 56,
-  "ou25": 53,
+  "btts": 58,
+  "ou25": 55,
   "goalModel": {
    "h": 27.4,
    "d": 24.8,
@@ -31541,18 +31541,18 @@
    "expH": 1.328,
    "expA": 1.74
   },
-  "confidence": "medium",
+  "confidence": "high",
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Wed 30 Dec 17:08",
+   "source": "kickoff.co.uk match page (Bet365), Wed 30 Dec 19:08",
    "h": 3.5,
    "d": 3.6,
-   "a": 2.05,
-   "bttsY": 1.67,
-   "bttsN": 2.1,
-   "o25": 1.8,
-   "u25": 2
+   "a": 2,
+   "bttsY": 1.62,
+   "bttsN": 2.2,
+   "o25": 1.73,
+   "u25": 2.1
   },
   "inputs": {
    "gfH": 1.395,
@@ -31567,9 +31567,9 @@
   "league": "Premier League",
   "fixture": "Fulham vs Arsenal",
   "kickoff": "2026-12-30T19:30:00+00:00",
-  "loggedAt": "2026-12-30T17:08:49.081Z",
+  "loggedAt": "2026-12-30T19:08:57.115Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-25-weekly@Wed 30 Dec 17:08 build 2026-12-30T17:08",
+  "seedVersion": "2026-12-25-weekly@Wed 30 Dec 19:08 build 2026-12-30T19:08",
   "market": {
    "h": 14,
    "d": 23,
@@ -31588,11 +31588,11 @@
    "expH": 0.86,
    "expA": 1.599
   },
-  "confidence": "medium",
+  "confidence": "high",
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Wed 30 Dec 17:08",
+   "source": "kickoff.co.uk match page (Bet365), Wed 30 Dec 19:08",
    "h": 6.75,
    "d": 4.2,
    "a": 1.5,
@@ -31614,16 +31614,16 @@
   "league": "Premier League",
   "fixture": "Manchester United vs Sunderland",
   "kickoff": "2026-12-30T19:30:00+00:00",
-  "loggedAt": "2026-12-30T17:08:49.081Z",
+  "loggedAt": "2026-12-30T19:08:57.115Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-25-weekly@Wed 30 Dec 17:08 build 2026-12-30T17:08",
+  "seedVersion": "2026-12-25-weekly@Wed 30 Dec 19:08 build 2026-12-30T19:08",
   "market": {
    "h": 62,
    "d": 22,
    "a": 16
   },
-  "btts": 52,
-  "ou25": 55,
+  "btts": 53,
+  "ou25": 59,
   "goalModel": {
    "h": 55.2,
    "d": 23.9,
@@ -31635,18 +31635,18 @@
    "expH": 1.847,
    "expA": 1.152
   },
-  "confidence": "medium",
+  "confidence": "high",
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Wed 30 Dec 17:08",
-   "h": 1.53,
-   "d": 4.2,
+   "source": "kickoff.co.uk match page (Bet365), Wed 30 Dec 19:08",
+   "h": 1.5,
+   "d": 4.33,
    "a": 6,
-   "bttsY": 1.8,
-   "bttsN": 1.95,
-   "o25": 1.73,
-   "u25": 2.1
+   "bttsY": 1.75,
+   "bttsN": 2,
+   "o25": 1.62,
+   "u25": 2.3
   },
   "inputs": {
    "gfH": 1.364,
@@ -31661,13 +31661,13 @@
   "league": "Premier League",
   "fixture": "Newcastle United vs Nottingham Forest",
   "kickoff": "2026-12-30T19:30:00+00:00",
-  "loggedAt": "2026-12-30T17:08:49.081Z",
+  "loggedAt": "2026-12-30T19:08:57.115Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-25-weekly@Wed 30 Dec 17:08 build 2026-12-30T17:08",
+  "seedVersion": "2026-12-25-weekly@Wed 30 Dec 19:08 build 2026-12-30T19:08",
   "market": {
-   "h": 48,
+   "h": 49,
    "d": 26,
-   "a": 26
+   "a": 25
   },
   "btts": 56,
   "ou25": 55,
@@ -31682,14 +31682,14 @@
    "expH": 1.49,
    "expA": 1.26
   },
-  "confidence": "medium",
+  "confidence": "high",
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Wed 30 Dec 17:08",
-   "h": 1.95,
-   "d": 3.6,
-   "a": 3.7,
+   "source": "kickoff.co.uk match page (Bet365), Wed 30 Dec 19:08",
+   "h": 1.91,
+   "d": 3.7,
+   "a": 3.8,
    "bttsY": 1.67,
    "bttsN": 2.1,
    "o25": 1.73,
@@ -31708,16 +31708,16 @@
   "league": "Premier League",
   "fixture": "Aston Villa vs Liverpool",
   "kickoff": "2026-12-30T20:15:00+00:00",
-  "loggedAt": "2026-12-30T17:08:49.081Z",
+  "loggedAt": "2026-12-30T19:08:57.115Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-25-weekly@Wed 30 Dec 17:08 build 2026-12-30T17:08",
+  "seedVersion": "2026-12-25-weekly@Wed 30 Dec 19:08 build 2026-12-30T19:08",
   "market": {
    "h": 38,
    "d": 25,
    "a": 37
   },
-  "btts": 69,
-  "ou25": 68,
+  "btts": 66,
+  "ou25": 66,
   "goalModel": {
    "h": 35.7,
    "d": 25.6,
@@ -31733,14 +31733,14 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Wed 30 Dec 17:08",
+   "source": "kickoff.co.uk match page (Bet365), Wed 30 Dec 19:08",
    "h": 2.5,
    "d": 3.8,
    "a": 2.55,
-   "bttsY": 1.36,
-   "bttsN": 3,
-   "o25": 1.4,
-   "u25": 3
+   "bttsY": 1.4,
+   "bttsN": 2.75,
+   "o25": 1.44,
+   "u25": 2.75
   },
   "inputs": {
    "gfH": 1.614,
@@ -31755,15 +31755,15 @@
   "league": "Premier League",
   "fixture": "Ipswich Town vs Chelsea",
   "kickoff": "2026-12-30T20:15:00+00:00",
-  "loggedAt": "2026-12-30T17:08:49.081Z",
+  "loggedAt": "2026-12-30T19:08:57.115Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2026-12-25-weekly@Wed 30 Dec 17:08 build 2026-12-30T17:08",
+  "seedVersion": "2026-12-25-weekly@Wed 30 Dec 19:08 build 2026-12-30T19:08",
   "market": {
-   "h": 19,
+   "h": 20,
    "d": 24,
-   "a": 57
+   "a": 56
   },
-  "btts": 52,
+  "btts": 53,
   "ou25": 53,
   "goalModel": {
    "h": 24.8,
@@ -31780,12 +31780,12 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), Wed 30 Dec 17:08",
-   "h": 5,
+   "source": "kickoff.co.uk match page (Bet365), Wed 30 Dec 19:08",
+   "h": 4.75,
    "d": 3.9,
-   "a": 1.67,
-   "bttsY": 1.8,
-   "bttsN": 1.95,
+   "a": 1.7,
+   "bttsY": 1.75,
+   "bttsN": 2,
    "o25": 1.8,
    "u25": 2
   },
