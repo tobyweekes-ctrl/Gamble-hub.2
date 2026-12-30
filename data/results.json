@@ -6739,5 +6739,185 @@
    "ESPN"
   ],
   "note": ""
+ },
+ "ch-20261229-wrex-blac": {
+  "kickoff": "2026-12-29T18:00:00+00:00",
+  "score": [
+   0,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "pl-20261229-hull-leed": {
+  "kickoff": "2026-12-29T19:30:00+00:00",
+  "score": [
+   0,
+   5
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "pl-20261229-tott-brig": {
+  "kickoff": "2026-12-29T19:30:00+00:00",
+  "score": [
+   1,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261229-bris-stok": {
+  "kickoff": "2026-12-29T19:45:00+00:00",
+  "score": [
+   0,
+   3
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261229-burn-linc": {
+  "kickoff": "2026-12-29T19:45:00+00:00",
+  "score": [
+   1,
+   0
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261229-derb-shef": {
+  "kickoff": "2026-12-29T19:45:00+00:00",
+  "score": [
+   2,
+   2
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261229-midd-bolt": {
+  "kickoff": "2026-12-29T19:45:00+00:00",
+  "score": [
+   3,
+   2
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261229-mill-port": {
+  "kickoff": "2026-12-29T19:45:00+00:00",
+  "score": [
+   4,
+   2
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261229-norw-char": {
+  "kickoff": "2026-12-29T19:45:00+00:00",
+  "score": [
+   1,
+   0
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261229-swan-quee": {
+  "kickoff": "2026-12-29T19:45:00+00:00",
+  "score": [
+   2,
+   2
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261229-watf-wolv": {
+  "kickoff": "2026-12-29T19:45:00+00:00",
+  "score": [
+   0,
+   0
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261229-west-pres": {
+  "kickoff": "2026-12-29T19:45:00+00:00",
+  "score": [
+   0,
+   6
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261229-birm-card": {
+  "kickoff": "2026-12-29T20:00:00+00:00",
+  "score": [
+   3,
+   4
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "pl-20261229-ever-manc": {
+  "kickoff": "2026-12-29T20:15:00+00:00",
+  "score": [
+   0,
+   0
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "ch-20261229-sout-west": {
+  "kickoff": "2026-12-29T20:15:00+00:00",
+  "score": [
+   0,
+   3
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
  }
 }
