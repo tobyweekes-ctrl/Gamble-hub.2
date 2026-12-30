@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-29T19:09:29.606Z",
+ "generatedAt": "2026-12-30T17:08:50.710Z",
  "fixtures": 501,
- "graded": 40358,
+ "graded": 41528,
  "summary": {
   "fc": {
-   "n": 8972,
-   "logloss": 0.5454,
+   "n": 9137,
+   "logloss": 0.5453,
    "modelAvg": 0.36,
-   "actualRate": 0.347,
+   "actualRate": 0.346,
    "unibetAvg": 0.566,
    "value5": {
-    "bets": 47,
-    "profit": 5.52,
-    "roi": 0.117
+    "bets": 48,
+    "profit": 4.52,
+    "roi": 0.094
    },
    "value10": {
     "bets": 15,
@@ -21,42 +21,42 @@
    }
   },
   "sh": {
-   "n": 10864,
-   "logloss": 0.5185,
+   "n": 11137,
+   "logloss": 0.5182,
    "modelAvg": 0.316,
-   "actualRate": 0.32,
+   "actualRate": 0.319,
    "unibetAvg": 0.485,
    "value5": {
-    "bets": 277,
-    "profit": -51.12,
-    "roi": -0.185
+    "bets": 280,
+    "profit": -54.12,
+    "roi": -0.193
    },
    "value10": {
-    "bets": 190,
-    "profit": -31.38,
-    "roi": -0.165
+    "bets": 191,
+    "profit": -32.38,
+    "roi": -0.17
    }
   },
   "sot": {
-   "n": 10053,
-   "logloss": 0.4799,
+   "n": 10444,
+   "logloss": 0.4794,
    "modelAvg": 0.232,
-   "actualRate": 0.233,
+   "actualRate": 0.232,
    "unibetAvg": 0.353,
    "value5": {
-    "bets": 401,
-    "profit": -79.91,
-    "roi": -0.199
+    "bets": 410,
+    "profit": -82.86,
+    "roi": -0.202
    },
    "value10": {
-    "bets": 288,
-    "profit": -55.85,
-    "roi": -0.194
+    "bets": 295,
+    "profit": -58.95,
+    "roi": -0.2
    }
   },
   "yc": {
-   "n": 6829,
-   "logloss": 0.4274,
+   "n": 7106,
+   "logloss": 0.4288,
    "modelAvg": 0.139,
    "actualRate": 0.158,
    "unibetAvg": 0.266,
@@ -72,8 +72,8 @@
    }
   },
   "rc": {
-   "n": 3640,
-   "logloss": 0.0357,
+   "n": 3704,
+   "logloss": 0.0352,
    "modelAvg": 0.006,
    "actualRate": 0.006,
    "unibetAvg": 0.031,
@@ -89,54 +89,54 @@
    }
   },
   "all": {
-   "n": 40358,
-   "logloss": 0.4559,
+   "n": 41528,
+   "logloss": 0.456,
    "modelAvg": 0.247,
-   "actualRate": 0.249,
+   "actualRate": 0.248,
    "unibetAvg": 0.392,
    "value5": {
-    "bets": 736,
-    "profit": -121.81,
-    "roi": -0.166
+    "bets": 749,
+    "profit": -128.76,
+    "roi": -0.172
    },
    "value10": {
-    "bets": 499,
-    "profit": -76.48,
-    "roi": -0.153
+    "bets": 507,
+    "profit": -80.58,
+    "roi": -0.159
    }
   },
   "confirmed": {
-   "n": 25747,
-   "logloss": 0.4555,
+   "n": 26612,
+   "logloss": 0.4558,
    "modelAvg": 0.241,
-   "actualRate": 0.253,
-   "unibetAvg": 0.385,
+   "actualRate": 0.252,
+   "unibetAvg": 0.384,
    "value5": {
-    "bets": 556,
-    "profit": -97.69,
-    "roi": -0.176
+    "bets": 565,
+    "profit": -100.64,
+    "roi": -0.178
    },
    "value10": {
-    "bets": 392,
-    "profit": -70.07,
-    "roi": -0.179
+    "bets": 399,
+    "profit": -73.17,
+    "roi": -0.183
    }
   },
   "preLineups": {
-   "n": 14611,
-   "logloss": 0.4567,
+   "n": 14916,
+   "logloss": 0.4564,
    "modelAvg": 0.257,
-   "actualRate": 0.24,
-   "unibetAvg": 0.405,
+   "actualRate": 0.239,
+   "unibetAvg": 0.406,
    "value5": {
-    "bets": 180,
-    "profit": -24.12,
-    "roi": -0.134
+    "bets": 184,
+    "profit": -28.12,
+    "roi": -0.153
    },
    "value10": {
-    "bets": 107,
-    "profit": -6.41,
-    "roi": -0.06
+    "bets": 108,
+    "profit": -7.41,
+    "roi": -0.069
    }
   },
   "fcStarters": {
