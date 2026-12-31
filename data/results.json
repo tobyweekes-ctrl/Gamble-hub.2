@@ -6919,5 +6919,89 @@
    "ESPN"
   ],
   "note": ""
+ },
+ "pl-20261230-cove-bren": {
+  "kickoff": "2026-12-30T19:30:00+00:00",
+  "score": [
+   1,
+   3
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "pl-20261230-crys-bour": {
+  "kickoff": "2026-12-30T19:30:00+00:00",
+  "score": [
+   0,
+   2
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "pl-20261230-fulh-arse": {
+  "kickoff": "2026-12-30T19:30:00+00:00",
+  "score": [
+   1,
+   2
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "pl-20261230-manc-sund": {
+  "kickoff": "2026-12-30T19:30:00+00:00",
+  "score": [
+   2,
+   0
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "pl-20261230-newc-nott": {
+  "kickoff": "2026-12-30T19:30:00+00:00",
+  "score": [
+   2,
+   2
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "pl-20261230-asto-live": {
+  "kickoff": "2026-12-30T20:15:00+00:00",
+  "score": [
+   2,
+   5
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "pl-20261230-ipsw-chel": {
+  "kickoff": "2026-12-30T20:15:00+00:00",
+  "score": [
+   0,
+   4
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
  }
 }

@@ -31513,7 +31513,10 @@
    "gfA": 1.614,
    "gaA": 1.239
   },
-  "result": null
+  "result": {
+   "home": 1,
+   "away": 3
+  }
  },
  {
   "id": "pl-20261230-crys-bour",
@@ -31560,7 +31563,10 @@
    "gfA": 1.395,
    "gaA": 1.395
   },
-  "result": null
+  "result": {
+   "home": 0,
+   "away": 2
+  }
  },
  {
   "id": "pl-20261230-fulh-arse",
@@ -31607,7 +31613,10 @@
    "gfA": 1.583,
    "gaA": 1.145
   },
-  "result": null
+  "result": {
+   "home": 1,
+   "away": 2
+  }
  },
  {
   "id": "pl-20261230-manc-sund",
@@ -31654,7 +31663,10 @@
    "gfA": 1.145,
    "gaA": 1.489
   },
-  "result": null
+  "result": {
+   "home": 2,
+   "away": 0
+  }
  },
  {
   "id": "pl-20261230-newc-nott",
@@ -31701,7 +31713,10 @@
    "gfA": 1.239,
    "gaA": 1.364
   },
-  "result": null
+  "result": {
+   "home": 2,
+   "away": 2
+  }
  },
  {
   "id": "pl-20261230-asto-live",
@@ -31748,7 +31763,10 @@
    "gfA": 1.427,
    "gaA": 1.208
   },
-  "result": null
+  "result": {
+   "home": 2,
+   "away": 5
+  }
  },
  {
   "id": "pl-20261230-ipsw-chel",
@@ -31795,6 +31813,9 @@
    "gfA": 1.645,
    "gaA": 1.614
   },
-  "result": null
+  "result": {
+   "home": 0,
+   "away": 4
+  }
  }
 ]
