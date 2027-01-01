@@ -392,6 +392,27 @@ The owner asked whether the model should lean towards draws. On the live record 
 - **Betting check:** backing the draw at Bet365 whenever the model said it was value (model chance × odds > 1.05) lost 14.5% per bet over 590 bets (V0). Under V1 it still lost 5.8%. So "lean draw" is not an edge. Favourite-or-draw double chances remain fine as likely-to-land picks, but not as value.
 - **Next (research queue):** squeezing the draw chance towards the average was not pre-registered, so it can't be adopted from this test. It goes into the queue as a forward test on 2027 games.
 
+## Weekly build 1 Jan 2027 (round 2027-01-01-weekly)
+
+- **Results graded this run:** none new. The 22 results from 29-30 Dec were graded by the Wednesday and Thursday runs (favourite won 6 of 15 on 29 Dec, 6 of 7 on 30 Dec). results.mjs: 0 added, 0 not found, 0 conflicts.
+- **Live record:** 576 graded games. Our favourite won 52.8%; Brier 0.589.
+  - On the 411 games with Bet365 prices logged, Bet365 was more accurate: 0.590 v 0.602.
+  - fit-blend: hold-out best market weight 1.00; no clear gain over 0.7 (difference -0.002, 95% CI -0.006 to 0.003), so the weight is kept.
+- **Monthly backtests (first Friday):**
+  - Domestic, 2,804 test games (2025/26-2026/27): model Brier 0.607, log-loss 1.0135; Bet365 pre-match 0.5985 / 1.0007; closing 0.5977. Calibration made little difference (1.0137 uncalibrated). The fitted model weight against Bet365 is still 0. Betting its edges lost money.
+  - Cross-league: refitted on 5,261 UEFA matches (calibration T 1.12, kd 1.02).
+  - Lineups: 2,938 new matches with lineups fetched, 0 failed. Player props: the model beats position averages on shots, fouls and bookings. For red cards the position average is still better, so it is still used.
+- **Player props:** 5,617 Unibet prices loaded for 42 of 43 fixtures. No new grading this run (Wednesday's prices were graded on Thursday).
+- **This round:** 43 fixtures, 1-7 Jan.
+  - Premier League 20, Championship 12, Serie A 7, Ligue 1 4.
+  - The Bundesliga is still on its winter break. There are no European or League Cup games in the 30-day window.
+- **Gaps:** Brest v Marseille (Ligue 1) has no Bet365 price yet. One fixture has no Unibet player prices.
+- **Biggest model-v-Bet365 gaps** (bets to check, not value: the edge lab found no proven edge):
+  - Lazio v Inter (6 Jan): Inter 2.4, model 50% v market 39%.
+  - Lens v PSG (3 Jan): Lens 5.25, model 26% v 18%.
+  - Brighton v Man Utd (2 Jan): Brighton 1.85, model 60% v 51%.
+- **Source conflicts:** none.
+
 ## Research queue
 
 The owner gave free rein to try changes (29 Dec 2026). Each item is pre-registered before it runs, fitted on validation seasons and adopted only on a clear test-season gain. Results go in this file.

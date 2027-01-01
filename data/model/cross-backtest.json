@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T08:52:57.914Z",
+ "generatedAt": "2027-01-01T08:50:10.342Z",
  "settings": {
   "xi": 0.001,
   "sigma": 0.4,
@@ -104,199 +104,199 @@
    "2025/26",
    "2026/27 so far"
   ],
-  "n": 2545,
+  "n": 2617,
   "x12": {
-   "logloss": 0.9478,
-   "baseLogloss": 1.0397,
+   "logloss": 0.9479,
+   "baseLogloss": 1.0405,
    "brier": 0.5606,
-   "baseBrier": 0.6268
+   "baseBrier": 0.6273
   },
   "btts": {
-   "logloss": 0.7006,
+   "logloss": 0.7001,
    "base": 0.6933
   },
   "o25": {
-   "logloss": 0.6824,
-   "base": 0.6895
+   "logloss": 0.6815,
+   "base": 0.6892
   },
   "homeWinCalibration": [
    {
     "predicted": 6.5,
-    "actual": 14.5,
-    "n": 62
+    "actual": 13.8,
+    "n": 65
    },
    {
     "predicted": 15.7,
-    "actual": 18.7,
-    "n": 198
+    "actual": 18.2,
+    "n": 203
    },
    {
     "predicted": 25,
-    "actual": 27.3,
-    "n": 308
+    "actual": 27.1,
+    "n": 314
    },
    {
     "predicted": 35.2,
-    "actual": 36.8,
-    "n": 364
+    "actual": 36.7,
+    "n": 373
    },
    {
     "predicted": 44.8,
     "actual": 47.8,
-    "n": 418
+    "n": 435
    },
    {
     "predicted": 54.9,
-    "actual": 52.1,
-    "n": 401
+    "actual": 51.8,
+    "n": 409
    },
    {
     "predicted": 64.8,
-    "actual": 60.1,
-    "n": 343
+    "actual": 59.9,
+    "n": 354
    },
    {
     "predicted": 75,
-    "actual": 75.9,
-    "n": 249
+    "actual": 75.8,
+    "n": 252
    },
    {
     "predicted": 84.4,
-    "actual": 83.4,
-    "n": 145
+    "actual": 84.1,
+    "n": 151
    },
    {
     "predicted": 93.2,
-    "actual": 91.2,
-    "n": 57
+    "actual": 90.2,
+    "n": 61
    }
   ]
  },
  "testTeamsRatedFromEuropeOnly": {
-  "n": 1496,
+  "n": 1531,
   "x12": {
-   "logloss": 0.9378,
-   "baseLogloss": 1.0418,
-   "brier": 0.554,
-   "baseBrier": 0.628
+   "logloss": 0.935,
+   "baseLogloss": 1.0416,
+   "brier": 0.5518,
+   "baseBrier": 0.6281
   },
   "btts": {
-   "logloss": 0.7081,
+   "logloss": 0.708,
    "base": 0.6931
   },
   "o25": {
-   "logloss": 0.689,
-   "base": 0.6921
+   "logloss": 0.6877,
+   "base": 0.6917
   },
   "homeWinCalibration": [
    {
     "predicted": 6.4,
-    "actual": 14.3,
-    "n": 56
+    "actual": 13.6,
+    "n": 59
    },
    {
     "predicted": 15.5,
-    "actual": 17.6,
-    "n": 148
+    "actual": 17.1,
+    "n": 152
    },
    {
     "predicted": 24.6,
-    "actual": 28.3,
-    "n": 191
+    "actual": 27.8,
+    "n": 194
    },
    {
     "predicted": 35,
-    "actual": 42,
-    "n": 188
+    "actual": 41.5,
+    "n": 193
    },
    {
     "predicted": 44.6,
-    "actual": 49.6,
-    "n": 226
+    "actual": 50,
+    "n": 230
    },
    {
     "predicted": 54.8,
-    "actual": 51.4,
-    "n": 212
+    "actual": 51.2,
+    "n": 215
    },
    {
-    "predicted": 64.8,
-    "actual": 55.2,
-    "n": 172
+    "predicted": 64.9,
+    "actual": 55.7,
+    "n": 176
    },
    {
     "predicted": 75.2,
-    "actual": 74.5,
-    "n": 145
+    "actual": 74,
+    "n": 146
    },
    {
-    "predicted": 84.5,
-    "actual": 83,
-    "n": 106
+    "predicted": 84.4,
+    "actual": 83.8,
+    "n": 111
    },
    {
     "predicted": 93.3,
-    "actual": 92.3,
-    "n": 52
+    "actual": 90.9,
+    "n": 55
    }
   ]
  },
  "testBothWithDomesticData": {
-  "n": 1049,
+  "n": 1086,
   "x12": {
-   "logloss": 0.9622,
-   "baseLogloss": 1.0368,
-   "brier": 0.5701,
-   "baseBrier": 0.625
+   "logloss": 0.9661,
+   "baseLogloss": 1.0389,
+   "brier": 0.573,
+   "baseBrier": 0.6262
   },
   "btts": {
-   "logloss": 0.69,
+   "logloss": 0.6891,
    "base": 0.6936
   },
   "o25": {
-   "logloss": 0.673,
-   "base": 0.6858
+   "logloss": 0.6729,
+   "base": 0.6857
   },
   "homeWinCalibration": [
    {
-    "predicted": 16.3,
-    "actual": 22,
-    "n": 50
+    "predicted": 16.4,
+    "actual": 21.6,
+    "n": 51
    },
    {
     "predicted": 25.6,
-    "actual": 25.6,
-    "n": 117
+    "actual": 25.8,
+    "n": 120
    },
    {
     "predicted": 35.4,
-    "actual": 31.3,
-    "n": 176
+    "actual": 31.7,
+    "n": 180
    },
    {
-    "predicted": 45.1,
-    "actual": 45.8,
-    "n": 192
+    "predicted": 45,
+    "actual": 45.4,
+    "n": 205
    },
    {
-    "predicted": 55,
-    "actual": 52.9,
-    "n": 189
+    "predicted": 55.1,
+    "actual": 52.6,
+    "n": 194
    },
    {
     "predicted": 64.7,
-    "actual": 64.9,
-    "n": 171
+    "actual": 64,
+    "n": 178
    },
    {
-    "predicted": 74.7,
-    "actual": 77.9,
-    "n": 104
+    "predicted": 74.8,
+    "actual": 78.3,
+    "n": 106
    },
    {
     "predicted": 84.3,
-    "actual": 84.6,
-    "n": 39
+    "actual": 85,
+    "n": 40
    }
   ]
  }
