@@ -1,0 +1,20 @@
+{
+ "preregistered": "LEDGER.md, Research 1 (1 Jan 2027)",
+ "fittedAt": "2027-01-01T08:53:23.721Z",
+ "fittedOn": "6652 walk-forward predictions, 2023/24 to 31 Dec 2026",
+ "s": 0.27,
+ "leagueDraw": {
+  "Championship": 0.2639,
+  "Premier League": 0.2515,
+  "Ligue 1": 0.2337,
+  "Bundesliga": 0.249,
+  "Serie A": 0.2692
+ },
+ "retrospectiveDescriptiveOnly": {
+  "s": 0.25,
+  "n": 2804,
+  "v0": 1.0135,
+  "compressed": 1.013
+ },
+ "forwardFrom": "2027-01-01"
+}

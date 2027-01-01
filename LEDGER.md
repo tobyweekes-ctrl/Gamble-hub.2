@@ -413,11 +413,25 @@ The owner asked whether the model should lean towards draws. On the live record 
   - Brighton v Man Utd (2 Jan): Brighton 1.85, model 60% v 51%.
 - **Source conflicts:** none.
 
+## Research 1: draw compression, pre-registered 1 Jan 2027 (before running)
+
+- **Idea:** the draw lab found the model's draw chances too spread out. Replace the draw chance d with d' = (1 - s)·d + s·D, where D is the league's average draw chance over the seasons used to fit. Home and away are rescaled to fill the rest, in the same ratio as before.
+- **Fit:** one parameter s in [0, 1], chosen by log-loss on the walk-forward backtest for 2023/24 to 2026/27 up to 31 Dec 2026. Frozen after that.
+- **Retrospective check (descriptive only, cannot adopt):** s fitted on 2023/24-2024/25 and scored on 2025/26-2026/27. The test seasons are the ones that suggested the idea, so a gain there proves nothing.
+- **Forward test (the adoption rule):** every logged pre-match prediction with kick-off from 1 Jan 2027 is scored with and without compression (the latest pre-kick-off log per game, as the live record uses).
+  - Adopt compression into the live model once 300 or more games are graded, if its log-loss is lower with a 95% game-level bootstrap interval below zero.
+  - If the interval includes zero at 300 games, keep going to 600. If it still includes zero, drop the idea.
+  - Tool: `tools/model/draw-compress.mjs`, reported at each weekly run.
+- **Result, 1 Jan 2027 (fit run):**
+  - Fitted on 6,652 walk-forward predictions: s = 0.27 (about a quarter of the way to the league average). League draw averages: Serie A 26.9%, Championship 26.4%, Premier League 25.2%, Bundesliga 24.9%, Ligue 1 23.4%. Frozen in `data/model/draw-compress.json`.
+  - Retrospective check (descriptive only): s = 0.25 fitted on 2023/24-2024/25; test log-loss 1.0130 v 1.0135 on 2,804 games. That is the same tiny gain as V1 in the draw lab, well inside the noise.
+  - Forward test: 0 of 300 games graded so far. The live model is unchanged.
+
 ## Research queue
 
 The owner gave free rein to try changes (29 Dec 2026). Each item is pre-registered before it runs, fitted on validation seasons and adopted only on a clear test-season gain. Results go in this file.
 
-1. **Draw compression:** squeeze the draw chance towards the league average (one parameter). Fit on 2023/24-2025/26 and score on 2026/27 games from January 2027.
+1. ~~Draw compression~~: now running as Research 1 above (forward test from 1 Jan 2027).
 2. **Home advantage drift:** is home advantage this season lower than the model's fixed Elo home bonus of 80 and the goals-model home factor? Test a season-to-date home factor fitted walk-forward.
 3. **Referee cards:** add the referee's card rate to the player yellow-card model, if the referee is known at lineup time. Graded against Unibet card props.
 4. **Fouls forward test** (running since 16 Dec): judge at t > 2 after 200 or more bets.
