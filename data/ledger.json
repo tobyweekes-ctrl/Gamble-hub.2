@@ -31863,7 +31863,10 @@
    "gfA": 1.548,
    "gaA": 1.256
   },
-  "result": null
+  "result": {
+   "home": 2,
+   "away": 0
+  }
  },
  {
   "id": "ch-20270101-birm-port",
@@ -31910,7 +31913,10 @@
    "gfA": 1.319,
    "gaA": 1.381
   },
-  "result": null
+  "result": {
+   "home": 2,
+   "away": 1
+  }
  },
  {
   "id": "ch-20270101-bris-west",
@@ -31957,7 +31963,10 @@
    "gfA": 1.714,
    "gaA": 1.319
   },
-  "result": null
+  "result": {
+   "home": 1,
+   "away": 2
+  }
  },
  {
   "id": "ch-20270101-derb-blac",
@@ -32004,7 +32013,10 @@
    "gfA": 1.381,
    "gaA": 1.464
   },
-  "result": null
+  "result": {
+   "home": 1,
+   "away": 1
+  }
  },
  {
   "id": "ch-20270101-midd-pres",
@@ -32051,7 +32063,10 @@
    "gfA": 1.319,
    "gaA": 1.527
   },
-  "result": null
+  "result": {
+   "home": 7,
+   "away": 1
+  }
  },
  {
   "id": "ch-20270101-norw-linc",
@@ -32098,7 +32113,10 @@
    "gfA": 1.173,
    "gaA": 1.506
   },
-  "result": null
+  "result": {
+   "home": 3,
+   "away": 0
+  }
  },
  {
   "id": "ch-20270101-sout-card",
@@ -32145,7 +32163,10 @@
    "gfA": 1.631,
    "gaA": 1.652
   },
-  "result": null
+  "result": {
+   "home": 2,
+   "away": 1
+  }
  },
  {
   "id": "ch-20270101-swan-char",
@@ -32192,7 +32213,10 @@
    "gfA": 1.214,
    "gaA": 1.402
   },
-  "result": null
+  "result": {
+   "home": 3,
+   "away": 1
+  }
  },
  {
   "id": "ch-20270101-watf-quee",
@@ -32239,7 +32263,10 @@
    "gfA": 1.423,
    "gaA": 1.319
   },
-  "result": null
+  "result": {
+   "home": 0,
+   "away": 1
+  }
  },
  {
   "id": "ch-20270101-west-stok",
@@ -32286,7 +32313,10 @@
    "gfA": 1.464,
    "gaA": 1.277
   },
-  "result": null
+  "result": {
+   "home": 1,
+   "away": 0
+  }
  },
  {
   "id": "ch-20270101-wrex-bolt",
@@ -32333,7 +32363,10 @@
    "gfA": 1.506,
    "gaA": 1.631
   },
-  "result": null
+  "result": {
+   "home": 1,
+   "away": 2
+  }
  },
  {
   "id": "ch-20270101-burn-shef",
@@ -32387,13 +32420,13 @@
   "league": "Premier League",
   "fixture": "Leeds United vs Everton",
   "kickoff": "2027-01-01T20:00:00+00:00",
-  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "loggedAt": "2027-01-01T19:09:16.735Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 19:07 build 2027-01-01T19:09",
   "market": {
-   "h": 52,
+   "h": 53,
    "d": 27,
-   "a": 21
+   "a": 20
   },
   "btts": 47,
   "ou25": 43,
@@ -32408,14 +32441,14 @@
    "expH": 1.505,
    "expA": 0.834
   },
-  "confidence": "medium",
+  "confidence": "high",
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
-   "h": 1.83,
+   "source": "kickoff.co.uk match page (Bet365), Fri 1 Jan 19:07",
+   "h": 1.8,
    "d": 3.5,
-   "a": 4.5,
+   "a": 4.75,
    "bttsY": 2,
    "bttsN": 1.75,
    "o25": 2.2,
@@ -32434,16 +32467,16 @@
   "league": "Premier League",
   "fixture": "Brighton & Hove Albion vs Manchester United",
   "kickoff": "2027-01-02T12:30:00+00:00",
-  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "loggedAt": "2027-01-01T19:09:16.735Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 19:07 build 2027-01-01T19:09",
   "market": {
-   "h": 51,
-   "d": 25,
-   "a": 24
+   "h": 53,
+   "d": 24,
+   "a": 23
   },
   "btts": 61,
-  "ou25": 60,
+  "ou25": 62,
   "goalModel": {
    "h": 59.6,
    "d": 21.3,
@@ -32459,14 +32492,14 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
-   "h": 1.85,
-   "d": 3.9,
-   "a": 3.9,
+   "source": "kickoff.co.uk match page (Bet365), Fri 1 Jan 19:07",
+   "h": 1.8,
+   "d": 4.1,
+   "a": 4.1,
    "bttsY": 1.53,
    "bttsN": 2.38,
-   "o25": 1.57,
-   "u25": 2.38
+   "o25": 1.53,
+   "u25": 2.5
   },
   "inputs": {
    "gfH": 1.733,
@@ -32481,13 +32514,13 @@
   "league": "Serie A",
   "fixture": "Fiorentina vs Lazio",
   "kickoff": "2027-01-02T14:00:00+00:00",
-  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "loggedAt": "2027-01-01T19:09:16.735Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 19:07 build 2027-01-01T19:09",
   "market": {
-   "h": 26,
-   "d": 24,
-   "a": 50
+   "h": 28,
+   "d": 25,
+   "a": 47
   },
   "btts": 61,
   "ou25": 59,
@@ -32506,10 +32539,10 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
-   "h": 3.6,
-   "d": 3.9,
-   "a": 1.91,
+   "source": "kickoff.co.uk match page (Bet365), Fri 1 Jan 19:07",
+   "h": 3.4,
+   "d": 3.8,
+   "a": 2,
    "bttsY": 1.53,
    "bttsN": 2.38,
    "o25": 1.62,
@@ -32528,16 +32561,16 @@
   "league": "Premier League",
   "fixture": "Arsenal vs Ipswich Town",
   "kickoff": "2027-01-02T15:00:00+00:00",
-  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "loggedAt": "2027-01-01T19:09:16.735Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 19:07 build 2027-01-01T19:09",
   "market": {
    "h": 83,
    "d": 11,
    "a": 6
   },
-  "btts": 44,
-  "ou25": 66,
+  "btts": 42,
+  "ou25": 68,
   "goalModel": {
    "h": 81.5,
    "d": 13.4,
@@ -32553,14 +32586,14 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "source": "kickoff.co.uk match page (Bet365), Fri 1 Jan 19:07",
    "h": 1.14,
    "d": 8.5,
    "a": 17,
-   "bttsY": 2.1,
-   "bttsN": 1.67,
-   "o25": 1.44,
-   "u25": 2.75
+   "bttsY": 2.2,
+   "bttsN": 1.62,
+   "o25": 1.4,
+   "u25": 3
   },
   "inputs": {
    "gfH": 1.567,
@@ -32575,16 +32608,16 @@
   "league": "Premier League",
   "fixture": "Brentford vs Crystal Palace",
   "kickoff": "2027-01-02T15:00:00+00:00",
-  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "loggedAt": "2027-01-01T19:09:16.735Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 19:07 build 2027-01-01T19:09",
   "market": {
-   "h": 59,
-   "d": 23,
-   "a": 18
+   "h": 62,
+   "d": 22,
+   "a": 16
   },
-  "btts": 58,
-  "ou25": 60,
+  "btts": 56,
+  "ou25": 59,
   "goalModel": {
    "h": 63.1,
    "d": 20.8,
@@ -32600,14 +32633,14 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
-   "h": 1.6,
-   "d": 4.2,
-   "a": 5.25,
-   "bttsY": 1.62,
-   "bttsN": 2.2,
-   "o25": 1.57,
-   "u25": 2.38
+   "source": "kickoff.co.uk match page (Bet365), Fri 1 Jan 19:07",
+   "h": 1.55,
+   "d": 4.33,
+   "a": 6,
+   "bttsY": 1.67,
+   "bttsN": 2.1,
+   "o25": 1.62,
+   "u25": 2.3
   },
   "inputs": {
    "gfH": 1.594,
@@ -32622,12 +32655,12 @@
   "league": "Premier League",
   "fixture": "Liverpool vs Coventry City",
   "kickoff": "2027-01-02T15:00:00+00:00",
-  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "loggedAt": "2027-01-01T19:09:16.735Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 19:07 build 2027-01-01T19:09",
   "market": {
-   "h": 76,
-   "d": 15,
+   "h": 78,
+   "d": 13,
    "a": 9
   },
   "btts": 53,
@@ -32647,9 +32680,9 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
-   "h": 1.25,
-   "d": 6.5,
+   "source": "kickoff.co.uk match page (Bet365), Fri 1 Jan 19:07",
+   "h": 1.22,
+   "d": 7,
    "a": 11,
    "bttsY": 1.75,
    "bttsN": 2,
@@ -32669,9 +32702,9 @@
   "league": "Premier League",
   "fixture": "Nottingham Forest vs Fulham",
   "kickoff": "2027-01-02T15:00:00+00:00",
-  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "loggedAt": "2027-01-01T19:09:16.735Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 19:07 build 2027-01-01T19:09",
   "market": {
    "h": 50,
    "d": 27,
@@ -32694,10 +32727,10 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
-   "h": 1.91,
+   "source": "kickoff.co.uk match page (Bet365), Fri 1 Jan 19:07",
+   "h": 1.9,
    "d": 3.5,
-   "a": 4.1,
+   "a": 4.2,
    "bttsY": 1.8,
    "bttsN": 1.95,
    "o25": 2,
@@ -32716,16 +32749,16 @@
   "league": "Premier League",
   "fixture": "Sunderland vs Hull City",
   "kickoff": "2027-01-02T15:00:00+00:00",
-  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "loggedAt": "2027-01-01T19:09:16.735Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 19:07 build 2027-01-01T19:09",
   "market": {
-   "h": 47,
+   "h": 48,
    "d": 29,
-   "a": 24
+   "a": 23
   },
-  "btts": 48,
-  "ou25": 43,
+  "btts": 47,
+  "ou25": 40,
   "goalModel": {
    "h": 47.2,
    "d": 30,
@@ -32741,14 +32774,14 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "source": "kickoff.co.uk match page (Bet365), Fri 1 Jan 19:07",
    "h": 2,
-   "d": 3.3,
-   "a": 4,
-   "bttsY": 1.95,
-   "bttsN": 1.8,
-   "o25": 2.2,
-   "u25": 1.67
+   "d": 3.25,
+   "a": 4.2,
+   "bttsY": 2,
+   "bttsN": 1.75,
+   "o25": 2.38,
+   "u25": 1.57
   },
   "inputs": {
    "gfH": 1.15,
@@ -32763,9 +32796,9 @@
   "league": "Ligue 1",
   "fixture": "Brest vs Marseille",
   "kickoff": "2027-01-02T16:00:00+00:00",
-  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "loggedAt": "2027-01-01T19:09:16.735Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 19:07 build 2027-01-01T19:09",
   "market": {
    "h": null,
    "d": null,
@@ -32801,16 +32834,16 @@
   "league": "Serie A",
   "fixture": "Roma vs Frosinone",
   "kickoff": "2027-01-02T17:00:00+00:00",
-  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "loggedAt": "2027-01-01T19:09:16.735Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 19:07 build 2027-01-01T19:09",
   "market": {
-   "h": 65,
-   "d": 19,
-   "a": 16
+   "h": 66,
+   "d": 17,
+   "a": 17
   },
-  "btts": 71,
-  "ou25": 78,
+  "btts": 73,
+  "ou25": 79,
   "goalModel": {
    "h": 73.5,
    "d": 14.9,
@@ -32826,14 +32859,14 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
-   "h": 1.45,
-   "d": 5,
-   "a": 6,
-   "bttsY": 1.33,
-   "bttsN": 3.25,
-   "o25": 1.22,
-   "u25": 4.33
+   "source": "kickoff.co.uk match page (Bet365), Fri 1 Jan 19:07",
+   "h": 1.44,
+   "d": 5.5,
+   "a": 5.5,
+   "bttsY": 1.29,
+   "bttsN": 3.5,
+   "o25": 1.2,
+   "u25": 4.5
   },
   "inputs": {
    "gfH": 2.059,
@@ -32848,13 +32881,13 @@
   "league": "Premier League",
   "fixture": "Bournemouth vs Aston Villa",
   "kickoff": "2027-01-02T17:30:00+00:00",
-  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "loggedAt": "2027-01-01T19:09:16.735Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 19:07 build 2027-01-01T19:09",
   "market": {
-   "h": 42,
+   "h": 43,
    "d": 25,
-   "a": 33
+   "a": 32
   },
   "btts": 63,
   "ou25": 60,
@@ -32873,10 +32906,10 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
-   "h": 2.3,
-   "d": 3.75,
-   "a": 2.88,
+   "source": "kickoff.co.uk match page (Bet365), Fri 1 Jan 19:07",
+   "h": 2.2,
+   "d": 3.8,
+   "a": 3,
    "bttsY": 1.5,
    "bttsN": 2.5,
    "o25": 1.57,
@@ -32895,13 +32928,13 @@
   "league": "Serie A",
   "fixture": "Monza vs AC Milan",
   "kickoff": "2027-01-02T19:45:00+00:00",
-  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "loggedAt": "2027-01-01T19:09:16.735Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 19:07 build 2027-01-01T19:09",
   "market": {
-   "h": 21,
+   "h": 22,
    "d": 26,
-   "a": 53
+   "a": 52
   },
   "btts": 55,
   "ou25": 53,
@@ -32920,9 +32953,9 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
-   "h": 4.5,
-   "d": 3.6,
+   "source": "kickoff.co.uk match page (Bet365), Fri 1 Jan 19:07",
+   "h": 4.33,
+   "d": 3.7,
    "a": 1.8,
    "bttsY": 1.7,
    "bttsN": 2.05,
@@ -32942,15 +32975,15 @@
   "league": "Serie A",
   "fixture": "Inter Milan vs Sassuolo",
   "kickoff": "2027-01-03T11:30:00+00:00",
-  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "loggedAt": "2027-01-01T19:09:16.735Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 19:07 build 2027-01-01T19:09",
   "market": {
-   "h": 78,
-   "d": 13,
+   "h": 76,
+   "d": 15,
    "a": 9
   },
-  "btts": 55,
+  "btts": 56,
   "ou25": 72,
   "goalModel": {
    "h": 82.9,
@@ -32967,12 +33000,12 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
-   "h": 1.22,
-   "d": 7,
-   "a": 11,
-   "bttsY": 1.7,
-   "bttsN": 2.05,
+   "source": "kickoff.co.uk match page (Bet365), Fri 1 Jan 19:07",
+   "h": 1.25,
+   "d": 6.5,
+   "a": 10,
+   "bttsY": 1.67,
+   "bttsN": 2.1,
    "o25": 1.33,
    "u25": 3.4
   },
@@ -32989,9 +33022,9 @@
   "league": "Premier League",
   "fixture": "Chelsea vs Newcastle United",
   "kickoff": "2027-01-03T14:00:00+00:00",
-  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "loggedAt": "2027-01-01T19:09:16.735Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 19:07 build 2027-01-01T19:09",
   "market": {
    "h": 54,
    "d": 23,
@@ -33014,7 +33047,7 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "source": "kickoff.co.uk match page (Bet365), Fri 1 Jan 19:07",
    "h": 1.75,
    "d": 4.1,
    "a": 4.2,
@@ -33036,13 +33069,13 @@
   "league": "Ligue 1",
   "fixture": "Le Mans vs Olympique Lyonnais",
   "kickoff": "2027-01-03T14:00:00+00:00",
-  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "loggedAt": "2027-01-01T19:09:16.735Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 19:07 build 2027-01-01T19:09",
   "market": {
-   "h": 24,
+   "h": 23,
    "d": 28,
-   "a": 48
+   "a": 49
   },
   "btts": 53,
   "ou25": 50,
@@ -33061,10 +33094,10 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
-   "h": 3.9,
+   "source": "kickoff.co.uk match page (Bet365), Fri 1 Jan 19:07",
+   "h": 4.1,
    "d": 3.4,
-   "a": 2,
+   "a": 1.95,
    "bttsY": 1.75,
    "bttsN": 2,
    "o25": 1.91,
@@ -33083,9 +33116,9 @@
   "league": "Ligue 1",
   "fixture": "Paris FC vs Le Havre",
   "kickoff": "2027-01-03T16:15:00+00:00",
-  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "loggedAt": "2027-01-01T19:09:16.735Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 19:07 build 2027-01-01T19:09",
   "market": {
    "h": 71,
    "d": 18,
@@ -33108,7 +33141,7 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "source": "kickoff.co.uk match page (Bet365), Fri 1 Jan 19:07",
    "h": 1.33,
    "d": 5.25,
    "a": 9,
@@ -33130,9 +33163,9 @@
   "league": "Premier League",
   "fixture": "Manchester City vs Tottenham Hotspur",
   "kickoff": "2027-01-03T16:30:00+00:00",
-  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "loggedAt": "2027-01-01T19:09:16.735Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 19:07 build 2027-01-01T19:09",
   "market": {
    "h": 57,
    "d": 23,
@@ -33155,7 +33188,7 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "source": "kickoff.co.uk match page (Bet365), Fri 1 Jan 19:07",
    "h": 1.65,
    "d": 4.1,
    "a": 4.75,
@@ -33177,9 +33210,9 @@
   "league": "Ligue 1",
   "fixture": "Lens vs Paris Saint-Germain",
   "kickoff": "2027-01-03T19:45:00+00:00",
-  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "loggedAt": "2027-01-01T19:09:16.735Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 19:07 build 2027-01-01T19:09",
   "market": {
    "h": 18,
    "d": 22,
@@ -33202,7 +33235,7 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "source": "kickoff.co.uk match page (Bet365), Fri 1 Jan 19:07",
    "h": 5.25,
    "d": 4.2,
    "a": 1.57,
@@ -33224,9 +33257,9 @@
   "league": "Serie A",
   "fixture": "Venezia vs Roma",
   "kickoff": "2027-01-05T17:30:00+00:00",
-  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "loggedAt": "2027-01-01T19:09:16.735Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 19:07 build 2027-01-01T19:09",
   "market": {
    "h": 17,
    "d": 21,
@@ -33249,7 +33282,7 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "source": "kickoff.co.uk match page (Bet365), Fri 1 Jan 19:07",
    "h": 5.5,
    "d": 4.5,
    "a": 1.5,
@@ -33271,9 +33304,9 @@
   "league": "Premier League",
   "fixture": "Arsenal vs Brentford",
   "kickoff": "2027-01-05T19:30:00+00:00",
-  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "loggedAt": "2027-01-01T19:09:16.735Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 19:07 build 2027-01-01T19:09",
   "market": {
    "h": 61,
    "d": 22,
@@ -33296,7 +33329,7 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "source": "kickoff.co.uk match page (Bet365), Fri 1 Jan 19:07",
    "h": 1.53,
    "d": 4.2,
    "a": 5.5,
@@ -33318,9 +33351,9 @@
   "league": "Premier League",
   "fixture": "Brighton & Hove Albion vs Bournemouth",
   "kickoff": "2027-01-05T19:30:00+00:00",
-  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "loggedAt": "2027-01-01T19:09:16.735Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 19:07 build 2027-01-01T19:09",
   "market": {
    "h": 56,
    "d": 25,
@@ -33343,7 +33376,7 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "source": "kickoff.co.uk match page (Bet365), Fri 1 Jan 19:07",
    "h": 1.67,
    "d": 3.7,
    "a": 5,
@@ -33365,9 +33398,9 @@
   "league": "Premier League",
   "fixture": "Everton vs Aston Villa",
   "kickoff": "2027-01-05T19:30:00+00:00",
-  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "loggedAt": "2027-01-01T19:09:16.735Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 19:07 build 2027-01-01T19:09",
   "market": {
    "h": 34,
    "d": 27,
@@ -33390,7 +33423,7 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "source": "kickoff.co.uk match page (Bet365), Fri 1 Jan 19:07",
    "h": 2.75,
    "d": 3.4,
    "a": 2.4,
@@ -33412,9 +33445,9 @@
   "league": "Premier League",
   "fixture": "Nottingham Forest vs Hull City",
   "kickoff": "2027-01-05T19:30:00+00:00",
-  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "loggedAt": "2027-01-01T19:09:16.735Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 19:07 build 2027-01-01T19:09",
   "market": {
    "h": 60,
    "d": 24,
@@ -33437,7 +33470,7 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "source": "kickoff.co.uk match page (Bet365), Fri 1 Jan 19:07",
    "h": 1.55,
    "d": 3.9,
    "a": 5.75,
@@ -33459,9 +33492,9 @@
   "league": "Serie A",
   "fixture": "AC Milan vs Fiorentina",
   "kickoff": "2027-01-05T19:45:00+00:00",
-  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "loggedAt": "2027-01-01T19:09:16.735Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 19:07 build 2027-01-01T19:09",
   "market": {
    "h": 54,
    "d": 25,
@@ -33484,7 +33517,7 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "source": "kickoff.co.uk match page (Bet365), Fri 1 Jan 19:07",
    "h": 1.73,
    "d": 3.75,
    "a": 4.5,
@@ -33506,9 +33539,9 @@
   "league": "Premier League",
   "fixture": "Sunderland vs Liverpool",
   "kickoff": "2027-01-05T20:15:00+00:00",
-  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "loggedAt": "2027-01-01T19:09:16.735Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 19:07 build 2027-01-01T19:09",
   "market": {
    "h": 20,
    "d": 24,
@@ -33531,7 +33564,7 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "source": "kickoff.co.uk match page (Bet365), Fri 1 Jan 19:07",
    "h": 4.75,
    "d": 3.8,
    "a": 1.67,
@@ -33553,9 +33586,9 @@
   "league": "Premier League",
   "fixture": "Crystal Palace vs Chelsea",
   "kickoff": "2027-01-06T19:30:00+00:00",
-  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "loggedAt": "2027-01-01T19:09:16.735Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 19:07 build 2027-01-01T19:09",
   "market": {
    "h": 24,
    "d": 24,
@@ -33578,7 +33611,7 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "source": "kickoff.co.uk match page (Bet365), Fri 1 Jan 19:07",
    "h": 3.9,
    "d": 3.8,
    "a": 1.8,
@@ -33600,9 +33633,9 @@
   "league": "Premier League",
   "fixture": "Fulham vs Tottenham Hotspur",
   "kickoff": "2027-01-06T19:30:00+00:00",
-  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "loggedAt": "2027-01-01T19:09:16.735Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 19:07 build 2027-01-01T19:09",
   "market": {
    "h": 28,
    "d": 27,
@@ -33625,7 +33658,7 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "source": "kickoff.co.uk match page (Bet365), Fri 1 Jan 19:07",
    "h": 3.4,
    "d": 3.4,
    "a": 2.05,
@@ -33647,9 +33680,9 @@
   "league": "Premier League",
   "fixture": "Ipswich Town vs Coventry City",
   "kickoff": "2027-01-06T19:30:00+00:00",
-  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "loggedAt": "2027-01-01T19:09:16.735Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 19:07 build 2027-01-01T19:09",
   "market": {
    "h": 44,
    "d": 27,
@@ -33672,7 +33705,7 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "source": "kickoff.co.uk match page (Bet365), Fri 1 Jan 19:07",
    "h": 2.15,
    "d": 3.5,
    "a": 3.2,
@@ -33694,13 +33727,13 @@
   "league": "Serie A",
   "fixture": "Lazio vs Inter Milan",
   "kickoff": "2027-01-06T19:45:00+00:00",
-  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "loggedAt": "2027-01-01T19:09:16.735Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 19:07 build 2027-01-01T19:09",
   "market": {
-   "h": 36,
+   "h": 37,
    "d": 25,
-   "a": 39
+   "a": 38
   },
   "btts": 63,
   "ou25": 62,
@@ -33719,10 +33752,10 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
-   "h": 2.55,
-   "d": 3.75,
-   "a": 2.4,
+   "source": "kickoff.co.uk match page (Bet365), Fri 1 Jan 19:07",
+   "h": 2.5,
+   "d": 3.7,
+   "a": 2.45,
    "bttsY": 1.5,
    "bttsN": 2.5,
    "o25": 1.53,
@@ -33741,9 +33774,9 @@
   "league": "Premier League",
   "fixture": "Leeds United vs Manchester City",
   "kickoff": "2027-01-06T20:15:00+00:00",
-  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "loggedAt": "2027-01-01T19:09:16.735Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 19:07 build 2027-01-01T19:09",
   "market": {
    "h": 30,
    "d": 27,
@@ -33766,7 +33799,7 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "source": "kickoff.co.uk match page (Bet365), Fri 1 Jan 19:07",
    "h": 3.1,
    "d": 3.5,
    "a": 2.15,
@@ -33788,9 +33821,9 @@
   "league": "Premier League",
   "fixture": "Manchester United vs Newcastle United",
   "kickoff": "2027-01-07T20:00:00+00:00",
-  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "loggedAt": "2027-01-01T19:09:16.735Z",
   "modelVersion": "independent-v4.2-2026-10-23",
-  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 19:07 build 2027-01-01T19:09",
   "market": {
    "h": 47,
    "d": 25,
@@ -33813,7 +33846,7 @@
   "blend": null,
   "modelBasis": "independent",
   "prices": {
-   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "source": "kickoff.co.uk match page (Bet365), Fri 1 Jan 19:07",
    "h": 2,
    "d": 3.7,
    "a": 3.3,
