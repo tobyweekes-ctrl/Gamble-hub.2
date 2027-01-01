@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T08:53:34.688Z",
+ "generatedAt": "2027-01-01T08:50:38.718Z",
  "config": {
   "tunedOn": "2023/24 and 2024/25 seasons, walk-forward weekly refits, 1X2 log-loss; combination method (weighted average, log pool or stacker) by two-fold CV across those seasons",
   "tunedAt": "2026-10-22T23:27:35.835Z",
@@ -55,39 +55,39 @@
  "testSeasons": "2025/26 and 2026/27 to date",
  "overall": {
   "model": {
-   "n": 2606,
-   "brier": 0.6038,
-   "logloss": 1.0089
+   "n": 2804,
+   "brier": 0.607,
+   "logloss": 1.0135
   },
   "modelUncalibrated": {
-   "n": 2606,
-   "brier": 0.6037,
-   "logloss": 1.0091
+   "n": 2804,
+   "brier": 0.607,
+   "logloss": 1.0137
   },
   "goalsModel": {
-   "n": 2606,
-   "brier": 0.608,
-   "logloss": 1.0153
+   "n": 2804,
+   "brier": 0.6108,
+   "logloss": 1.0194
   },
   "shotsModel": {
-   "n": 2606,
-   "brier": 0.6062,
-   "logloss": 1.0124
+   "n": 2804,
+   "brier": 0.6092,
+   "logloss": 1.0166
   },
   "eloModel": {
-   "n": 2606,
-   "brier": 0.6052,
-   "logloss": 1.0112
+   "n": 2804,
+   "brier": 0.6089,
+   "logloss": 1.0163
   },
   "bet365PreMatch": {
-   "n": 2606,
-   "brier": 0.5951,
-   "logloss": 0.9961
+   "n": 2804,
+   "brier": 0.5985,
+   "logloss": 1.0007
   },
   "closing": {
-   "n": 2606,
-   "brier": 0.5945,
-   "logloss": 0.9946
+   "n": 2804,
+   "brier": 0.5977,
+   "logloss": 0.9991
   },
   "knowNothing": {
    "brier": 0.6667
@@ -96,105 +96,105 @@
  "byLeague": {
   "Premier League": {
    "model": {
-    "n": 509,
-    "brier": 0.6195,
-    "logloss": 1.0308
+    "n": 560,
+    "brier": 0.6189,
+    "logloss": 1.0297
    },
    "bet365PreMatch": {
-    "n": 509,
-    "brier": 0.6123,
-    "logloss": 1.0199
+    "n": 560,
+    "brier": 0.612,
+    "logloss": 1.0193
    },
    "closing": {
-    "n": 509,
-    "brier": 0.6103,
-    "logloss": 1.016
+    "n": 560,
+    "brier": 0.6106,
+    "logloss": 1.0165
    }
   },
   "Championship": {
    "model": {
-    "n": 768,
-    "brier": 0.6379,
-    "logloss": 1.057
+    "n": 840,
+    "brier": 0.6422,
+    "logloss": 1.0623
    },
    "bet365PreMatch": {
-    "n": 768,
-    "brier": 0.6271,
-    "logloss": 1.0401
+    "n": 840,
+    "brier": 0.6315,
+    "logloss": 1.0458
    },
    "closing": {
-    "n": 768,
-    "brier": 0.6261,
-    "logloss": 1.0386
+    "n": 840,
+    "brier": 0.6302,
+    "logloss": 1.0439
    }
   },
   "Bundesliga": {
    "model": {
-    "n": 405,
-    "brier": 0.572,
-    "logloss": 0.9654
+    "n": 432,
+    "brier": 0.5708,
+    "logloss": 0.9641
    },
    "bet365PreMatch": {
-    "n": 405,
-    "brier": 0.5689,
-    "logloss": 0.9603
+    "n": 432,
+    "brier": 0.5663,
+    "logloss": 0.9565
    },
    "closing": {
-    "n": 405,
-    "brier": 0.5688,
-    "logloss": 0.96
+    "n": 432,
+    "brier": 0.5654,
+    "logloss": 0.9551
    }
   },
   "Serie A": {
    "model": {
-    "n": 510,
-    "brier": 0.5767,
-    "logloss": 0.9705
+    "n": 540,
+    "brier": 0.5837,
+    "logloss": 0.9813
    },
    "bet365PreMatch": {
-    "n": 510,
-    "brier": 0.5645,
-    "logloss": 0.955
+    "n": 540,
+    "brier": 0.5722,
+    "logloss": 0.9667
    },
    "closing": {
-    "n": 510,
-    "brier": 0.5646,
-    "logloss": 0.9536
+    "n": 540,
+    "brier": 0.572,
+    "logloss": 0.9649
    }
   },
   "Ligue 1": {
    "model": {
-    "n": 414,
-    "brier": 0.5855,
-    "logloss": 0.9824
+    "n": 432,
+    "brier": 0.5886,
+    "logloss": 0.987
    },
    "bet365PreMatch": {
-    "n": 414,
-    "brier": 0.5782,
-    "logloss": 0.9709
+    "n": 432,
+    "brier": 0.5818,
+    "logloss": 0.9759
    },
    "closing": {
-    "n": 414,
-    "brier": 0.5783,
-    "logloss": 0.9709
+    "n": 432,
+    "brier": 0.5822,
+    "logloss": 0.9762
    }
   }
  },
  "twoWay": {
   "o25": {
    "model": {
-    "n": 2606,
-    "brier": 0.2451
+    "n": 2804,
+    "brier": 0.2446
    },
    "market": {
-    "n": 2606,
-    "brier": 0.2429
+    "n": 2804,
+    "brier": 0.2426
    }
   },
   "btts": {
    "model": {
-    "n": 2606,
-    "brier": 0.2469
+    "n": 2804,
+    "brier": 0.246
    }
   }
  },
@@ -310,172 +310,172 @@
  },
  "lineups": {
   "effects": {
-   "regRef": 0.8552631578947368,
-   "gamma": 0.35,
+   "regRef": 0.8529411764705882,
+   "gamma": 0.25,
    "delta": 0.35,
    "kappa": 1.025
   },
   "note": "Test matches with confirmed XIs for both sides. \"withLineups\" applies the lineup effects measured on validation.",
   "model": {
-   "n": 2434,
-   "brier": 0.6047,
-   "logloss": 1.0101
+   "n": 2632,
+   "brier": 0.6081,
+   "logloss": 1.0149
   },
   "withLineups": {
-   "n": 2434,
-   "brier": 0.6072,
-   "logloss": 1.0144
+   "n": 2632,
+   "brier": 0.6095,
+   "logloss": 1.0174
   },
   "bet365PreMatch": {
-   "n": 2434,
-   "brier": 0.5965,
-   "logloss": 0.9981
+   "n": 2632,
+   "brier": 0.6,
+   "logloss": 1.0029
   },
   "closing": {
-   "n": 2434,
-   "brier": 0.5957,
-   "logloss": 0.9963
+   "n": 2632,
+   "brier": 0.599,
+   "logloss": 1.001
   },
   "enabled": false
  },
  "heavyRotation": {
-  "note": "Sides starting under 70% of their regulars: goals scored x0.855, conceded x1.049 (validation). Test matches where a side was that rotated.",
+  "note": "Sides starting under 70% of their regulars: goals scored x0.873, conceded x1.049 (validation). Test matches where a side was that rotated.",
   "chosen": {
    "threshold": 0.7,
-   "teamMatches": 201,
-   "scored": 0.855,
+   "teamMatches": 178,
+   "scored": 0.873,
    "conceded": 1.049,
-   "games": 194,
-   "without": 1.0562,
-   "with": 1.0314
+   "games": 173,
+   "without": 1.0477,
+   "with": 1.0268
   },
   "validation": [
    {
     "threshold": 0.6,
-    "teamMatches": 42,
-    "scored": 1.047,
-    "conceded": 1.121,
-    "games": 41,
-    "without": 1.111,
-    "with": 1.1084
+    "teamMatches": 41,
+    "scored": 1.045,
+    "conceded": 1.123,
+    "games": 40,
+    "without": 1.1168,
+    "with": 1.1129
    },
    {
     "threshold": 0.65,
-    "teamMatches": 93,
-    "scored": 0.948,
-    "conceded": 1.06,
-    "games": 89,
-    "without": 1.0803,
-    "with": 1.0651
+    "teamMatches": 90,
+    "scored": 0.951,
+    "conceded": 1.052,
+    "games": 86,
+    "without": 1.0858,
+    "with": 1.0731
    },
    {
     "threshold": 0.7,
-    "teamMatches": 201,
-    "scored": 0.855,
+    "teamMatches": 178,
+    "scored": 0.873,
     "conceded": 1.049,
-    "games": 194,
-    "without": 1.0562,
-    "with": 1.0314
+    "games": 173,
+    "without": 1.0477,
+    "with": 1.0268
    },
    {
     "threshold": 0.75,
-    "teamMatches": 401,
-    "scored": 0.882,
-    "conceded": 1.056,
-    "games": 372,
-    "without": 1.0318,
-    "with": 1.0199
+    "teamMatches": 346,
+    "scored": 0.901,
+    "conceded": 1.048,
+    "games": 322,
+    "without": 1.0357,
+    "with": 1.0256
    },
    {
     "threshold": 0.8,
-    "teamMatches": 673,
-    "scored": 0.93,
-    "conceded": 1.033,
-    "games": 566,
-    "without": 0.9997,
-    "with": 0.9947
+    "teamMatches": 584,
+    "scored": 0.936,
+    "conceded": 1.031,
+    "games": 491,
+    "without": 1.0009,
+    "with": 0.9973
    }
   ],
   "test": {
    "model": {
-    "n": 524,
-    "brier": 0.5986,
-    "logloss": 0.9987
+    "n": 547,
+    "brier": 0.6001,
+    "logloss": 1.0003
    },
    "withRotation": {
-    "n": 524,
-    "brier": 0.6037,
-    "logloss": 1.0073
+    "n": 547,
+    "brier": 0.6021,
+    "logloss": 1.0039
    },
    "bet365PreMatch": {
-    "n": 524,
-    "brier": 0.5896,
-    "logloss": 0.9879
+    "n": 547,
+    "brier": 0.5917,
+    "logloss": 0.9902
    }
   }
  },
  "calibration": [
   {
    "bin": "0-10%",
-   "n": 28,
+   "n": 29,
    "predicted": 0.074,
-   "actual": 0.036
+   "actual": 0.034
   },
   {
    "bin": "10-20%",
-   "n": 161,
+   "n": 171,
    "predicted": 0.162,
-   "actual": 0.143
+   "actual": 0.146
   },
   {
    "bin": "20-30%",
-   "n": 350,
-   "predicted": 0.254,
-   "actual": 0.246
+   "n": 385,
+   "predicted": 0.255,
+   "actual": 0.257
   },
   {
    "bin": "30-40%",
-   "n": 600,
+   "n": 643,
    "predicted": 0.352,
-   "actual": 0.365
+   "actual": 0.359
   },
   {
    "bin": "40-50%",
-   "n": 662,
+   "n": 708,
    "predicted": 0.448,
    "actual": 0.458
   },
   {
    "bin": "50-60%",
-   "n": 413,
-   "predicted": 0.545,
-   "actual": 0.521
+   "n": 443,
+   "predicted": 0.546,
+   "actual": 0.515
   },
   {
    "bin": "60-70%",
-   "n": 278,
+   "n": 295,
    "predicted": 0.642,
-   "actual": 0.691
+   "actual": 0.678
   },
   {
    "bin": "70-80%",
-   "n": 79,
-   "predicted": 0.742,
-   "actual": 0.747
+   "n": 93,
+   "predicted": 0.741,
+   "actual": 0.72
   },
   {
    "bin": "80-90%",
-   "n": 29,
+   "n": 30,
    "predicted": 0.84,
-   "actual": 0.862
+   "actual": 0.867
   }
  ],
  "modelWeightInBlendWithMarket": {
   "fittedOnValidation": 0,
   "testScore": {
-   "n": 2606,
-   "brier": 0.5951,
-   "logloss": 0.9961
+   "n": 2804,
+   "brier": 0.5985,
+   "logloss": 1.0007
   }
  },
  "valueBets": {
@@ -483,91 +483,91 @@
   "1x2": [
    {
     "threshold": 0.02,
-    "bets": 1671,
-    "roi": -0.1366,
+    "bets": 1781,
+    "roi": -0.1286,
     "roi95": [
-     -0.2111,
-     -0.055
+     -0.2023,
+     -0.0541
     ],
-    "meanClaimedEdge": 0.1327,
-    "beatClosingShare": 0.464,
-    "meanCLV": 0.0136
+    "meanClaimedEdge": 0.1308,
+    "beatClosingShare": 0.465,
+    "meanCLV": 0.0132
    },
    {
     "threshold": 0.05,
-    "bets": 1268,
-    "roi": -0.1505,
+    "bets": 1342,
+    "roi": -0.1507,
     "roi95": [
-     -0.2416,
-     -0.0577
+     -0.243,
+     -0.0659
     ],
-    "meanClaimedEdge": 0.1638,
-    "beatClosingShare": 0.471,
-    "meanCLV": 0.0152
+    "meanClaimedEdge": 0.1622,
+    "beatClosingShare": 0.475,
+    "meanCLV": 0.0155
    },
    {
     "threshold": 0.1,
-    "bets": 787,
-    "roi": -0.1573,
+    "bets": 826,
+    "roi": -0.1457,
     "roi95": [
-     -0.271,
-     -0.0268
+     -0.2575,
+     -0.0276
     ],
-    "meanClaimedEdge": 0.2191,
-    "beatClosingShare": 0.473,
-    "meanCLV": 0.0191
+    "meanClaimedEdge": 0.2178,
+    "beatClosingShare": 0.475,
+    "meanCLV": 0.019
    },
    {
     "threshold": 0.2,
-    "bets": 315,
-    "roi": -0.2226,
+    "bets": 330,
+    "roi": -0.1947,
     "roi95": [
-     -0.4155,
-     -0.0024
+     -0.3904,
+     0.0192
     ],
-    "meanClaimedEdge": 0.335,
-    "beatClosingShare": 0.508,
+    "meanClaimedEdge": 0.3323,
+    "beatClosingShare": 0.512,
     "meanCLV": 0.0368
    }
   ],
   "overUnder2.5": [
    {
     "threshold": 0.02,
-    "bets": 1100,
-    "roi": -0.0421,
+    "bets": 1182,
+    "roi": -0.035,
     "roi95": [
-     -0.1092,
-     0.0252
+     -0.1031,
+     0.0281
     ],
-    "meanClaimedEdge": 0.0885,
-    "beatClosingShare": 0.416,
-    "meanCLV": 0.0066
+    "meanClaimedEdge": 0.0883,
+    "beatClosingShare": 0.411,
+    "meanCLV": 0.0056
    },
    {
     "threshold": 0.05,
-    "bets": 726,
-    "roi": -0.0083,
+    "bets": 783,
+    "roi": -0.0111,
     "roi95": [
-     -0.094,
-     0.0799
+     -0.0902,
+     0.0716
     ],
-    "meanClaimedEdge": 0.1163,
+    "meanClaimedEdge": 0.1157,
     "beatClosingShare": 0.413,
-    "meanCLV": 0.0087
+    "meanCLV": 0.0081
    },
    {
     "threshold": 0.1,
-    "bets": 350,
-    "roi": 0.027,
+    "bets": 374,
+    "roi": 0.0329,
     "roi95": [
-     -0.1093,
-     0.1673
+     -0.0944,
+     0.1583
     ],
-    "meanClaimedEdge": 0.1646,
-    "beatClosingShare": 0.434,
-    "meanCLV": 0.0127
+    "meanClaimedEdge": 0.1642,
+    "beatClosingShare": 0.428,
+    "meanCLV": 0.0107
    }
   ]
  },
- "verdict": "The model was less accurate than Bet365's pre-match prices (Brier 0.6038 v 0.5951), as expected for a model without team news. Betting its edges lost money, so its disagreements with the bookmaker have not been bargains."
+ "verdict": "The model was less accurate than Bet365's pre-match prices (Brier 0.607 v 0.5985), as expected for a model without team news. Betting its edges lost money, so its disagreements with the bookmaker have not been bargains."
 }

@@ -31817,5 +31817,2017 @@
    "home": 0,
    "away": 4
   }
+ },
+ {
+  "id": "ch-20270101-mill-wolv",
+  "league": "Championship",
+  "fixture": "Millwall vs Wolverhampton Wanderers",
+  "kickoff": "2027-01-01T12:30:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 27,
+   "d": 27,
+   "a": 46
+  },
+  "btts": 56,
+  "ou25": 50,
+  "goalModel": {
+   "h": 30.6,
+   "d": 28.6,
+   "a": 40.9
+  },
+  "modelMarkets": {
+   "btts": 54.7,
+   "ou25": 50,
+   "expH": 1.19,
+   "expA": 1.384
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 3.4,
+   "d": 3.5,
+   "a": 2.05,
+   "bttsY": 1.67,
+   "bttsN": 2.1,
+   "o25": 1.91,
+   "u25": 1.91
+  },
+  "inputs": {
+   "gfH": 1.444,
+   "gaH": 1.506,
+   "gfA": 1.548,
+   "gaA": 1.256
+  },
+  "result": null
+ },
+ {
+  "id": "ch-20270101-birm-port",
+  "league": "Championship",
+  "fixture": "Birmingham City vs Portsmouth",
+  "kickoff": "2027-01-01T15:00:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 55,
+   "d": 24,
+   "a": 21
+  },
+  "btts": 49,
+  "ou25": 47,
+  "goalModel": {
+   "h": 53.6,
+   "d": 26.1,
+   "a": 20.3
+  },
+  "modelMarkets": {
+   "btts": 53.9,
+   "ou25": 51.3,
+   "expH": 1.642,
+   "expA": 0.998
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 1.7,
+   "d": 3.8,
+   "a": 4.5,
+   "bttsY": 1.91,
+   "bttsN": 1.8,
+   "o25": 2,
+   "u25": 1.8
+  },
+  "inputs": {
+   "gfH": 1.589,
+   "gaH": 1.339,
+   "gfA": 1.319,
+   "gaA": 1.381
+  },
+  "result": null
+ },
+ {
+  "id": "ch-20270101-bris-west",
+  "league": "Championship",
+  "fixture": "Bristol City vs West Ham United",
+  "kickoff": "2027-01-01T15:00:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 19,
+   "d": 25,
+   "a": 56
+  },
+  "btts": 51,
+  "ou25": 50,
+  "goalModel": {
+   "h": 16.8,
+   "d": 22.5,
+   "a": 60.7
+  },
+  "modelMarkets": {
+   "btts": 56.8,
+   "ou25": 57.7,
+   "expH": 1.034,
+   "expA": 1.941
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 5,
+   "d": 3.75,
+   "a": 1.67,
+   "bttsY": 1.8,
+   "bttsN": 1.91,
+   "o25": 1.91,
+   "u25": 1.91
+  },
+  "inputs": {
+   "gfH": 1.152,
+   "gaH": 1.652,
+   "gfA": 1.714,
+   "gaA": 1.319
+  },
+  "result": null
+ },
+ {
+  "id": "ch-20270101-derb-blac",
+  "league": "Championship",
+  "fixture": "Derby County vs Blackburn Rovers",
+  "kickoff": "2027-01-01T15:00:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 40,
+   "d": 28,
+   "a": 32
+  },
+  "btts": 54,
+  "ou25": 50,
+  "goalModel": {
+   "h": 39.1,
+   "d": 28.9,
+   "a": 32.1
+  },
+  "modelMarkets": {
+   "btts": 54.5,
+   "ou25": 49.6,
+   "expH": 1.343,
+   "expA": 1.218
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 2.35,
+   "d": 3.4,
+   "a": 3,
+   "bttsY": 1.73,
+   "bttsN": 2,
+   "o25": 1.91,
+   "u25": 1.91
+  },
+  "inputs": {
+   "gfH": 1.194,
+   "gaH": 1.548,
+   "gfA": 1.381,
+   "gaA": 1.464
+  },
+  "result": null
+ },
+ {
+  "id": "ch-20270101-midd-pres",
+  "league": "Championship",
+  "fixture": "Middlesbrough vs Preston North End",
+  "kickoff": "2027-01-01T15:00:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 72,
+   "d": 17,
+   "a": 11
+  },
+  "btts": 50,
+  "ou25": 64,
+  "goalModel": {
+   "h": 68.7,
+   "d": 19.9,
+   "a": 11.5
+  },
+  "modelMarkets": {
+   "btts": 53.3,
+   "ou25": 57,
+   "expH": 2.084,
+   "expA": 0.856
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 1.3,
+   "d": 5.5,
+   "a": 9,
+   "bttsY": 1.83,
+   "bttsN": 1.83,
+   "o25": 1.5,
+   "u25": 2.63
+  },
+  "inputs": {
+   "gfH": 1.631,
+   "gaH": 1.277,
+   "gfA": 1.319,
+   "gaA": 1.527
+  },
+  "result": null
+ },
+ {
+  "id": "ch-20270101-norw-linc",
+  "league": "Championship",
+  "fixture": "Norwich City vs Lincoln City",
+  "kickoff": "2027-01-01T15:00:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 56,
+   "d": 24,
+   "a": 20
+  },
+  "btts": 54,
+  "ou25": 53,
+  "goalModel": {
+   "h": 56.1,
+   "d": 24.2,
+   "a": 19.7
+  },
+  "modelMarkets": {
+   "btts": 56.6,
+   "ou25": 55.9,
+   "expH": 1.806,
+   "expA": 1.073
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 1.67,
+   "d": 4,
+   "a": 4.75,
+   "bttsY": 1.73,
+   "bttsN": 2,
+   "o25": 1.8,
+   "u25": 2
+  },
+  "inputs": {
+   "gfH": 1.673,
+   "gaH": 1.423,
+   "gfA": 1.173,
+   "gaA": 1.506
+  },
+  "result": null
+ },
+ {
+  "id": "ch-20270101-sout-card",
+  "league": "Championship",
+  "fixture": "Southampton vs Cardiff City",
+  "kickoff": "2027-01-01T15:00:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 49,
+   "d": 23,
+   "a": 28
+  },
+  "btts": 72,
+  "ou25": 73,
+  "goalModel": {
+   "h": 56.1,
+   "d": 20,
+   "a": 23.8
+  },
+  "modelMarkets": {
+   "btts": 68.5,
+   "ou25": 72.4,
+   "expH": 2.33,
+   "expA": 1.61
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 1.9,
+   "d": 4.1,
+   "a": 3.4,
+   "bttsY": 1.3,
+   "bttsN": 3.4,
+   "o25": 1.3,
+   "u25": 3.5
+  },
+  "inputs": {
+   "gfH": 1.569,
+   "gaH": 1.381,
+   "gfA": 1.631,
+   "gaA": 1.652
+  },
+  "result": null
+ },
+ {
+  "id": "ch-20270101-swan-char",
+  "league": "Championship",
+  "fixture": "Swansea City vs Charlton Athletic",
+  "kickoff": "2027-01-01T15:00:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 61,
+   "d": 23,
+   "a": 16
+  },
+  "btts": 54,
+  "ou25": 57,
+  "goalModel": {
+   "h": 54.9,
+   "d": 25.8,
+   "a": 19.4
+  },
+  "modelMarkets": {
+   "btts": 53.6,
+   "ou25": 51.4,
+   "expH": 1.669,
+   "expA": 0.979
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 1.53,
+   "d": 4.1,
+   "a": 5.75,
+   "bttsY": 1.73,
+   "bttsN": 2,
+   "o25": 1.67,
+   "u25": 2.2
+  },
+  "inputs": {
+   "gfH": 1.527,
+   "gaH": 1.381,
+   "gfA": 1.214,
+   "gaA": 1.402
+  },
+  "result": null
+ },
+ {
+  "id": "ch-20270101-watf-quee",
+  "league": "Championship",
+  "fixture": "Watford vs Queens Park Rangers",
+  "kickoff": "2027-01-01T15:00:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 33,
+   "d": 27,
+   "a": 40
+  },
+  "btts": 59,
+  "ou25": 55,
+  "goalModel": {
+   "h": 33,
+   "d": 27.5,
+   "a": 39.5
+  },
+  "modelMarkets": {
+   "btts": 57.1,
+   "ou25": 53.3,
+   "expH": 1.31,
+   "expA": 1.434
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 2.88,
+   "d": 3.5,
+   "a": 2.35,
+   "bttsY": 1.57,
+   "bttsN": 2.25,
+   "o25": 1.73,
+   "u25": 2.1
+  },
+  "inputs": {
+   "gfH": 1.256,
+   "gaH": 1.589,
+   "gfA": 1.423,
+   "gaA": 1.319
+  },
+  "result": null
+ },
+ {
+  "id": "ch-20270101-west-stok",
+  "league": "Championship",
+  "fixture": "West Bromwich Albion vs Stoke City",
+  "kickoff": "2027-01-01T15:00:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 43,
+   "d": 28,
+   "a": 29
+  },
+  "btts": 50,
+  "ou25": 43,
+  "goalModel": {
+   "h": 51,
+   "d": 28.1,
+   "a": 20.9
+  },
+  "modelMarkets": {
+   "btts": 50.9,
+   "ou25": 47,
+   "expH": 1.501,
+   "expA": 0.931
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 2.2,
+   "d": 3.4,
+   "a": 3.2,
+   "bttsY": 1.83,
+   "bttsN": 1.83,
+   "o25": 2.2,
+   "u25": 1.67
+  },
+  "inputs": {
+   "gfH": 1.423,
+   "gaH": 1.256,
+   "gfA": 1.464,
+   "gaA": 1.277
+  },
+  "result": null
+ },
+ {
+  "id": "ch-20270101-wrex-bolt",
+  "league": "Championship",
+  "fixture": "Wrexham vs Bolton Wanderers",
+  "kickoff": "2027-01-01T15:00:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 48,
+   "d": 27,
+   "a": 25
+  },
+  "btts": 50,
+  "ou25": 47,
+  "goalModel": {
+   "h": 52.6,
+   "d": 25.5,
+   "a": 21.9
+  },
+  "modelMarkets": {
+   "btts": 56,
+   "ou25": 54.1,
+   "expH": 1.693,
+   "expA": 1.089
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 1.95,
+   "d": 3.5,
+   "a": 3.8,
+   "bttsY": 1.83,
+   "bttsN": 1.83,
+   "o25": 2,
+   "u25": 1.8
+  },
+  "inputs": {
+   "gfH": 1.298,
+   "gaH": 1.256,
+   "gfA": 1.506,
+   "gaA": 1.631
+  },
+  "result": null
+ },
+ {
+  "id": "ch-20270101-burn-shef",
+  "league": "Championship",
+  "fixture": "Burnley vs Sheffield United",
+  "kickoff": "2027-01-01T17:30:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 29,
+   "d": 29,
+   "a": 42
+  },
+  "btts": 54,
+  "ou25": 50,
+  "goalModel": {
+   "h": 35.8,
+   "d": 27.4,
+   "a": 36.7
+  },
+  "modelMarkets": {
+   "btts": 57.4,
+   "ou25": 53.8,
+   "expH": 1.375,
+   "expA": 1.391
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 3.2,
+   "d": 3.3,
+   "a": 2.25,
+   "bttsY": 1.73,
+   "bttsN": 2,
+   "o25": 1.91,
+   "u25": 1.91
+  },
+  "inputs": {
+   "gfH": 1.381,
+   "gaH": 1.652,
+   "gfA": 1.464,
+   "gaA": 1.298
+  },
+  "result": null
+ },
+ {
+  "id": "pl-20270101-leed-ever",
+  "league": "Premier League",
+  "fixture": "Leeds United vs Everton",
+  "kickoff": "2027-01-01T20:00:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 52,
+   "d": 27,
+   "a": 21
+  },
+  "btts": 47,
+  "ou25": 43,
+  "goalModel": {
+   "h": 54.1,
+   "d": 27.9,
+   "a": 18
+  },
+  "modelMarkets": {
+   "btts": 49,
+   "ou25": 45.1,
+   "expH": 1.505,
+   "expA": 0.834
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 1.83,
+   "d": 3.5,
+   "a": 4.5,
+   "bttsY": 2,
+   "bttsN": 1.75,
+   "o25": 2.2,
+   "u25": 1.67
+  },
+  "inputs": {
+   "gfH": 1.456,
+   "gaH": 1.094,
+   "gfA": 1.206,
+   "gaA": 1.4
+  },
+  "result": null
+ },
+ {
+  "id": "pl-20270102-brig-manc",
+  "league": "Premier League",
+  "fixture": "Brighton & Hove Albion vs Manchester United",
+  "kickoff": "2027-01-02T12:30:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 51,
+   "d": 25,
+   "a": 24
+  },
+  "btts": 61,
+  "ou25": 60,
+  "goalModel": {
+   "h": 59.6,
+   "d": 21.3,
+   "a": 19.1
+  },
+  "modelMarkets": {
+   "btts": 61.7,
+   "ou25": 64,
+   "expH": 2.114,
+   "expA": 1.245
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 1.85,
+   "d": 3.9,
+   "a": 3.9,
+   "bttsY": 1.53,
+   "bttsN": 2.38,
+   "o25": 1.57,
+   "u25": 2.38
+  },
+  "inputs": {
+   "gfH": 1.733,
+   "gaH": 1.039,
+   "gfA": 1.4,
+   "gaA": 1.678
+  },
+  "result": null
+ },
+ {
+  "id": "sa-20270102-fior-lazi",
+  "league": "Serie A",
+  "fixture": "Fiorentina vs Lazio",
+  "kickoff": "2027-01-02T14:00:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 26,
+   "d": 24,
+   "a": 50
+  },
+  "btts": 61,
+  "ou25": 59,
+  "goalModel": {
+   "h": 29.6,
+   "d": 26.4,
+   "a": 44
+  },
+  "modelMarkets": {
+   "btts": 59,
+   "ou25": 57.2,
+   "expH": 1.339,
+   "expA": 1.613
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 3.6,
+   "d": 3.9,
+   "a": 1.91,
+   "bttsY": 1.53,
+   "bttsN": 2.38,
+   "o25": 1.62,
+   "u25": 2.3
+  },
+  "inputs": {
+   "gfH": 1.434,
+   "gaH": 1.841,
+   "gfA": 2.028,
+   "gaA": 1.247
+  },
+  "result": null
+ },
+ {
+  "id": "pl-20270102-arse-ipsw",
+  "league": "Premier League",
+  "fixture": "Arsenal vs Ipswich Town",
+  "kickoff": "2027-01-02T15:00:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 83,
+   "d": 11,
+   "a": 6
+  },
+  "btts": 44,
+  "ou25": 66,
+  "goalModel": {
+   "h": 81.5,
+   "d": 13.4,
+   "a": 5.1
+  },
+  "modelMarkets": {
+   "btts": 48.6,
+   "ou25": 60.8,
+   "expH": 2.515,
+   "expA": 0.645
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 1.14,
+   "d": 8.5,
+   "a": 17,
+   "bttsY": 2.1,
+   "bttsN": 1.67,
+   "o25": 1.44,
+   "u25": 2.75
+  },
+  "inputs": {
+   "gfH": 1.567,
+   "gaH": 1.15,
+   "gfA": 1.206,
+   "gaA": 1.789
+  },
+  "result": null
+ },
+ {
+  "id": "pl-20270102-bren-crys",
+  "league": "Premier League",
+  "fixture": "Brentford vs Crystal Palace",
+  "kickoff": "2027-01-02T15:00:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 59,
+   "d": 23,
+   "a": 18
+  },
+  "btts": 58,
+  "ou25": 60,
+  "goalModel": {
+   "h": 63.1,
+   "d": 20.8,
+   "a": 16
+  },
+  "modelMarkets": {
+   "btts": 59,
+   "ou25": 61.5,
+   "expH": 2.105,
+   "expA": 1.093
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 1.6,
+   "d": 4.2,
+   "a": 5.25,
+   "bttsY": 1.62,
+   "bttsN": 2.2,
+   "o25": 1.57,
+   "u25": 2.38
+  },
+  "inputs": {
+   "gfH": 1.594,
+   "gaH": 1.206,
+   "gfA": 1.344,
+   "gaA": 1.844
+  },
+  "result": null
+ },
+ {
+  "id": "pl-20270102-live-cove",
+  "league": "Premier League",
+  "fixture": "Liverpool vs Coventry City",
+  "kickoff": "2027-01-02T15:00:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 76,
+   "d": 15,
+   "a": 9
+  },
+  "btts": 53,
+  "ou25": 70,
+  "goalModel": {
+   "h": 75.8,
+   "d": 15.3,
+   "a": 9
+  },
+  "modelMarkets": {
+   "btts": 57.7,
+   "ou25": 66.6,
+   "expH": 2.567,
+   "expA": 0.95
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 1.25,
+   "d": 6.5,
+   "a": 11,
+   "bttsY": 1.75,
+   "bttsN": 2,
+   "o25": 1.36,
+   "u25": 3.2
+  },
+  "inputs": {
+   "gfH": 1.511,
+   "gaH": 1.233,
+   "gfA": 1.233,
+   "gaA": 1.817
+  },
+  "result": null
+ },
+ {
+  "id": "pl-20270102-nott-fulh",
+  "league": "Premier League",
+  "fixture": "Nottingham Forest vs Fulham",
+  "kickoff": "2027-01-02T15:00:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 50,
+   "d": 27,
+   "a": 23
+  },
+  "btts": 52,
+  "ou25": 47,
+  "goalModel": {
+   "h": 53.1,
+   "d": 26.2,
+   "a": 20.7
+  },
+  "modelMarkets": {
+   "btts": 53.8,
+   "ou25": 51.4,
+   "expH": 1.643,
+   "expA": 1.009
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 1.91,
+   "d": 3.5,
+   "a": 4.1,
+   "bttsY": 1.8,
+   "bttsN": 1.95,
+   "o25": 2,
+   "u25": 1.8
+  },
+  "inputs": {
+   "gfH": 1.233,
+   "gaH": 1.4,
+   "gfA": 1.15,
+   "gaA": 1.511
+  },
+  "result": null
+ },
+ {
+  "id": "pl-20270102-sund-hull",
+  "league": "Premier League",
+  "fixture": "Sunderland vs Hull City",
+  "kickoff": "2027-01-02T15:00:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 47,
+   "d": 29,
+   "a": 24
+  },
+  "btts": 48,
+  "ou25": 43,
+  "goalModel": {
+   "h": 47.2,
+   "d": 30,
+   "a": 22.8
+  },
+  "modelMarkets": {
+   "btts": 49.3,
+   "ou25": 43.6,
+   "expH": 1.358,
+   "expA": 0.914
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 2,
+   "d": 3.3,
+   "a": 4,
+   "bttsY": 1.95,
+   "bttsN": 1.8,
+   "o25": 2.2,
+   "u25": 1.67
+  },
+  "inputs": {
+   "gfH": 1.15,
+   "gaH": 1.456,
+   "gfA": 1.344,
+   "gaA": 1.317
+  },
+  "result": null
+ },
+ {
+  "id": "l1-20270102-bres-mars",
+  "league": "Ligue 1",
+  "fixture": "Brest vs Marseille",
+  "kickoff": "2027-01-02T16:00:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": null,
+   "d": null,
+   "a": null
+  },
+  "btts": null,
+  "ou25": null,
+  "goalModel": {
+   "h": 43.1,
+   "d": 22.5,
+   "a": 34.4
+  },
+  "modelMarkets": {
+   "btts": 63.9,
+   "ou25": 65,
+   "expH": 1.805,
+   "expA": 1.611
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": null,
+  "inputs": {
+   "gfH": 1.552,
+   "gaH": 1.337,
+   "gfA": 1.766,
+   "gaA": 1.373
+  },
+  "result": null
+ },
+ {
+  "id": "sa-20270102-roma-fros",
+  "league": "Serie A",
+  "fixture": "Roma vs Frosinone",
+  "kickoff": "2027-01-02T17:00:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 65,
+   "d": 19,
+   "a": 16
+  },
+  "btts": 71,
+  "ou25": 78,
+  "goalModel": {
+   "h": 73.5,
+   "d": 14.9,
+   "a": 11.6
+  },
+  "modelMarkets": {
+   "btts": 66.3,
+   "ou25": 75.3,
+   "expH": 2.918,
+   "expA": 1.338
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 1.45,
+   "d": 5,
+   "a": 6,
+   "bttsY": 1.33,
+   "bttsN": 3.25,
+   "o25": 1.22,
+   "u25": 4.33
+  },
+  "inputs": {
+   "gfH": 2.059,
+   "gaH": 1.309,
+   "gfA": 1.934,
+   "gaA": 1.778
+  },
+  "result": null
+ },
+ {
+  "id": "pl-20270102-bour-asto",
+  "league": "Premier League",
+  "fixture": "Bournemouth vs Aston Villa",
+  "kickoff": "2027-01-02T17:30:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 42,
+   "d": 25,
+   "a": 33
+  },
+  "btts": 63,
+  "ou25": 60,
+  "goalModel": {
+   "h": 46.7,
+   "d": 24.6,
+   "a": 28.8
+  },
+  "modelMarkets": {
+   "btts": 61.5,
+   "ou25": 60.7,
+   "expH": 1.76,
+   "expA": 1.392
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 2.3,
+   "d": 3.75,
+   "a": 2.88,
+   "bttsY": 1.5,
+   "bttsN": 2.5,
+   "o25": 1.57,
+   "u25": 2.38
+  },
+  "inputs": {
+   "gfH": 1.372,
+   "gaH": 1.344,
+   "gfA": 1.622,
+   "gaA": 1.483
+  },
+  "result": null
+ },
+ {
+  "id": "sa-20270102-monz-acmi",
+  "league": "Serie A",
+  "fixture": "Monza vs AC Milan",
+  "kickoff": "2027-01-02T19:45:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 21,
+   "d": 26,
+   "a": 53
+  },
+  "btts": 55,
+  "ou25": 53,
+  "goalModel": {
+   "h": 23.5,
+   "d": 26.2,
+   "a": 50.3
+  },
+  "modelMarkets": {
+   "btts": 56.9,
+   "ou25": 55,
+   "expH": 1.153,
+   "expA": 1.676
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 4.5,
+   "d": 3.6,
+   "a": 1.8,
+   "bttsY": 1.7,
+   "bttsN": 2.05,
+   "o25": 1.8,
+   "u25": 2
+  },
+  "inputs": {
+   "gfH": 1.591,
+   "gaH": 1.747,
+   "gfA": 1.778,
+   "gaA": 1.278
+  },
+  "result": null
+ },
+ {
+  "id": "sa-20270103-inte-sass",
+  "league": "Serie A",
+  "fixture": "Inter Milan vs Sassuolo",
+  "kickoff": "2027-01-03T11:30:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 78,
+   "d": 13,
+   "a": 9
+  },
+  "btts": 55,
+  "ou25": 72,
+  "goalModel": {
+   "h": 82.9,
+   "d": 10.8,
+   "a": 6.3
+  },
+  "modelMarkets": {
+   "btts": 62.8,
+   "ou25": 77.5,
+   "expH": 3.267,
+   "expA": 1.091
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 1.22,
+   "d": 7,
+   "a": 11,
+   "bttsY": 1.7,
+   "bttsN": 2.05,
+   "o25": 1.33,
+   "u25": 3.4
+  },
+  "inputs": {
+   "gfH": 2.278,
+   "gaH": 1.559,
+   "gfA": 1.466,
+   "gaA": 1.841
+  },
+  "result": null
+ },
+ {
+  "id": "pl-20270103-chel-newc",
+  "league": "Premier League",
+  "fixture": "Chelsea vs Newcastle United",
+  "kickoff": "2027-01-03T14:00:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 54,
+   "d": 23,
+   "a": 23
+  },
+  "btts": 59,
+  "ou25": 60,
+  "goalModel": {
+   "h": 47.3,
+   "d": 25,
+   "a": 27.7
+  },
+  "modelMarkets": {
+   "btts": 60.6,
+   "ou25": 59.2,
+   "expH": 1.736,
+   "expA": 1.345
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 1.75,
+   "d": 4.1,
+   "a": 4.2,
+   "bttsY": 1.57,
+   "bttsN": 2.25,
+   "o25": 1.57,
+   "u25": 2.38
+  },
+  "inputs": {
+   "gfH": 1.733,
+   "gaH": 1.539,
+   "gfA": 1.483,
+   "gaA": 1.4
+  },
+  "result": null
+ },
+ {
+  "id": "l1-20270103-lema-olym",
+  "league": "Ligue 1",
+  "fixture": "Le Mans vs Olympique Lyonnais",
+  "kickoff": "2027-01-03T14:00:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 24,
+   "d": 28,
+   "a": 48
+  },
+  "btts": 53,
+  "ou25": 50,
+  "goalModel": {
+   "h": 31.3,
+   "d": 27.4,
+   "a": 41.3
+  },
+  "modelMarkets": {
+   "btts": 53.3,
+   "ou25": 49,
+   "expH": 1.169,
+   "expA": 1.354
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 3.9,
+   "d": 3.4,
+   "a": 2,
+   "bttsY": 1.75,
+   "bttsN": 2,
+   "o25": 1.91,
+   "u25": 1.91
+  },
+  "inputs": {
+   "gfH": 1.337,
+   "gaH": 1.587,
+   "gfA": 1.444,
+   "gaA": 1.266
+  },
+  "result": null
+ },
+ {
+  "id": "l1-20270103-pari-leha",
+  "league": "Ligue 1",
+  "fixture": "Paris FC vs Le Havre",
+  "kickoff": "2027-01-03T16:15:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 71,
+   "d": 18,
+   "a": 11
+  },
+  "btts": 52,
+  "ou25": 62,
+  "goalModel": {
+   "h": 65.7,
+   "d": 21.1,
+   "a": 13.2
+  },
+  "modelMarkets": {
+   "btts": 50.9,
+   "ou25": 52.6,
+   "expH": 1.895,
+   "expA": 0.818
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 1.33,
+   "d": 5.25,
+   "a": 9,
+   "bttsY": 1.8,
+   "bttsN": 1.95,
+   "o25": 1.53,
+   "u25": 2.5
+  },
+  "inputs": {
+   "gfH": 1.48,
+   "gaH": 1.194,
+   "gfA": 1.23,
+   "gaA": 1.73
+  },
+  "result": null
+ },
+ {
+  "id": "pl-20270103-manc-tott",
+  "league": "Premier League",
+  "fixture": "Manchester City vs Tottenham Hotspur",
+  "kickoff": "2027-01-03T16:30:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 57,
+   "d": 23,
+   "a": 20
+  },
+  "btts": 58,
+  "ou25": 60,
+  "goalModel": {
+   "h": 59.2,
+   "d": 24.2,
+   "a": 16.6
+  },
+  "modelMarkets": {
+   "btts": 53.1,
+   "ou25": 52.5,
+   "expH": 1.78,
+   "expA": 0.926
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 1.65,
+   "d": 4.1,
+   "a": 4.75,
+   "bttsY": 1.62,
+   "bttsN": 2.2,
+   "o25": 1.57,
+   "u25": 2.38
+  },
+  "inputs": {
+   "gfH": 1.65,
+   "gaH": 1.317,
+   "gfA": 1.233,
+   "gaA": 1.206
+  },
+  "result": null
+ },
+ {
+  "id": "l1-20270103-lens-pari",
+  "league": "Ligue 1",
+  "fixture": "Lens vs Paris Saint-Germain",
+  "kickoff": "2027-01-03T19:45:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 18,
+   "d": 22,
+   "a": 60
+  },
+  "btts": 63,
+  "ou25": 66,
+  "goalModel": {
+   "h": 26.2,
+   "d": 22.9,
+   "a": 50.8
+  },
+  "modelMarkets": {
+   "btts": 60.7,
+   "ou25": 60.4,
+   "expH": 1.318,
+   "expA": 1.816
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 5.25,
+   "d": 4.2,
+   "a": 1.57,
+   "bttsY": 1.5,
+   "bttsN": 2.5,
+   "o25": 1.44,
+   "u25": 2.75
+  },
+  "inputs": {
+   "gfH": 1.623,
+   "gaH": 1.444,
+   "gfA": 1.837,
+   "gaA": 1.159
+  },
+  "result": null
+ },
+ {
+  "id": "sa-20270105-vene-roma",
+  "league": "Serie A",
+  "fixture": "Venezia vs Roma",
+  "kickoff": "2027-01-05T17:30:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 17,
+   "d": 21,
+   "a": 62
+  },
+  "btts": 55,
+  "ou25": 60,
+  "goalModel": {
+   "h": 18,
+   "d": 21.9,
+   "a": 60.1
+  },
+  "modelMarkets": {
+   "btts": 60.4,
+   "ou25": 62.6,
+   "expH": 1.222,
+   "expA": 2.092
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 5.5,
+   "d": 4.5,
+   "a": 1.5,
+   "bttsY": 1.7,
+   "bttsN": 2.05,
+   "o25": 1.57,
+   "u25": 2.38
+  },
+  "inputs": {
+   "gfH": 1.122,
+   "gaH": 1.653,
+   "gfA": 2.059,
+   "gaA": 1.309
+  },
+  "result": null
+ },
+ {
+  "id": "pl-20270105-arse-bren",
+  "league": "Premier League",
+  "fixture": "Arsenal vs Brentford",
+  "kickoff": "2027-01-05T19:30:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 61,
+   "d": 22,
+   "a": 17
+  },
+  "btts": 56,
+  "ou25": 60,
+  "goalModel": {
+   "h": 61,
+   "d": 23.3,
+   "a": 15.7
+  },
+  "modelMarkets": {
+   "btts": 54,
+   "ou25": 54.1,
+   "expH": 1.851,
+   "expA": 0.935
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 1.53,
+   "d": 4.2,
+   "a": 5.5,
+   "bttsY": 1.67,
+   "bttsN": 2.1,
+   "o25": 1.57,
+   "u25": 2.38
+  },
+  "inputs": {
+   "gfH": 1.567,
+   "gaH": 1.15,
+   "gfA": 1.594,
+   "gaA": 1.206
+  },
+  "result": null
+ },
+ {
+  "id": "pl-20270105-brig-bour",
+  "league": "Premier League",
+  "fixture": "Brighton & Hove Albion vs Bournemouth",
+  "kickoff": "2027-01-05T19:30:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 56,
+   "d": 25,
+   "a": 19
+  },
+  "btts": 58,
+  "ou25": 57,
+  "goalModel": {
+   "h": 52.2,
+   "d": 24.7,
+   "a": 23.1
+  },
+  "modelMarkets": {
+   "btts": 58.3,
+   "ou25": 57.2,
+   "expH": 1.766,
+   "expA": 1.193
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 1.67,
+   "d": 3.7,
+   "a": 5,
+   "bttsY": 1.62,
+   "bttsN": 2.2,
+   "o25": 1.67,
+   "u25": 2.2
+  },
+  "inputs": {
+   "gfH": 1.733,
+   "gaH": 1.039,
+   "gfA": 1.372,
+   "gaA": 1.344
+  },
+  "result": null
+ },
+ {
+  "id": "pl-20270105-ever-asto",
+  "league": "Premier League",
+  "fixture": "Everton vs Aston Villa",
+  "kickoff": "2027-01-05T19:30:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 34,
+   "d": 27,
+   "a": 39
+  },
+  "btts": 58,
+  "ou25": 53,
+  "goalModel": {
+   "h": 32.6,
+   "d": 27.3,
+   "a": 40.1
+  },
+  "modelMarkets": {
+   "btts": 57.4,
+   "ou25": 53.8,
+   "expH": 1.314,
+   "expA": 1.456
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 2.75,
+   "d": 3.4,
+   "a": 2.4,
+   "bttsY": 1.62,
+   "bttsN": 2.2,
+   "o25": 1.8,
+   "u25": 2
+  },
+  "inputs": {
+   "gfH": 1.206,
+   "gaH": 1.4,
+   "gfA": 1.622,
+   "gaA": 1.483
+  },
+  "result": null
+ },
+ {
+  "id": "pl-20270105-nott-hull",
+  "league": "Premier League",
+  "fixture": "Nottingham Forest vs Hull City",
+  "kickoff": "2027-01-05T19:30:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 60,
+   "d": 24,
+   "a": 16
+  },
+  "btts": 50,
+  "ou25": 50,
+  "goalModel": {
+   "h": 61.4,
+   "d": 23.8,
+   "a": 14.8
+  },
+  "modelMarkets": {
+   "btts": 51.6,
+   "ou25": 51.3,
+   "expH": 1.787,
+   "expA": 0.856
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 1.55,
+   "d": 3.9,
+   "a": 5.75,
+   "bttsY": 1.91,
+   "bttsN": 1.91,
+   "o25": 1.91,
+   "u25": 1.91
+  },
+  "inputs": {
+   "gfH": 1.233,
+   "gaH": 1.4,
+   "gfA": 1.344,
+   "gaA": 1.317
+  },
+  "result": null
+ },
+ {
+  "id": "sa-20270105-acmi-fior",
+  "league": "Serie A",
+  "fixture": "AC Milan vs Fiorentina",
+  "kickoff": "2027-01-05T19:45:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 54,
+   "d": 25,
+   "a": 21
+  },
+  "btts": 55,
+  "ou25": 55,
+  "goalModel": {
+   "h": 55.5,
+   "d": 24.7,
+   "a": 19.8
+  },
+  "modelMarkets": {
+   "btts": 56.5,
+   "ou25": 56,
+   "expH": 1.798,
+   "expA": 1.086
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 1.73,
+   "d": 3.75,
+   "a": 4.5,
+   "bttsY": 1.7,
+   "bttsN": 2.05,
+   "o25": 1.73,
+   "u25": 2.1
+  },
+  "inputs": {
+   "gfH": 1.778,
+   "gaH": 1.278,
+   "gfA": 1.434,
+   "gaA": 1.841
+  },
+  "result": null
+ },
+ {
+  "id": "pl-20270105-sund-live",
+  "league": "Premier League",
+  "fixture": "Sunderland vs Liverpool",
+  "kickoff": "2027-01-05T20:15:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 20,
+   "d": 24,
+   "a": 56
+  },
+  "btts": 55,
+  "ou25": 55,
+  "goalModel": {
+   "h": 20.5,
+   "d": 25.8,
+   "a": 53.7
+  },
+  "modelMarkets": {
+   "btts": 54.5,
+   "ou25": 52.4,
+   "expH": 1.031,
+   "expA": 1.668
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 4.75,
+   "d": 3.8,
+   "a": 1.67,
+   "bttsY": 1.7,
+   "bttsN": 2.05,
+   "o25": 1.73,
+   "u25": 2.1
+  },
+  "inputs": {
+   "gfH": 1.15,
+   "gaH": 1.456,
+   "gfA": 1.511,
+   "gaA": 1.233
+  },
+  "result": null
+ },
+ {
+  "id": "pl-20270106-crys-chel",
+  "league": "Premier League",
+  "fixture": "Crystal Palace vs Chelsea",
+  "kickoff": "2027-01-06T19:30:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 24,
+   "d": 24,
+   "a": 52
+  },
+  "btts": 56,
+  "ou25": 57,
+  "goalModel": {
+   "h": 27,
+   "d": 24.5,
+   "a": 48.5
+  },
+  "modelMarkets": {
+   "btts": 61.1,
+   "ou25": 60.1,
+   "expH": 1.343,
+   "expA": 1.782
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 3.9,
+   "d": 3.8,
+   "a": 1.8,
+   "bttsY": 1.67,
+   "bttsN": 2.1,
+   "o25": 1.67,
+   "u25": 2.2
+  },
+  "inputs": {
+   "gfH": 1.344,
+   "gaH": 1.844,
+   "gfA": 1.733,
+   "gaA": 1.539
+  },
+  "result": null
+ },
+ {
+  "id": "pl-20270106-fulh-tott",
+  "league": "Premier League",
+  "fixture": "Fulham vs Tottenham Hotspur",
+  "kickoff": "2027-01-06T19:30:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 28,
+   "d": 27,
+   "a": 45
+  },
+  "btts": 56,
+  "ou25": 53,
+  "goalModel": {
+   "h": 30.2,
+   "d": 29.9,
+   "a": 39.9
+  },
+  "modelMarkets": {
+   "btts": 52.3,
+   "ou25": 46.6,
+   "expH": 1.117,
+   "expA": 1.294
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 3.4,
+   "d": 3.4,
+   "a": 2.05,
+   "bttsY": 1.67,
+   "bttsN": 2.1,
+   "o25": 1.8,
+   "u25": 2
+  },
+  "inputs": {
+   "gfH": 1.15,
+   "gaH": 1.511,
+   "gfA": 1.233,
+   "gaA": 1.206
+  },
+  "result": null
+ },
+ {
+  "id": "pl-20270106-ipsw-cove",
+  "league": "Premier League",
+  "fixture": "Ipswich Town vs Coventry City",
+  "kickoff": "2027-01-06T19:30:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 44,
+   "d": 27,
+   "a": 29
+  },
+  "btts": 58,
+  "ou25": 53,
+  "goalModel": {
+   "h": 39.9,
+   "d": 26.3,
+   "a": 33.7
+  },
+  "modelMarkets": {
+   "btts": 59.5,
+   "ou25": 56.8,
+   "expH": 1.529,
+   "expA": 1.407
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 2.15,
+   "d": 3.5,
+   "a": 3.2,
+   "bttsY": 1.62,
+   "bttsN": 2.2,
+   "o25": 1.8,
+   "u25": 2
+  },
+  "inputs": {
+   "gfH": 1.206,
+   "gaH": 1.789,
+   "gfA": 1.233,
+   "gaA": 1.817
+  },
+  "result": null
+ },
+ {
+  "id": "sa-20270106-lazi-inte",
+  "league": "Serie A",
+  "fixture": "Lazio vs Inter Milan",
+  "kickoff": "2027-01-06T19:45:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 36,
+   "d": 25,
+   "a": 39
+  },
+  "btts": 63,
+  "ou25": 62,
+  "goalModel": {
+   "h": 26.9,
+   "d": 22.9,
+   "a": 50.2
+  },
+  "modelMarkets": {
+   "btts": 65.3,
+   "ou25": 66.5,
+   "expH": 1.504,
+   "expA": 2.004
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 2.55,
+   "d": 3.75,
+   "a": 2.4,
+   "bttsY": 1.5,
+   "bttsN": 2.5,
+   "o25": 1.53,
+   "u25": 2.5
+  },
+  "inputs": {
+   "gfH": 2.028,
+   "gaH": 1.247,
+   "gfA": 2.278,
+   "gaA": 1.559
+  },
+  "result": null
+ },
+ {
+  "id": "pl-20270106-leed-manc",
+  "league": "Premier League",
+  "fixture": "Leeds United vs Manchester City",
+  "kickoff": "2027-01-06T20:15:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 30,
+   "d": 27,
+   "a": 43
+  },
+  "btts": 58,
+  "ou25": 55,
+  "goalModel": {
+   "h": 31.5,
+   "d": 29,
+   "a": 39.5
+  },
+  "modelMarkets": {
+   "btts": 54.1,
+   "ou25": 49.1,
+   "expH": 1.19,
+   "expA": 1.34
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 3.1,
+   "d": 3.5,
+   "a": 2.15,
+   "bttsY": 1.62,
+   "bttsN": 2.2,
+   "o25": 1.73,
+   "u25": 2.1
+  },
+  "inputs": {
+   "gfH": 1.456,
+   "gaH": 1.094,
+   "gfA": 1.65,
+   "gaA": 1.317
+  },
+  "result": null
+ },
+ {
+  "id": "pl-20270107-manc-newc",
+  "league": "Premier League",
+  "fixture": "Manchester United vs Newcastle United",
+  "kickoff": "2027-01-07T20:00:00+00:00",
+  "loggedAt": "2027-01-01T08:54:07.010Z",
+  "modelVersion": "independent-v4.2-2026-10-23",
+  "seedVersion": "2027-01-01-weekly@Fri 1 Jan 08:51 build 2027-01-01T08:54",
+  "market": {
+   "h": 47,
+   "d": 25,
+   "a": 28
+  },
+  "btts": 63,
+  "ou25": 62,
+  "goalModel": {
+   "h": 46,
+   "d": 24,
+   "a": 30
+  },
+  "modelMarkets": {
+   "btts": 63,
+   "ou25": 63,
+   "expH": 1.806,
+   "expA": 1.477
+  },
+  "confidence": "medium",
+  "blend": null,
+  "modelBasis": "independent",
+  "prices": {
+   "source": "kickoff.co.uk match page (Bet365), 2027-01-01",
+   "h": 2,
+   "d": 3.7,
+   "a": 3.3,
+   "bttsY": 1.5,
+   "bttsN": 2.5,
+   "o25": 1.53,
+   "u25": 2.5
+  },
+  "inputs": {
+   "gfH": 1.4,
+   "gaH": 1.678,
+   "gfA": 1.483,
+   "gaA": 1.4
+  },
+  "result": null
  }
 ]
