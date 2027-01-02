@@ -7135,5 +7135,29 @@
    "ESPN"
   ],
   "note": ""
+ },
+ "ch-20270101-burn-shef": {
+  "kickoff": "2027-01-01T17:30:00+00:00",
+  "score": [
+   4,
+   2
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
+ },
+ "pl-20270101-leed-ever": {
+  "kickoff": "2027-01-01T20:00:00+00:00",
+  "score": [
+   3,
+   1
+  ],
+  "sources": [
+   "bbc.co.uk scores-fixtures",
+   "ESPN"
+  ],
+  "note": ""
  }
 }
